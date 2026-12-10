@@ -23,18 +23,43 @@ def parse_date(text: str) -> dict | None:
     }
 
 
+def split_outside_parens(text: str, sep: str = ";") -> list[str]:
+    """Split on `sep`, but not inside parentheses: 'A ("x"); B (a; b)' -> ['A ("x")', ' B (a; b)']"""
+    parts, depth, current = [], 0, ""
+    for ch in text:
+        depth += ch == "("
+        depth -= ch == ")"
+        if ch == sep and depth == 0:
+            parts.append(current)
+            current = ""
+        else:
+            current += ch
+    parts.append(current)
+    return parts
+
+
+def clean_alias(alias: str | None) -> str | None:
+    """'the "Company"' -> 'Company'"""
+    if alias is None:
+        return None
+    alias = re.sub(r'^\s*the\s+', "", alias, flags=re.IGNORECASE)
+    return alias.strip(' "“”\'') or None
+
+
 def parse_parties(text: str) -> list[dict]:
-    """'PivX Corporation ("PivX"); Detto Technologies ("Detto")' -> [{'name': ..., 'alias': ...}, ...]"""
+    """'PivX Corporation ("PivX"); Detto Technologies (the "Detto")' -> [{'name': ..., 'alias': ...}, ...]"""
     parties = []
-    for piece in text.split(";"):
+    for piece in split_outside_parens(text):
         piece = piece.strip()
         name = piece.split("(")[0].strip().rstrip(",")
         # skip boilerplate like '(A and B, collectively the "Parties")' or 'A and B (collectively ...)'
         if not name or ("collectively" in piece.lower() and " and " in name):
             continue
-        alias_match = re.search(r'\(\s*["“]([^"”]+)["”]', piece)
-        parties.append(
-            {"name": name, "alias": alias_match.group(1) if alias_match else None})
+        # everything from the first "(" on
+        paren = piece[len(piece.split("(")[0]):]
+        alias_match = re.search(r'["“]([^"”]+)["”]', paren)
+        parties.append({"name": name, "alias": clean_alias(
+            alias_match.group(1)) if alias_match else None})
     return parties
 
 

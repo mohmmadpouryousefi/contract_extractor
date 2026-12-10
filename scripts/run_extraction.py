@@ -1,0 +1,76 @@
+"""Run extraction on one split and save one JSON result per contract.
+
+Usage (from the project root):
+    uv run python scripts/run_extraction.py --model MODEL_NAME --split dev --limit 3
+"""
+
+import argparse
+import json
+import time
+from pathlib import Path
+
+from dotenv import load_dotenv
+from google import genai
+from google.genai import errors
+from pydantic import ValidationError
+
+from contract_extractor.extract import PROMPT_VERSION, extract
+
+GOLD_PATH = Path("data/processed/gold.jsonl")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--model", required=True)
+    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--limit", type=int, default=None, help="only the first N contracts")
+    parser.add_argument("--sleep", type=float, default=6.0, help="seconds between requests (free-tier rate limit)")
+    args = parser.parse_args()
+
+    load_dotenv()
+    client = genai.Client()  # reads GEMINI_API_KEY from the environment
+
+    records = [json.loads(line) for line in GOLD_PATH.read_text(encoding="utf-8").splitlines()]
+    records = [r for r in records if r["split"] == args.split][: args.limit]
+
+    run_dir = Path("data/runs") / f"{args.model}__{PROMPT_VERSION}"
+    run_dir.mkdir(parents=True, exist_ok=True)
+    print(f"{len(records)} contracts -> {run_dir}")
+
+    for i, rec in enumerate(records, 1):
+        out_path = run_dir / f"{rec['doc_id']}.json"
+        if out_path.exists():
+            cached = json.loads(out_path.read_text(encoding="utf-8"))
+            if cached["status"] != "api_error":
+                print(f"[{i}] skip (cached) {rec['doc_id'][:60]}")
+                continue
+
+        text = Path(rec["txt_path"]).read_text(encoding="utf-8", errors="ignore")
+        result = {"doc_id": rec["doc_id"]}
+
+        waits = [10, 30, 60]  # seconds to wait before each retry
+        for attempt in range(len(waits) + 1):
+            try:
+                extraction, meta = extract(client, args.model, text)
+                result |= {"status": "ok", "extraction": extraction.model_dump(), "meta": meta}
+                break
+            except ValidationError as e:
+                result |= {"status": "schema_error", "error": str(e)}
+                break
+            except errors.APIError as e:
+                if e.code in (429, 500, 503) and attempt < len(waits):
+                    print(f"[{i}] {e.code}, retry in {waits[attempt]}s ...")
+                    time.sleep(waits[attempt])
+                    continue
+                result |= {"status": "api_error", "error": f"{e.code} {e.message}"}
+                break
+
+        out_path.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+        meta = result.get("meta", {})
+        print(f"[{i}] {result['status']:12} {meta.get('latency_s', '-')}s "
+              f"in={meta.get('input_tokens', '-')} out={meta.get('output_tokens', '-')}  {rec['doc_id'][:50]}")
+        time.sleep(args.sleep)
+
+
+if __name__ == "__main__":
+    main()

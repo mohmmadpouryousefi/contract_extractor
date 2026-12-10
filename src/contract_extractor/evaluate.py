@@ -1,0 +1,121 @@
+"""Compare model extractions with gold labels, field by field."""
+
+import re
+from difflib import SequenceMatcher
+
+FIELDS = [
+    "parties",
+    "agreement_date",
+    "effective_date",
+    "expiration_date",
+    "governing_law",
+    "termination_for_convenience",
+]
+
+COMPANY_SUFFIXES = {"inc", "llc", "ltd", "limited", "corp", "corporation", "company", "co",
+                    "plc", "lp", "llp", "gmbh", "ag", "sa", "the"}
+
+
+# ---------- normalisation ----------
+
+def norm_name(name: str) -> str:
+    """'Global Technologies, Ltd.' -> 'global technologies'"""
+    tokens = re.sub(r"[^a-z0-9 ]", " ", name.lower()).split()
+    return " ".join(t for t in tokens if t not in COMPANY_SUFFIXES)
+
+
+# CUAD often appends the country ("Ontario, Canada"); ignore country names when a region is also given
+COUNTRY_WORDS = {"united kingdom", "uk", "u k", "united states", "usa", "u s a", "us", "u s", "america",
+                 "canada", "china", "prc", "germany", "france", "japan", "india", "israel", "australia",
+                 "netherlands", "switzerland", "singapore", "ireland", "italy", "spain", "sweden"}
+
+
+def law_places(law: str) -> set[str]:
+    """'England, United Kingdom; Wales, United Kingdom' -> {'england', 'wales'}
+    'the State of New York, U.S.A.' -> {'new york'};  'England and Wales' -> {'england', 'wales'}"""
+    places = set()
+    for part in re.split(r";|,|\band\b", law.lower()):
+        part = re.sub(r"\b(the|state|commonwealth|province|laws?|of)\b", " ", part)
+        part = " ".join(re.sub(r"[^a-z ]", " ", part).split())
+        if part:
+            places.add(part)
+    regions = places - COUNTRY_WORDS
+    return regions or places  # "Canada" alone stays {"canada"}
+
+
+# ---------- matching ----------
+
+def name_similarity(a: str, b: str) -> float:
+    """1.0 = same name; 0.95 = one contains the other ("X Company" vs "X Company, a division of Y");
+    otherwise spelling similarity (catches typos like "Communication" vs "Communications")."""
+    a, b = norm_name(a), norm_name(b)
+    if not a or not b:
+        return 0.0
+    if a == b:
+        return 1.0
+    if min(len(a), len(b)) >= 3 and (a in b or b in a):
+        return 0.95
+    return SequenceMatcher(None, a, b).ratio()
+
+
+def dates_match(gold, pred) -> bool:
+    """Compare only the parts the gold label specifies (year-only gold -> compare year)."""
+    if isinstance(gold, str) or isinstance(pred, str):  # "perpetual"
+        return gold == pred
+    return all(gold[k] == pred.get(k) for k in ("year", "month", "day") if gold[k] is not None)
+
+
+def values_match(field: str, gold, pred) -> bool:
+    if field in ("agreement_date", "effective_date", "expiration_date"):
+        return dates_match(gold, pred)
+    if field == "governing_law":
+        g, p = law_places(gold), law_places(pred)
+        return bool(g) and g == p
+    return gold == pred
+
+
+# ---------- scoring ----------
+
+def score_parties(gold: list | None, pred: list | None) -> dict:
+    """Party-level counts: each gold party found = TP, missed = FN, extra predicted = FP."""
+    gold, pred = gold or [], pred or []
+    # score every (gold, pred) pair, then match the best pairs first, so that an exact
+    # match is never "stolen" by a weaker containment match (parent vs. subsidiary)
+    pairs = sorted(
+        ((name_similarity(g["name"], p["name"]), gi, pi) for gi, g in enumerate(gold) for pi, p in enumerate(pred)),
+        reverse=True,
+    )
+    used_gold, used_pred = set(), set()
+    for score, gi, pi in pairs:
+        if score >= 0.9 and gi not in used_gold and pi not in used_pred:
+            used_gold.add(gi)
+            used_pred.add(pi)
+    tp = len(used_gold)
+    return {"tp": tp, "fp": len(pred) - tp, "fn": len(gold) - tp, "tn": int(not gold and not pred)}
+
+
+def score_field(field: str, gold, pred) -> dict:
+    """Field-level counts for one document. A wrong value counts as both FP and FN."""
+    if field == "parties":
+        return score_parties(gold, pred)
+    if field == "termination_for_convenience":  # boolean: "present" means True
+        gold, pred = (gold or None), (pred or None)
+    if gold is None and pred is None:
+        return {"tp": 0, "fp": 0, "fn": 0, "tn": 1}
+    if gold is None:
+        return {"tp": 0, "fp": 1, "fn": 0, "tn": 0}
+    if pred is None:
+        return {"tp": 0, "fp": 0, "fn": 1, "tn": 0}
+    if values_match(field, gold, pred):
+        return {"tp": 1, "fp": 0, "fn": 0, "tn": 0}
+    return {"tp": 0, "fp": 1, "fn": 1, "tn": 0}
+
+
+def outcome(counts: dict) -> str:
+    if counts["fp"] and counts["fn"]:
+        return "wrong"
+    if counts["fp"]:
+        return "extra"   # predicted something that is not in the gold
+    if counts["fn"]:
+        return "missed"
+    return "correct"

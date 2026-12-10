@@ -1,8 +1,9 @@
-from typing import Generic, Literal, TypeVar
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, WithJsonSchema
 
-T = TypeVar("T")
+# Gemini ignores "const", so describe the literal as a one-value enum instead
+Perpetual = Annotated[Literal["perpetual"], WithJsonSchema({"type": "string", "enum": ["perpetual"]})]
 
 
 class Evidence[T](BaseModel):
@@ -25,6 +26,6 @@ class ContractExtraction(BaseModel):
     parties: Evidence[list[Party]]
     agreement_date: Evidence[PartialDate]
     effective_date: Evidence[PartialDate]
-    expiration_date: Evidence[PartialDate | Literal["perpetual"]]
+    expiration_date: Evidence[PartialDate | Perpetual]
     governing_law: Evidence[str] = Field(description="Value: US state or country name only, e.g. 'New York'")
     termination_for_convenience: Evidence[bool] = Field(description="Value: true if a party may terminate without cause, false otherwise")
