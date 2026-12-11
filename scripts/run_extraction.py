@@ -2,6 +2,10 @@
 
 Usage (from the project root):
     uv run python scripts/run_extraction.py --model MODEL_NAME --split dev --limit 3
+    uv run python scripts/run_extraction.py --model MODEL_NAME --prompt v1.1 --repeat 3
+
+Repeat r is saved in data/runs/<model>__<prompt>/ for r = 1 and in .../<model>__<prompt>__r<r>/ after that,
+so an existing single run counts as repeat 1.
 """
 
 import argparse
@@ -14,28 +18,19 @@ from google import genai
 from google.genai import errors
 from pydantic import ValidationError
 
-from contract_extractor.extract import PROMPT_VERSION, extract
+from contract_extractor.evaluate import load_gold
+from contract_extractor.extract import extract
+from contract_extractor.prompts import LATEST, PROMPTS
 
-GOLD_PATH = Path("data/processed/gold.jsonl")
+
+def run_dir_for(model: str, prompt: str, repeat: int) -> Path:
+    name = f"{model}__{prompt}" + ("" if repeat == 1 else f"__r{repeat}")
+    return Path("data/runs") / name
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--model", required=True)
-    parser.add_argument("--split", default="dev", choices=["dev", "test"])
-    parser.add_argument("--limit", type=int, default=None, help="only the first N contracts")
-    parser.add_argument("--sleep", type=float, default=6.0, help="seconds between requests (free-tier rate limit)")
-    args = parser.parse_args()
-
-    load_dotenv()
-    client = genai.Client()  # reads GEMINI_API_KEY from the environment
-
-    records = [json.loads(line) for line in GOLD_PATH.read_text(encoding="utf-8").splitlines()]
-    records = [r for r in records if r["split"] == args.split][: args.limit]
-
-    run_dir = Path("data/runs") / f"{args.model}__{PROMPT_VERSION}"
+def run_once(client: genai.Client, model: str, prompt: str, records: list[dict], run_dir: Path, sleep: float) -> None:
     run_dir.mkdir(parents=True, exist_ok=True)
-    print(f"{len(records)} contracts -> {run_dir}")
+    print(f"\n{len(records)} contracts -> {run_dir}")
 
     for i, rec in enumerate(records, 1):
         out_path = run_dir / f"{rec['doc_id']}.json"
@@ -51,7 +46,7 @@ def main() -> None:
         waits = [10, 30, 60]  # seconds to wait before each retry
         for attempt in range(len(waits) + 1):
             try:
-                extraction, meta = extract(client, args.model, text)
+                extraction, meta = extract(client, model, text, prompt)
                 result |= {"status": "ok", "extraction": extraction.model_dump(), "meta": meta}
                 break
             except ValidationError as e:
@@ -69,7 +64,25 @@ def main() -> None:
         meta = result.get("meta", {})
         print(f"[{i}] {result['status']:12} {meta.get('latency_s', '-')}s "
               f"in={meta.get('input_tokens', '-')} out={meta.get('output_tokens', '-')}  {rec['doc_id'][:50]}")
-        time.sleep(args.sleep)
+        time.sleep(sleep)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--model", required=True)
+    parser.add_argument("--prompt", default=LATEST, choices=sorted(PROMPTS), help="prompt version")
+    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--repeat", type=int, default=1, help="number of independent runs")
+    parser.add_argument("--limit", type=int, default=None, help="only the first N contracts")
+    parser.add_argument("--sleep", type=float, default=6.0, help="seconds between requests (free-tier rate limit)")
+    args = parser.parse_args()
+
+    load_dotenv()
+    client = genai.Client()  # reads GEMINI_API_KEY from the environment
+    records = load_gold(args.split)[: args.limit]
+
+    for r in range(1, args.repeat + 1):
+        run_once(client, args.model, args.prompt, records, run_dir_for(args.model, args.prompt, r), args.sleep)
 
 
 if __name__ == "__main__":

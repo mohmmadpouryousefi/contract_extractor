@@ -1,7 +1,13 @@
 """Compare model extractions with gold labels, field by field."""
 
+import json
 import re
 from difflib import SequenceMatcher
+from pathlib import Path
+
+import pandas as pd
+
+from contract_extractor.gold import clean_alias
 
 FIELDS = [
     "parties",
@@ -119,3 +125,59 @@ def outcome(counts: dict) -> str:
     if counts["fn"]:
         return "missed"
     return "correct"
+
+
+# ---------- whole runs ----------
+
+GOLD_PATH = Path("data/processed/gold.jsonl")
+
+
+def load_gold(split: str, path: Path = GOLD_PATH) -> list[dict]:
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    return [r for r in records if r["split"] == split]
+
+
+def evaluate_run(run_dir: Path, records: list[dict]) -> tuple[pd.DataFrame, list[str], list[dict]]:
+    """Score every (contract, field) of one run. Returns (rows, statuses, metas)."""
+    rows, statuses, metas = [], [], []
+    for rec in records:
+        path = run_dir / f"{rec['doc_id']}.json"
+        result = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"status": "missing"}
+        statuses.append(result["status"])
+        extraction = result.get("extraction") or {}  # failed docs: everything counts as "not predicted"
+        if result["status"] == "ok":
+            metas.append(result["meta"])
+
+        for field in FIELDS:
+            if field in rec["skip_fields"]:
+                continue
+            gold = rec["gold"][field]
+            pred = (extraction.get(field) or {}).get("value")
+            if field == "parties" and pred:
+                pred = [{**p, "alias": clean_alias(p.get("alias"))} for p in pred]
+            counts = score_field(field, gold, pred)
+            rows.append({"doc_id": rec["doc_id"], "field": field, **counts,
+                         "outcome": outcome(counts), "gold": json.dumps(gold), "pred": json.dumps(pred)})
+    return pd.DataFrame(rows), statuses, metas
+
+
+def summarize(rows: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Per-field precision/recall/F1 and the micro averages over all fields."""
+    summary = rows.groupby("field")[["tp", "fp", "fn", "tn"]].sum().reindex(FIELDS)
+    summary["precision"] = summary.tp / (summary.tp + summary.fp)
+    summary["recall"] = summary.tp / (summary.tp + summary.fn)
+    summary["f1"] = 2 * summary.precision * summary.recall / (summary.precision + summary.recall)
+    total = summary[["tp", "fp", "fn"]].sum()
+    p, r = total.tp / (total.tp + total.fp), total.tp / (total.tp + total.fn)
+    return summary, {"precision": p, "recall": r, "f1": 2 * p * r / (p + r)}
+
+
+def canonical(field: str, value) -> str:
+    """A comparable form of a predicted value, to check whether two runs gave the same answer."""
+    if value in (None, [], False) and field != "termination_for_convenience":
+        return "null"
+    if field == "parties":
+        return json.dumps(sorted(norm_name(p["name"]) for p in value))
+    if field == "governing_law":
+        return json.dumps(sorted(law_places(value)))
+    return json.dumps(value, sort_keys=True)

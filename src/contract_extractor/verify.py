@@ -1,7 +1,5 @@
 """Check that each quote the model returned really appears in the contract text."""
 
-import re
-
 from rapidfuzz import fuzz
 
 NEAR_MATCH_THRESHOLD = 90  # 0-100; below this the quote is treated as not found
