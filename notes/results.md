@@ -11,6 +11,4 @@
 | micro F1 | 0.90 | 0.93 | ⬆ | |
 | Cost | 214K input tokens | 221K | +3% | Longer prompt |
 | p95 latency | 5.05s | 4.70s | ≈ | |
-## v3 candidates
-- schema.py governing_law description contradicts prompt v2 ("US state or country name only" vs. "list all, separated by '; '").
-- effective_date: later specific start date of term/services/appointment = effective_date (WPP).
+
