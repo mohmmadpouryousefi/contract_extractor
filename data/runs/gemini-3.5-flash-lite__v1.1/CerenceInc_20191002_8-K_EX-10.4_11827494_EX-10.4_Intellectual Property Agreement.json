@@ -1,0 +1,55 @@
+{
+  "doc_id": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Nuance Communications, Inc.",
+          "alias": "Nuance"
+        },
+        {
+          "name": "Cerence Inc.",
+          "alias": "SpinCo"
+        }
+      ],
+      "quote": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 30
+      },
+      "quote": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 30
+      },
+      "quote": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")."
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "Subject to the terms and conditions of this Agreement, as of the Distribution Date, Nuance hereby grants to SpinCo and the members of the SpinCo Group a worldwide, non-exclusive, fully paid-up, perpetual and irrevocable, transferable (subject to ARTICLE VIII), sublicensable (subject to Section 3.01(g)) license under the Nuance Patents, solely to the extent that claims of the Nuance Patents cover products or services of the SpinCo Business in the SpinCo Field of Use, together with natural extensions and evolutions thereof, in each case to make, have made, use, sell, offer for sale, import and otherwise exploit such products and services, together with natural extensions and evolutions thereof."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "Any disputes relating to, arising out of or resulting from this Agreement, including to its execution, performance, or enforcement, shall be governed by, and construed in accordance with, the Laws of the State of Delaware, regardless of the Laws that might otherwise govern under applicable principles of conflicts of Laws thereof."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "Subject to Section 9.02, this Agreement may not be terminated except by an agreement in writing signed by a duly authorized officer of each of the Parties."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 2.83,
+    "input_tokens": 13642,
+    "output_tokens": 682,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "NUANCE COMMUNICATIONS, INC.",
+          "alias": "Nuance"
+        },
+        {
+          "name": "CERENCE INC.",
+          "alias": "SpinCo"
+        }
+      ],
+      "quote": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 30
+      },
+      "quote": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 30
+      },
+      "quote": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "Any disputes relating to, arising out of or resulting from this Agreement, including to its execution, performance, or enforcement, shall be governed by, and construed in accordance with, the Laws of the State of Delaware, regardless of the Laws that might otherwise govern under applicable principles of conflicts of Laws thereof."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be terminated by Nuance at any time, in its sole discretion, prior to the Distribution; provided, however, that this Agreement shall automatically terminate upon the termination of the Separation Agreement in accordance with its terms."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 4.91,
+    "input_tokens": 13976,
+    "output_tokens": 542,
+    "thinking_tokens": 0
+  }
+}

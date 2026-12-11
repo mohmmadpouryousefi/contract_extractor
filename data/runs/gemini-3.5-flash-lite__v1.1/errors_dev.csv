@@ -1,0 +1,18 @@
+doc_id,field,tp,fp,fn,tn,outcome,gold,pred
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,termination_for_convenience,0,1,0,0,extra,false,true
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",agreement_date,0,0,1,0,missed,"{""year"": 2018, ""month"": 10, ""day"": 3}",null
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,termination_for_convenience,0,1,0,0,extra,false,true
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",termination_for_convenience,0,1,0,0,extra,false,true
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,parties,2,0,1,0,missed,"[{""name"": ""Tate & Lyle Fermentation Products Ltd."", ""alias"": ""T&L""}, {""name"": ""Tate & Lyle PLC"", ""alias"": null}, {""name"": ""Igene Biotechnology, Inc."", ""alias"": ""Igene""}]","[{""name"": ""Tate & Lyle Fermentation Products Ltd."", ""alias"": ""T&L""}, {""name"": ""Igene Biotechnology, Inc."", ""alias"": ""Igene""}]"
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,expiration_date,0,1,0,0,extra,null,"""perpetual"""
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,effective_date,0,1,0,0,extra,null,"{""year"": 2019, ""month"": 9, ""day"": 30}"
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,expiration_date,0,1,0,0,extra,null,"""perpetual"""
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,termination_for_convenience,0,0,1,0,missed,true,false
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,parties,0,0,3,0,missed,"[{""name"": ""Web site owners"", ""alias"": ""Affiliates""}, {""name"": ""Software Publishers"", ""alias"": null}, {""name"": ""element 5 GmbH and its subsidiaries"", ""alias"": ""element 5""}]",null
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",expiration_date,0,0,1,0,missed,"{""year"": 2006, ""month"": 10, ""day"": null}",null
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,expiration_date,0,0,1,0,missed,"""perpetual""",null
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,governing_law,0,1,1,0,wrong,"""England""","""English"""
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,governing_law,0,1,1,0,wrong,"""Florida""","""State of New York, U.S.A."""
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,governing_law,0,0,1,0,missed,"""Virginia, Texas""",null
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,agreement_date,0,0,1,0,missed,"{""year"": 2008, ""month"": 10, ""day"": 1}",null
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,expiration_date,0,1,1,0,wrong,"{""year"": 2010, ""month"": 8, ""day"": 22}","{""year"": 2013, ""month"": 10, ""day"": 12}"

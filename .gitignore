@@ -8,6 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
-data/
+data/raw/
 .env
 .ipynb_checkpoints/

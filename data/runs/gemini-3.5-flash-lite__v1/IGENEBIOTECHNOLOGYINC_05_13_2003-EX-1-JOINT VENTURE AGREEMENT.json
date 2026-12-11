@@ -1,0 +1,55 @@
+{
+  "doc_id": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Tate & Lyle Fermentation Products Ltd.",
+          "alias": "T&L"
+        },
+        {
+          "name": "Igene Biotechnology, Inc.",
+          "alias": "Igene"
+        }
+      ],
+      "quote": "This Joint Venture Agreement (as amended, restated, supplemented or otherwise modified in accordance herewith, this \"Agreement\") is entered into as of March 18, 2003 and is by and between Tate & Lyle Fermentation Products Ltd., a corporation organized under the laws of England (\"T&L\") and a subsidiary of Tate & Lyle PLC, and Igene Biotechnology, Inc., a Maryland corporation (\"Igene\"; collectively with T&L, the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2003,
+        "month": 3,
+        "day": 18
+      },
+      "quote": "This Joint Venture Agreement (as amended, restated, supplemented or otherwise modified in accordance herewith, this \"Agreement\") is entered into as of March 18, 2003 and is by and between Tate & Lyle Fermentation Products Ltd., a corporation organized under the laws of England (\"T&L\") and a subsidiary of Tate & Lyle PLC, and Igene Biotechnology, Inc., a Maryland corporation (\"Igene\"; collectively with T&L, the \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2003,
+        "month": 3,
+        "day": 3
+      },
+      "quote": "\"EFFECTIVE DATE\" means 12:01 a.m. Eastern Standard Time on March 3, 2003."
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "The Parties envision the Joint Venture continuing in effect for an indefinite period, subject to termination in accordance with this Agreement."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed and construed in accordance with the laws of the State of Delaware, without reference to the conflicts of laws principles thereunder."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1",
+    "latency_s": 2.53,
+    "input_tokens": 15168,
+    "output_tokens": 551,
+    "thinking_tokens": 0
+  }
+}

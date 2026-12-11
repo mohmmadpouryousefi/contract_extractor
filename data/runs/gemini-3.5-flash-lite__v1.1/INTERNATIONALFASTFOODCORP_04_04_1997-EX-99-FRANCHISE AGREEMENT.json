@@ -1,0 +1,51 @@
+{
+  "doc_id": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "BURGER KING CORPORATION",
+          "alias": "BKC"
+        },
+        {
+          "name": "INTERNATIONAL FAST FOOD POLSKA SP ZO.O",
+          "alias": "the \"Franchisee\""
+        },
+        {
+          "name": "INTERNATIONAL FAST FOOD CORPORATION",
+          "alias": "the \"Principals\""
+        }
+      ],
+      "quote": "Between BURGER KING CORPORATION a company incorporated in Florida, United States of America with its principal office and place of business at 17777 Old Cutler Road, Miami, Florida, United States of America (\"BKC\") AND The party specified as the Franchisee on SCHEDULE 1 attached hereto (the \"Franchisee\") AND The party or parties specified as the Principals on SCHEDULE 1 attached hereto (collectively, the \"Principals\" and individually, a \"Principal\")"
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "State of New York, U.S.A.",
+      "quote": "Governing Law: State of New York, U.S.A."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 1.79,
+    "input_tokens": 27511,
+    "output_tokens": 366,
+    "thinking_tokens": 0
+  }
+}

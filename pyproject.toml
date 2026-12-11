@@ -1,7 +1,7 @@
 [project]
 name = "contract-extractor"
 version = "0.1.0"
-description = "Add your description here"
+description = "LLM-based structured extraction from legal contracts, with schema validation and field-level evaluation on CUAD"
 readme = "README.md"
 authors = [
     { name = "Mohammadtaghi Pouryousefi Koudehi", email = "a12407119@unet.univie.ac.at" }
@@ -10,8 +10,6 @@ requires-python = ">=3.12"
 dependencies = [
     "google-genai>=3.9.0",
     "huggingface-hub>=2.7.0",
-    "ipykernel>=7.4.0",
-    "jupyter>=1.1.1",
     "pandas>=3.1.2",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
@@ -26,5 +24,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
     "ruff>=0.17.7",
 ]

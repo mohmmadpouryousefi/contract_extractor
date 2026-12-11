@@ -139,11 +139,19 @@ notebooks/
 
 ## How to run
 
+The gold labels (`data/processed/gold.jsonl`) and every run's results (`data/runs/`) are committed, so the numbers above can be checked without an API key or the raw data:
+
 ```bash
 uv sync
+uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
+```
+
+To run new extractions:
+
+```bash
 echo "GEMINI_API_KEY=..." > .env
-uv run python scripts/download_data.py
-# run notebooks/01_explore.ipynb to build data/processed/gold.jsonl
+uv run python scripts/download_data.py   # raw CUAD text, not committed
+# optional: re-run notebooks/01_explore.ipynb to rebuild gold.jsonl
 uv run python scripts/run_extraction.py --model gemini-3.5-flash-lite --split dev
 uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
 ```

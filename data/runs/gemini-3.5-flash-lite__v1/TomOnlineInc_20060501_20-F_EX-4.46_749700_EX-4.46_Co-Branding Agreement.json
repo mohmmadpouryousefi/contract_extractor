@@ -1,0 +1,5 @@
+{
+  "doc_id": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+  "status": "schema_error",
+  "error": "2 validation errors for ContractExtraction\nexpiration_date.value.PartialDate\n  Input should be an object [type=model_type, input_value='2009-10-12', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type\nexpiration_date.value.literal['perpetual']\n  Input should be 'perpetual' [type=literal_error, input_value='2009-10-12', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+}

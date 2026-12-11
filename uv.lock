@@ -423,8 +423,6 @@ source = { editable = "." }
 dependencies = [
     { name = "google-genai" },
     { name = "huggingface-hub" },
-    { name = "ipykernel" },
-    { name = "jupyter" },
     { name = "pandas" },
     { name = "pydantic" },
     { name = "python-dotenv" },
@@ -432,6 +430,8 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "ipykernel" },
+    { name = "jupyter" },
     { name = "ruff" },
 ]
 
@@ -439,15 +439,17 @@ dev = [
 requires-dist = [
     { name = "google-genai", specifier = ">=3.9.0" },
     { name = "huggingface-hub", specifier = ">=2.7.0" },
-    { name = "ipykernel", specifier = ">=7.4.0" },
-    { name = "jupyter", specifier = ">=1.1.1" },
     { name = "pandas", specifier = ">=3.1.2" },
     { name = "pydantic", specifier = ">=2.14.4" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "ruff", specifier = ">=0.17.7" }]
+dev = [
+    { name = "ipykernel", specifier = ">=7.4.0" },
+    { name = "jupyter", specifier = ">=1.1.1" },
+    { name = "ruff", specifier = ">=0.17.7" },
+]
 
 [[package]]
 name = "cryptography"

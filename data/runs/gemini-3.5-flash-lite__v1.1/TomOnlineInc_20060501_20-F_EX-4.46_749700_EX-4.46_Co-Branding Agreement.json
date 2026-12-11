@@ -1,0 +1,71 @@
+{
+  "doc_id": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Skype Communications, S.A.",
+          "alias": "Skype"
+        },
+        {
+          "name": "Skype Technologies, S.A.",
+          "alias": "Skype Holding"
+        },
+        {
+          "name": "TOM Online (BVI) Limited",
+          "alias": "Online BVI"
+        },
+        {
+          "name": "TOM Online Inc.",
+          "alias": "Tom Holding"
+        },
+        {
+          "name": "Tel-Online Limited",
+          "alias": "Company"
+        }
+      ],
+      "quote": "THIS CO-BRANDING AGREEMENT (this \"Agreement\"), entered into on the 22nd day of August 2005 and effective as of the 22nd day of August 2005 (\"Effective Date\"), by and among (a) Skype Communications, S.A. (\"Skype\"), a limited company (société anonyme) incorporated in Luxembourg, with its principal place of business at 6 rue Adolphe Fischer, L-1520 Luxembourg, Luxembourg, (b) Skype Technologies, S.A. (\"Skype Holding\"), a limited company (société anonyme) incorporated in Luxembourg, with its principal place of business at 6 rue Adolphe Fischer, L-1520 Luxembourg; (c) TOM Online (BVI) Limited (\"Online BVI\"), a company incorporated in the British Virgin Islands with limited liability, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC; (d) TOM Online Inc. (\"Tom Holding\"), a company incorporated in the Cayman Islands with limited liability and listed on the NASDAQ National Market in the United States of America and the Growth Enterprise Market of The Stock Exchange of Hong Kong Limited, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC; and (e) Tel-Online Limited (\"Company\"), a company incorporated in the Cayman Islands, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 8,
+        "day": 22
+      },
+      "quote": "THIS CO-BRANDING AGREEMENT (this \"Agreement\"), entered into on the 22nd day of August 2005 and effective as of the 22nd day of August 2005 (\"Effective Date\"), by and among (a) Skype Communications, S.A. (\"Skype\"), a limited company (société anonyme) incorporated in Luxembourg, with its principal place of business at 6 rue Adolphe Fischer, L-1520 Luxembourg, Luxembourg, (b) Skype Technologies, S.A. (\"Skype Holding\"), a limited company (société anonyme) incorporated in Luxembourg, with its principal place of business at 6 rue Adolphe Fischer, L-1520 Luxembourg; (c) TOM Online (BVI) Limited (\"Online BVI\"), a company incorporated in the British Virgin Islands with limited liability, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC; (d) TOM Online Inc. (\"Tom Holding\"), a company incorporated in the Cayman Islands with limited liability and listed on the NASDAQ National Market in the United States of America and the Growth Enterprise Market of The Stock Exchange of Hong Kong Limited, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC; and (e) Tel-Online Limited (\"Company\"), a company incorporated in the Cayman Islands, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 8,
+        "day": 22
+      },
+      "quote": "THIS CO-BRANDING AGREEMENT (this \"Agreement\"), entered into on the 22nd day of August 2005 and effective as of the 22nd day of August 2005 (\"Effective Date\"), by and among (a) Skype Communications, S.A. (\"Skype\"), a limited company (société anonyme) incorporated in Luxembourg, with its principal place of business at 6 rue Adolphe Fischer, L-1520 Luxembourg, Luxembourg, (b) Skype Technologies, S.A. (\"Skype Holding\"), a limited company (société anonyme) incorporated in Luxembourg, with its principal place of business at 6 rue Adolphe Fischer, L-1520 Luxembourg; (c) TOM Online (BVI) Limited (\"Online BVI\"), a company incorporated in the British Virgin Islands with limited liability, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC; (d) TOM Online Inc. (\"Tom Holding\"), a company incorporated in the Cayman Islands with limited liability and listed on the NASDAQ National Market in the United States of America and the Growth Enterprise Market of The Stock Exchange of Hong Kong Limited, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC; and (e) Tel-Online Limited (\"Company\"), a company incorporated in the Cayman Islands, whose correspondence address is at 8th Floor, Tower W3, Oriental Plaza No.1 Dong Changan Avenue, Dong Chang District, Beijing 100738, PRC."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2013,
+        "month": 10,
+        "day": 12
+      },
+      "quote": "The term of this Agreement shall continue for a period of five years following the initial date of execution of the Memorandum, unless terminated earlier pursuant to Section 6.2 or Section 2.8 (\"Initial Term\")."
+    },
+    "governing_law": {
+      "value": "England and Wales",
+      "quote": "This Agreement will be governed by and construed in accordance with the laws of England and Wales, without regard to conflict of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 3.63,
+    "input_tokens": 23988,
+    "output_tokens": 1565,
+    "thinking_tokens": 0
+  }
+}

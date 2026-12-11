@@ -1,0 +1,59 @@
+{
+  "doc_id": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "IntriCon Corporation",
+          "alias": "IntriCon"
+        },
+        {
+          "name": "Dynamic Hearing Pty Ltd",
+          "alias": "Dynamic Hearing"
+        }
+      ],
+      "quote": "This Agreement is entered into and is effective as of the 1st day of October, 2008 (Commencement Date) by and between IntriCon Corporation, a Pennsylvania Corporation having a place of business at 1260 Red Fox Road, Arden Hills, Minnesota 55112 USA (hereinafter IntriCon) and Dynamic Hearing Pty Ltd a Corporation organized under the laws of Victoria, Australia and having a place of business at 2 Chapel Street, Richmond, Victoria 3121, Australia (hereinafter Dynamic Hearing) agree to collaborate with each other as a Strategic Alliance."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2008,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "This Agreement is entered into and is effective as of the 1st day of October, 2008 (Commencement Date) by and between IntriCon Corporation, a Pennsylvania Corporation having a place of business at 1260 Red Fox Road, Arden Hills, Minnesota 55112 USA (hereinafter IntriCon) and Dynamic Hearing Pty Ltd a Corporation organized under the laws of Victoria, Australia and having a place of business at 2 Chapel Street, Richmond, Victoria 3121, Australia (hereinafter Dynamic Hearing) agree to collaborate with each other as a Strategic Alliance."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2008,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "This Agreement is entered into and is effective as of the 1st day of October, 2008 (Commencement Date) by and between IntriCon Corporation, a Pennsylvania Corporation having a place of business at 1260 Red Fox Road, Arden Hills, Minnesota 55112 USA (hereinafter IntriCon) and Dynamic Hearing Pty Ltd a Corporation organized under the laws of Victoria, Australia and having a place of business at 2 Chapel Street, Richmond, Victoria 3121, Australia (hereinafter Dynamic Hearing) agree to collaborate with each other as a Strategic Alliance."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2013,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "The initial term of This Agreement shall be five (5) years from the date of execution and may be extended subject to satisfactory agreement on ongoing commercial terms, to be agreed two (2) months prior to the expiration of this Agreement."
+    },
+    "governing_law": {
+      "value": "Victoria, Australia",
+      "quote": "This Agreement is governed by the laws of Victoria, Australia and the parties submit to the jurisdiction of the courts of Victoria, Australia."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Subject to the provisions of 11.1, Dynamic Hearing may terminate this Agreement upon three (3) months written notice to IntriCon of such termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.21,
+    "input_tokens": 11791,
+    "output_tokens": 772,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Anixa Biosciences, Inc.",
+          "alias": "Anixa"
+        },
+        {
+          "name": "OntoChem GmbH",
+          "alias": "OntoChem"
+        }
+      ],
+      "quote": "This Collaboration Agreement (the \"Agreement\") is made as of April 14th, 2020 (the \"Effective Date\") by and between Anixa Biosciences, Inc., a Delaware corporation, located at 3150 Almaden Expressway, Suite 250, San Jose, CA 95118, U.S.A. (\"Anixa\"), and OntoChem GmbH, a German limited liability company, located at Blücherstr. 24, D-06120 Halle (Saale), Germany (\"OntoChem\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 4,
+        "day": 14
+      },
+      "quote": "This Collaboration Agreement (the \"Agreement\") is made as of April 14th, 2020 (the \"Effective Date\") by and between Anixa Biosciences, Inc., a Delaware corporation, located at 3150 Almaden Expressway, Suite 250, San Jose, CA 95118, U.S.A. (\"Anixa\"), and OntoChem GmbH, a German limited liability company, located at Blücherstr. 24, D-06120 Halle (Saale), Germany (\"OntoChem\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 4,
+        "day": 14
+      },
+      "quote": "This Collaboration Agreement (the \"Agreement\") is made as of April 14th, 2020 (the \"Effective Date\") by and between Anixa Biosciences, Inc., a Delaware corporation, located at 3150 Almaden Expressway, Suite 250, San Jose, CA 95118, U.S.A. (\"Anixa\"), and OntoChem GmbH, a German limited liability company, located at Blücherstr. 24, D-06120 Halle (Saale), Germany (\"OntoChem\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement and the rights and obligations of the Parties hereunder will be governed by the laws of the State of Delaware without regard to the conflict of laws provisions of any jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be terminated by Anixa, without cause, upon at least thirty (30) days written notice to OntoChem."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.03,
+    "input_tokens": 8812,
+    "output_tokens": 699,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Magenta Therapeutics, Inc.",
+          "alias": "Magenta"
+        },
+        {
+          "name": "Bachem Americas, Inc.",
+          "alias": "Bachem"
+        }
+      ],
+      "quote": "This Master Development and Manufacturing Agreement (including all appendices hereto, this \"Agreement\") is entered into as of February 13, 2018 (the \"Effective Date\") by and between Magenta Therapeutics, Inc., a Delaware corporation having offices at 50 Hampshire Street, 8t h Floor, Cambridge, MA 02139 (\"Magenta\"), and Bachem Americas, Inc., a California corporation, having offices at 3132 Kashiwa Street, Torrance, CA 90505 (\"Bachem\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 2,
+        "day": 13
+      },
+      "quote": "This Master Development and Manufacturing Agreement (including all appendices hereto, this \"Agreement\") is entered into as of February 13, 2018 (the \"Effective Date\") by and between Magenta Therapeutics, Inc., a Delaware corporation having offices at 50 Hampshire Street, 8t h Floor, Cambridge, MA 02139 (\"Magenta\"), and Bachem Americas, Inc., a California corporation, having offices at 3132 Kashiwa Street, Torrance, CA 90505 (\"Bachem\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 2,
+        "day": 13
+      },
+      "quote": "This Master Development and Manufacturing Agreement (including all appendices hereto, this \"Agreement\") is entered into as of February 13, 2018 (the \"Effective Date\") by and between Magenta Therapeutics, Inc., a Delaware corporation having offices at 50 Hampshire Street, 8t h Floor, Cambridge, MA 02139 (\"Magenta\"), and Bachem Americas, Inc., a California corporation, having offices at 3132 Kashiwa Street, Torrance, CA 90505 (\"Bachem\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2023,
+        "month": 2,
+        "day": 13
+      },
+      "quote": "This Agreement shall commence on the Effective Date and shall extend for a period of Five (5) years thereafter (\"Initial Term\"), unless this Agreement is terminated earlier as provided herein or is extended by mutual written agreement of the Parties."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement will be construed and interpreted and its performance governed by the laws of the State of New York, without giving effect to its conflict of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement or any Project Plan may be terminated: (a) by Magenta for any reason upon [***] written notice to Bachem;"
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1",
+    "latency_s": 4.42,
+    "input_tokens": 15077,
+    "output_tokens": 745,
+    "thinking_tokens": 0
+  }
+}
