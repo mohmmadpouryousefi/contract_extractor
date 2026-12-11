@@ -45,7 +45,7 @@ Other WPPPLC errors, stable across all runs: governing_law "English" vs. gold "E
 ## Quote verification (v2, dev)
 
 - 90/90 extracted values have a quote found in the contract text → no fabricated evidence.
-- All 8 errors where the model returned a value have verified quotes → these are interpretation errors (right text, wrong reading), not hallucinations. The other 7 errors are missed values (null), which have no quote to check.
+- v2 has 12 field-level errors on dev. All 8 where the model returned a value have verified quotes → these are interpretation errors (right text, wrong reading), not hallucinations. The other 4 are missed values (null), which have no quote to check.
 - Quote verification is necessary but not sufficient; need other signals (run-to-run consistency, model disagreement, cross-field checks).
 
 ## v3 candidates

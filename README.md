@@ -2,7 +2,7 @@
 
 Extracts structured fields from commercial contracts with an LLM, validates the output against a typed schema, and measures accuracy field by field against expert labels.
 
-> **Status:** work in progress. Text pipeline, evaluation and two prompt iterations are done on the dev set. Quote verification, model comparison, the PDF path and the final test-set score are still open (see [Roadmap](#roadmap)).
+> **Status:** work in progress. Text pipeline, evaluation, two prompt iterations and quote verification are done on the dev set. Repeated runs, model comparison, the PDF path and the final test-set score are still open (see [Roadmap](#roadmap)).
 
 ## Why this project
 
@@ -40,8 +40,9 @@ contract text ──► Gemini (structured output, JSON Schema from Pydantic)
                         ▼
            result cached per contract (data/runs/<model>__<prompt_version>/)
                         │
-                        ▼
-              field-level evaluation vs. CUAD labels ──► metrics + error CSV
+                        ├──► field-level evaluation vs. CUAD labels ──► metrics + error CSV
+                        │
+                        └──► quote verification vs. contract text ──► grounded / not found
 ```
 
 - Every field is returned as `{value, quote}`: the value plus the sentence it came from, copied from the contract.
@@ -54,7 +55,7 @@ contract text ──► Gemini (structured output, JSON Schema from Pydantic)
 | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Send the whole contract, no chunking                        | The longest contract (~84k tokens) fits in the context window. Splitting risks losing links between clauses (e.g. a term defined relative to the Effective Date).                      |
 | **Partial dates** (`year` required, `month`/`day` optional) | CUAD has dates like `[]/[]/2015`. A full `date` type would force the model to invent a month and day.                                                                                  |
-| `quote` for every field                                     | Makes each value checkable, and is the basis for detecting invented values (see Roadmap).                                                                                              |
+| `quote` for every field                                     | Makes each value checkable against the source, automatically (see [Quote verification](#quote-verification)).                                                                         |
 | `"perpetual"` as a one-value `enum`, not `const`            | Gemini ignored `const`, and the model returned a free string (`"2009-10-12"`). Pydantic validation caught it. Lesson: check which JSON Schema features the provider actually supports. |
 | Two-digit years: `≤ 30 → 20xx`, otherwise `19xx`            | CUAD contracts date from the 1990s to 2020.                                                                                                                                            |
 | 15 of 1,200 gold labels excluded from scoring               | Unfilled templates (`dated ____, 20__`): the correct answer is undefined, so scoring them would add noise.                                                                             |
@@ -106,19 +107,38 @@ Per field, v1.1 → v2 (F1):
 - An earlier version of the evaluation under-counted correct answers (spelling variants, `England and Wales`). Fixing it raised v1.1 from 0.87 to 0.90 with **no change to the model output**. All rows above use the same, fixed evaluation.
 - v2 was written from dev-set errors, so the dev scores are optimistic. The held-out test set gives the real number.
 - With 20 contracts, one contract is 5% of a field's score. Differences of one or two cases are noise.
-- v2 improved five fields and **made `effective_date` worse**, which the micro average alone would hide.
+- The `effective_date` drop is **a single contract** whose answer flips between runs: v1 and v1.1 have the same prompt and still disagree on it. It is more likely run-to-run noise than a v2 regression; repeated runs will confirm.
 
 Cost and speed (v2, 20 contracts): 221k input / 13k output tokens; latency p50 2.2 s, p95 4.7 s. The longer v2 prompt adds ~3% input tokens.
 
-## Error analysis (highlights)
+## Quote verification
 
-Most errors came from **unclear field definitions**, not from the model misreading the text:
+Every quote is checked against the contract text: whitespace, case and quote characters are normalized, then an exact match is tried, then a fuzzy match (`rapidfuzz` partial ratio ≥ 90). Each extracted value gets a status: `verified`, `near`, `not_found` (possible fabrication) or `no_quote` (value without evidence).
+
+**Result (v2, dev):** all **90 of 90** extracted values have a quote that appears in the contract. All 8 errors where the model returned a value had verified quotes, so the model found the right passage and misread it; it did not invent text.
+
+So quote verification is a necessary safety net but **not sufficient to catch errors** on this data. Interpretation errors need other signals that also work without gold labels: run-to-run consistency, disagreement between models, and cross-field checks (e.g. expiration before effective date).
+
+## Error analysis
+
+v1 → v2 fixed errors that came from **unclear field definitions**, not from the model misreading the text:
 
 - **A perpetual _license_ is not a perpetual _agreement_.** The model marked a contract perpetual because it granted a "perpetual and irrevocable license".
 - **Conditional vs. at-will termination.** A right to terminate only after failed price negotiations is not termination for convenience.
-- **Durations need computing.** "Eighteen (18) months" was left empty instead of being turned into an end date.
-- **Suspected label errors in CUAD** (kept as-is, logged): a party misspelled as `FRE Networks` instead of `FTE Networks`; "Either Party shall have the right to terminate this Agreement with notice" labeled as _no_ termination for convenience.
-- **Possible invented value:** governing law returned as New York with a quote that doesn't appear to match the contract, which says Florida. Automatic quote verification will check this.
+- **Date patterns.** "Made and entered into this 1st day of October, 2008" and "dated effective October 3, 2018" were missed as agreement dates.
+
+The **12 field-level errors that remain in v2** fall into these groups:
+
+| Group                                    | Errors | Example                                                                                                                                                                         |
+| ---------------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Suspected CUAD label error               | 4      | "Either Party shall have the right to terminate this Agreement with notice" labeled as _no_ termination for convenience; arbitration venues labeled as governing law.          |
+| Model ignores an explicit instruction    | 2      | "English law" returned as `English`, although the prompt says "England, not English".                                                                                         |
+| Date arithmetic                          | 2      | "Eighteen (18) months" from a start date known only to the month is left empty.                                                                                                 |
+| Ambiguous definition                     | 2      | Ending a month-to-month renewal by notice counted as termination for convenience.                                                                                               |
+| Contradiction inside the contract        | 1      | Body clause says Florida law; a summary table in the same contract says "Governing Law: State of New York". The model took the table; CUAD took the clause.                    |
+| Unstable across runs                     | 1      | Signing date vs. later start date for `effective_date` (see above).                                                                                                             |
+
+The suspected label errors are kept in the score. The contradiction case shows a design point for production use: when a document contradicts itself, the system should flag it for human review instead of picking one value. Details and evidence for every case are in [`notes/error_analysis.md`](notes/error_analysis.md).
 
 ## Project structure
 
@@ -128,29 +148,36 @@ src/contract_extractor/
   gold.py        converts CUAD labels into the schema's format
   extract.py     prompt + Gemini call
   evaluate.py    matching rules and TP/FP/FN scoring
+  verify.py      quote normalization and matching against the contract text
 scripts/
   download_data.py
   run_extraction.py
   evaluate.py
+  verify_quotes.py
 notebooks/
   01_explore.ipynb       data exploration, gold labels, dev/test split
   02_inspect_runs.ipynb  side-by-side inspection and error analysis
+notes/
+  error_analysis.md      every analyzed error with evidence, and candidates for the next prompt
+  results.md             run-by-run comparison tables
 ```
 
 ## How to run
 
-The gold labels (`data/processed/gold.jsonl`) and every run's results (`data/runs/`) are committed, so the numbers above can be checked without an API key or the raw data:
+The gold labels (`data/processed/gold.jsonl`) and every run's results (`data/runs/`) are committed, so the scores above can be checked without an API key or the raw data:
 
 ```bash
 uv sync
 uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
 ```
 
-To run new extractions:
+Quote verification and new extractions need the raw contract text:
 
 ```bash
-echo "GEMINI_API_KEY=..." > .env
 uv run python scripts/download_data.py   # raw CUAD text, not committed
+uv run python scripts/verify_quotes.py --run gemini-3.5-flash-lite__v2 --split dev
+
+echo "GEMINI_API_KEY=..." > .env
 # optional: re-run notebooks/01_explore.ipynb to rebuild gold.jsonl
 uv run python scripts/run_extraction.py --model gemini-3.5-flash-lite --split dev
 uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
@@ -158,10 +185,11 @@ uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
 
 ## Roadmap
 
-- [ ] Repeated runs (3×) per version: report mean ± spread per field and list unstable contracts
-- [ ] Investigate the `effective_date` regression in v2
-- [ ] **Quote verification:** flag values whose quote does not appear in the contract (hallucination check)
+- [x] **Quote verification:** 90/90 quotes grounded; remaining errors are interpretation errors
+- [x] Investigate the `effective_date` drop in v2: a single contract that flips between runs
+- [ ] Repeated runs (3×) per version: report mean ± spread per field and list unstable contracts; check whether instability predicts errors
 - [ ] Compare `gemini-3.5-flash-lite` with `gemini-3.8-flash` (accuracy vs. cost and latency)
+- [ ] Prompt v3 from the candidates in `notes/error_analysis.md`, only where repeated runs show a stable pattern
 - [ ] PDF path: OCR + LLM vs. sending the PDF to a multimodal model
 - [ ] Final score on the held-out test set (50 contracts)
 
