@@ -1,0 +1,55 @@
+{
+  "doc_id": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Zounds Hearing, Inc.",
+          "alias": "Subcontractor"
+        },
+        {
+          "name": "InnerScope Hearing Technologies, Inc.",
+          "alias": "Manufacturer"
+        }
+      ],
+      "quote": "This MANUFACTURING, DESIGN AND MARKETING AGREEMENT (this \"Agreement\") is entered into by and between Zounds Hearing, Inc., a Delaware corporation (\"Subcontractor\") and InnerScope Hearing Technologies, Inc., a Nevada corporation, (the \"Manufacturer\") Manufacturer dated effective October 3, 2018 (the \"Effective Date\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 10,
+        "day": 3
+      },
+      "quote": "This MANUFACTURING, DESIGN AND MARKETING AGREEMENT (this \"Agreement\") is entered into by and between Zounds Hearing, Inc., a Delaware corporation (\"Subcontractor\") and InnerScope Hearing Technologies, Inc., a Nevada corporation, (the \"Manufacturer\") Manufacturer dated effective October 3, 2018 (the \"Effective Date\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2028,
+        "month": 10,
+        "day": 3
+      },
+      "quote": "Subject to earlier termination as provided in this Agreement, the initial term of this Agreement shall be for a period beginning on the Effective Date and ending ten (10) years thereafter unless this Agreement is terminated earlier as provided herein."
+    },
+    "governing_law": {
+      "value": "Arizona",
+      "quote": "The Parties agree that this Agreement shall be governed by and construed in accordance with the laws of the State of Arizona without regard to conflicts of law provisions thereof or any other applicable law and that exclusive venue shall be in the federal or state courts located in Maricopa County, Arizona."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "Either Party may terminate this Agreement and either may terminate a purchase order, effective upon written notice in any of the following events: (a) the other Party materially breaches this Agreement and such breach remains uncured for thirty (30) days following written notice of breach to the breaching Party; (b) the other Party..."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 1.75,
+    "input_tokens": 9425,
+    "output_tokens": 571,
+    "thinking_tokens": 0
+  }
+}

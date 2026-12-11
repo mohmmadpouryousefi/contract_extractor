@@ -1,0 +1,55 @@
+{
+  "doc_id": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "On2 Technologies, Inc.",
+          "alias": "On2"
+        },
+        {
+          "name": "Wildform, Inc.",
+          "alias": "Wildform"
+        }
+      ],
+      "quote": "SUPPORT AND MAINTENANCE AGREEMENT dated as of April __, 2005 (the \"Effective Date\"), between On2 Technologies, Inc., a Delaware corporation (\"On2\"), and Wildform, Inc., a California corporation (\"Wildform\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 4,
+        "day": null
+      },
+      "quote": "SUPPORT AND MAINTENANCE AGREEMENT dated as of April __, 2005 (the \"Effective Date\"), between On2 Technologies, Inc., a Delaware corporation (\"On2\"), and Wildform, Inc., a California corporation (\"Wildform\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 4,
+        "day": null
+      },
+      "quote": "SUPPORT AND MAINTENANCE AGREEMENT dated as of April __, 2005 (the \"Effective Date\"), between On2 Technologies, Inc., a Delaware corporation (\"On2\"), and Wildform, Inc., a California corporation (\"Wildform\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law or conflict of law provision or rule whether such provision or rule is that of the State of New York or any other jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 1.47,
+    "input_tokens": 12672,
+    "output_tokens": 473,
+    "thinking_tokens": 0
+  }
+}

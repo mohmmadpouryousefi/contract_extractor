@@ -1,0 +1,118 @@
+doc_id,field,n_answers,n_correct,gold,stable,pattern
+ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT,agreement_date,1,3,"{""year"": 2020, ""month"": 4, ""day"": 14}",True,always correct
+ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT,effective_date,1,3,"{""year"": 2020, ""month"": 4, ""day"": 14}",True,always correct
+ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT,expiration_date,1,3,null,True,always correct
+ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT,governing_law,1,3,"""Delaware""",True,always correct
+ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT,parties,1,3,"[{""name"": ""Anixa Biosciences, Inc."", ""alias"": ""Anixa""}, {""name"": ""OntoChem GmbH"", ""alias"": ""OntoChem""}]",True,always correct
+ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,agreement_date,1,3,"{""year"": 1992, ""month"": 5, ""day"": 20}",True,always correct
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,effective_date,1,3,null,True,always correct
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,expiration_date,2,2,null,False,sometimes wrong
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,governing_law,1,3,"""Arkansas""",True,always correct
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,parties,1,3,"[{""name"": ""Arkansas Western Pipeline Company"", ""alias"": ""Transporter""}, {""name"": ""Associated Natural Gas Company"", ""alias"": ""Shipper""}]",True,always correct
+ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT,termination_for_convenience,1,0,false,True,always wrong
+ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement,agreement_date,1,3,"{""year"": 2017, ""month"": 11, ""day"": 27}",True,always correct
+ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement,effective_date,1,3,"{""year"": 2018, ""month"": 4, ""day"": 1}",True,always correct
+ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement,expiration_date,1,3,"{""year"": 2023, ""month"": 2, ""day"": 28}",True,always correct
+ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement,governing_law,1,3,null,True,always correct
+ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement,parties,1,3,"[{""name"": ""Jacksonville Jaguars, LLC"", ""alias"": ""Club""}, {""name"": ""The ARC Group, Inc."", ""alias"": ""Sponser""}]",True,always correct
+ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement,termination_for_convenience,1,3,false,True,always correct
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,agreement_date,1,3,"{""year"": 2019, ""month"": 9, ""day"": 30}",True,always correct
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,effective_date,1,0,null,True,always wrong
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,expiration_date,1,3,null,True,always correct
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,governing_law,1,3,"""Delaware""",True,always correct
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,parties,1,3,"[{""name"": ""NUANCE COMMUNICATIONS, INC"", ""alias"": ""Nuance""}, {""name"": ""CERENCE INC."", ""alias"": ""SpinCo""}]",True,always correct
+CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,termination_for_convenience,1,3,true,True,always correct
+EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement,agreement_date,1,3,"{""year"": 2000, ""month"": 5, ""day"": 22}",True,always correct
+EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement,effective_date,1,3,"{""year"": 2000, ""month"": 5, ""day"": 22}",True,always correct
+EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement,expiration_date,1,3,"{""year"": 2002, ""month"": 5, ""day"": 22}",True,always correct
+EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement,governing_law,1,3,"""California""",True,always correct
+EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement,parties,1,3,"[{""name"": ""WOMEN.COM NETWORKS, INC."", ""alias"": ""Women.com""}, {""name"": ""EDIETS.COM, INC."", ""alias"": ""eDiets""}]",True,always correct
+EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement,termination_for_convenience,1,3,false,True,always correct
+"FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",agreement_date,1,3,"{""year"": 2016, ""month"": 2, ""day"": 17}",True,always correct
+"FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",effective_date,1,3,"{""year"": 2016, ""month"": 2, ""day"": 17}",True,always correct
+"FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",expiration_date,1,3,"{""year"": 2019, ""month"": 2, ""day"": 16}",True,always correct
+"FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",governing_law,1,3,"""Texas""",True,always correct
+"FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",parties,1,3,"[{""name"": ""EDGE Communication Solutions, LLC"", ""alias"": ""EDGE""}, {""name"": ""FRE Networks, Inc."", ""alias"": ""FTE""}]",True,always correct
+"FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",termination_for_convenience,1,3,true,True,always correct
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,agreement_date,1,3,"{""year"": 2020, ""month"": 1, ""day"": 2}",True,always correct
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,effective_date,1,3,"{""year"": 2020, ""month"": 1, ""day"": 2}",True,always correct
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,expiration_date,1,3,"{""year"": 2021, ""month"": 1, ""day"": 2}",True,always correct
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,governing_law,1,3,"""Florida""",True,always correct
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,parties,1,3,"[{""name"": ""Global Technologies, Ltd"", ""alias"": ""Company""}, {""name"": ""Timothy Cabrera"", ""alias"": ""Consultant""}]",True,always correct
+GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT,termination_for_convenience,1,0,false,True,always wrong
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,agreement_date,1,3,"{""year"": 2003, ""month"": 3, ""day"": 18}",True,always correct
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,effective_date,1,3,"{""year"": 2003, ""month"": 3, ""day"": 3}",True,always correct
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,expiration_date,2,1,null,False,sometimes wrong
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,governing_law,1,3,"""Delaware""",True,always correct
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,parties,1,3,"[{""name"": ""Tate & Lyle Fermentation Products Ltd."", ""alias"": ""T&L""}, {""name"": ""Tate & Lyle PLC"", ""alias"": null}, {""name"": ""Igene Biotechnology, Inc."", ""alias"": ""Igene""}]",True,always correct
+IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,agreement_date,1,3,null,True,always correct
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,effective_date,1,3,null,True,always correct
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,expiration_date,1,3,null,True,always correct
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,governing_law,1,0,"""Florida""",True,always wrong
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,parties,2,3,"[{""name"": ""BURGER  KING  CORPORATION"", ""alias"": ""BKC""}, {""name"": ""INTERNATIONAL FAST FOOD POLSKA SP ZO.0"", ""alias"": ""Franchisee""}, {""name"": ""INTERNATIONAL FAST FOOD                                           CORPORATION"", ""alias"": ""Principals""}]",False,always correct
+INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",agreement_date,1,3,"{""year"": 2020, ""month"": 1, ""day"": 20}",True,always correct
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",effective_date,1,3,"{""year"": 2020, ""month"": 1, ""day"": 20}",True,always correct
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",expiration_date,1,3,"{""year"": 2025, ""month"": 1, ""day"": 20}",True,always correct
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",governing_law,1,3,"""New York""",True,always correct
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",parties,1,3,"[{""name"": ""HOVIONE INTER AG"", ""alias"": ""HOVIONE""}, {""name"": ""INTERSECT ENT, Inc."", ""alias"": ""INTERSECT""}]",True,always correct
+"INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",termination_for_convenience,2,1,false,False,sometimes wrong
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,agreement_date,1,3,"{""year"": 2008, ""month"": 10, ""day"": 1}",True,always correct
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,effective_date,1,3,"{""year"": 2008, ""month"": 10, ""day"": 1}",True,always correct
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,expiration_date,1,3,"{""year"": 2013, ""month"": 10, ""day"": 1}",True,always correct
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,governing_law,1,3,"""Victoria, Australia""",True,always correct
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,parties,1,3,"[{""name"": ""IntriCon Corporation"", ""alias"": ""IntriCon""}, {""name"": ""Dynamic Hearing Pty Ltd"", ""alias"": ""Dynamic Hearing""}]",True,always correct
+INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement,termination_for_convenience,1,3,true,True,always correct
+"Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",agreement_date,1,3,"{""year"": 2018, ""month"": 2, ""day"": 13}",True,always correct
+"Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",effective_date,1,3,"{""year"": 2018, ""month"": 2, ""day"": 13}",True,always correct
+"Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",expiration_date,1,3,"{""year"": 2023, ""month"": 2, ""day"": 13}",True,always correct
+"Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",governing_law,1,3,"""New York""",True,always correct
+"Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",parties,1,3,"[{""name"": ""Magenta Therapeutics, Inc."", ""alias"": ""Magenta""}, {""name"": ""Bachem Americas, Inc."", ""alias"": ""Bachem""}]",True,always correct
+"Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement",termination_for_convenience,1,3,true,True,always correct
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",agreement_date,1,3,"{""year"": 2005, ""month"": 4, ""day"": null}",True,always correct
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",effective_date,1,3,"{""year"": 2005, ""month"": 4, ""day"": null}",True,always correct
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",expiration_date,1,0,"{""year"": 2006, ""month"": 10, ""day"": null}",True,always wrong
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",governing_law,1,3,"""New York""",True,always correct
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",parties,1,3,"[{""name"": ""On2 Technologies, Inc."", ""alias"": ""On2""}, {""name"": ""Wildform, Inc."", ""alias"": ""Wildform""}]",True,always correct
+"ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",termination_for_convenience,1,3,false,True,always correct
+SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT,governing_law,1,3,"""New York""",True,always correct
+SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT,parties,1,3,"[{""name"": ""Slinger Bag Inc."", ""alias"": ""Company""}, {""name"": ""Aitan Zacharin"", ""alias"": ""Consultant""}]",True,always correct
+SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,agreement_date,1,3,null,True,always correct
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,effective_date,1,3,null,True,always correct
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,expiration_date,1,3,"""perpetual""",True,always correct
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,governing_law,1,3,"""Germany""",True,always correct
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,parties,1,0,"[{""name"": ""Web site owners"", ""alias"": ""Affiliates""}, {""name"": ""Software Publishers"", ""alias"": null}, {""name"": ""element 5 GmbH and its subsidiaries"", ""alias"": ""element 5""}]",True,always wrong
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,termination_for_convenience,1,3,true,True,always correct
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,agreement_date,1,3,"{""year"": 2005, ""month"": 8, ""day"": 22}",True,always correct
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,effective_date,1,3,"{""year"": 2005, ""month"": 8, ""day"": 22}",True,always correct
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,expiration_date,2,0,"{""year"": 2010, ""month"": 8, ""day"": 22}",False,always wrong
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,governing_law,1,3,"""England, United Kingdom; Wales, United Kingdom""",True,always correct
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,parties,1,3,"[{""name"": ""Skype Communications, S.A."", ""alias"": ""Skype""}, {""name"": ""Skype Technologies, S.A."", ""alias"": ""Skype Holding""}, {""name"": ""TOM Online"", ""alias"": ""Online BVI""}, {""name"": ""TOM Online Inc."", ""alias"": ""Tom Holding""}, {""name"": ""Tel Online Limited"", ""alias"": ""Company""}]",True,always correct
+TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,termination_for_convenience,1,3,false,True,always correct
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,agreement_date,1,3,null,True,always correct
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,effective_date,1,3,null,True,always correct
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,expiration_date,1,3,null,True,always correct
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,governing_law,1,0,"""Virginia, Texas""",True,always wrong
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,parties,1,3,"[{""name"": ""NETWORK  1 FINANCIAL, INC."", ""alias"": ""NETWORK  1""}, {""name"": ""Payment Data  Systems,  Inc."", ""alias"": ""AFFILIATE""}]",True,always correct
+UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2,termination_for_convenience,1,3,false,True,always correct
+"VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",agreement_date,1,3,"{""year"": 2017, ""month"": 8, ""day"": 16}",True,always correct
+"VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",effective_date,1,3,null,True,always correct
+"VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",expiration_date,1,3,null,True,always correct
+"VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",governing_law,1,3,null,True,always correct
+"VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",parties,1,3,"[{""name"": ""VIVINT SOLAR, INC."", ""alias"": ""VivintSolar""}, {""name"": ""VIVINT, INC."", ""alias"": ""Vivint""}]",True,always correct
+"VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",termination_for_convenience,1,3,false,True,always correct
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,agreement_date,1,3,"{""year"": 2019, ""month"": 10, ""day"": 1}",True,always correct
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,effective_date,3,1,"{""year"": 2020, ""month"": 1, ""day"": 27}",False,sometimes wrong
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,expiration_date,1,0,"""perpetual""",True,always wrong
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,governing_law,2,1,"""England""",False,sometimes wrong
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,parties,1,3,"[{""name"": ""WPP 2005 LIMITED"", ""alias"": ""Company""}, {""name"": ""JOHN ROGERS"", ""alias"": ""Executive""}]",True,always correct
+WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",agreement_date,1,3,"{""year"": 2018, ""month"": 10, ""day"": 3}",True,always correct
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",effective_date,1,3,"{""year"": 2018, ""month"": 10, ""day"": 3}",True,always correct
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",expiration_date,1,3,"{""year"": 2028, ""month"": 10, ""day"": 3}",True,always correct
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",governing_law,1,3,"""Arizona""",True,always correct
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",parties,1,3,"[{""name"": ""Zounds Hearing, Inc."", ""alias"": ""Subcontractor""}, {""name"": ""InnerScope Hearing Technologies, Inc."", ""alias"": null}]",True,always correct
+"Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",termination_for_convenience,1,3,false,True,always correct

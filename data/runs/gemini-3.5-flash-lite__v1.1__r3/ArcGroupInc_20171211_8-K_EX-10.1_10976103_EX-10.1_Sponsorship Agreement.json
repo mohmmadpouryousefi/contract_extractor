@@ -1,0 +1,59 @@
+{
+  "doc_id": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Jacksonville Jaguars, LLC",
+          "alias": "Club"
+        },
+        {
+          "name": "The ARC Group, Inc.",
+          "alias": "Sponsor"
+        }
+      ],
+      "quote": "This Sponsorship Agreement (this \"Agreement\") is entered into as of November 27, 2017 (the \"Execution Date\") by and between Jacksonville Jaguars, LLC, a Delaware limited liability company (\"Club\"), and The ARC Group, Inc., a Florida corporation (owner and operator of Dick's Wings and Grill) (\"Sponsor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 11,
+        "day": 27
+      },
+      "quote": "This Sponsorship Agreement (this \"Agreement\") is entered into as of November 27, 2017 (the \"Execution Date\") by and between Jacksonville Jaguars, LLC, a Delaware limited liability company (\"Club\"), and The ARC Group, Inc., a Florida corporation (owner and operator of Dick's Wings and Grill) (\"Sponsor\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "The term of this Agreement (the \"Term\") shall commence as of April 1, 2018 (the \"Effective Date\") and shall expire upon the later of: (a) the conclusion of the 2022/23 NFL season and (b) the last day in February, 2023 (such expiration date, the \"Scheduled Expiration Date\"), unless sooner terminated pursuant to the terms of this Agreement."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2023,
+        "month": 2,
+        "day": 28
+      },
+      "quote": "The term of this Agreement (the \"Term\") shall commence as of April 1, 2018 (the \"Effective Date\") and shall expire upon the later of: (a) the conclusion of the 2022/23 NFL season and (b) the last day in February, 2023 (such expiration date, the \"Scheduled Expiration Date\"), unless sooner terminated pursuant to the terms of this Agreement."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 1.68,
+    "input_tokens": 3912,
+    "output_tokens": 625,
+    "thinking_tokens": 0
+  }
+}

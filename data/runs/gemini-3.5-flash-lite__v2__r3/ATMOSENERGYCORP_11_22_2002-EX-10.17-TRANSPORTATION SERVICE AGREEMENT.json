@@ -1,0 +1,55 @@
+{
+  "doc_id": "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Arkansas Western Pipeline Company",
+          "alias": "Transporter"
+        },
+        {
+          "name": "Associated Natural Gas Company, a division of Arkansas Western Gas Company",
+          "alias": "Shipper"
+        }
+      ],
+      "quote": "THIS AGREEMENT (\"Agreement\"), entered into on May 20, 1992, is between Arkansas Western Pipeline Company (\"Transporter\"), an Arkansas corporation, and Associated Natural Gas Company, a division of Arkansas Western Gas Company, (\"Shipper\");"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1992,
+        "month": 5,
+        "day": 20
+      },
+      "quote": "THIS AGREEMENT (\"Agreement\"), entered into on May 20, 1992, is between Arkansas Western Pipeline Company (\"Transporter\"), an Arkansas corporation, and Associated Natural Gas Company, a division of Arkansas Western Gas Company, (\"Shipper\");"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2003,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "AWP FT dated 5/20/92                    13,370 MMBtu/d          07/31/2003"
+    },
+    "governing_law": {
+      "value": "Arkansas",
+      "quote": "This Agreement and the rights and duties of Transporter and Shipper hereunder shall be governed by and interpreted in accordance with the laws of the State of Arkansas, without recourse to the law governing conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Thereafter, this Agreement shall be effective month to month, until terminated by Transporter or Shipper upon the following written notice to the other specifying a termination date: sixty (60) days for interruptible transportation under Rate Schedule ITS and 180 days for firm transportation under Rate Schedule FTS."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.58,
+    "input_tokens": 5167,
+    "output_tokens": 521,
+    "thinking_tokens": 0
+  }
+}

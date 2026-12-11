@@ -1,0 +1,55 @@
+{
+  "doc_id": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "WPP 2005 LIMITED",
+          "alias": "the Company"
+        },
+        {
+          "name": "JOHN ROGERS",
+          "alias": "the Executive"
+        }
+      ],
+      "quote": "BETWEEN: (1) WPP 2005 LIMITED (registered number 01003653) whose registered office is at Sea Containers, 19 Upper Ground, London SE1 9GL (the Company) (2) JOHN ROGERS (the Executive)."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "THIS AGREEMENT is made on 1 October 2019"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "THIS AGREEMENT is made on 1 October 2019"
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "English law",
+      "quote": "This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The Appointment may be terminated by either party giving the other at least 12 months' notice in writing."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 1.37,
+    "input_tokens": 13881,
+    "output_tokens": 398,
+    "thinking_tokens": 0
+  }
+}

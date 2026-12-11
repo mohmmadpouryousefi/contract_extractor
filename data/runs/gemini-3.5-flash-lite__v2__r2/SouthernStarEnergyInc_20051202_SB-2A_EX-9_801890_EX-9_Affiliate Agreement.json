@@ -1,0 +1,43 @@
+{
+  "doc_id": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "element 5 GmbH",
+          "alias": "element 5"
+        }
+      ],
+      "quote": "The following General Terms and Conditions are intended for (i) Web site owners (hereafter, \"Affiliates\") who wish to participate as Affiliates in the Affiliate Program provided by element 5 (governed by II. and IV. in these General Terms and Conditions) on the basis of these General Terms and Conditions and also for (ii) Software Publishers who distribute their software products as downloads using the services of element 5 GmbH, Vogelsanger Strasse 78, 50823 Cologne, Germany and its subsidiaries (together hereafter, \"element 5\") and who wish to make use of the additional service provided by element 5 (hereafter, \"Affiliate Management\", governed under III. and IV. in these General Terms and Conditions) for integration of the Affiliate Program provided by element 5."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "This Agreement is entered into for an unlimited period of time."
+    },
+    "governing_law": {
+      "value": "Germany",
+      "quote": "Even in case of agreements with foreign (non-German) Software Publishers and Affiliates, the law of the Federal Republic of Germany applies."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either party may cancel this Agreement at any time, with or without supplying a reason, through written notification or by making suitable settings in the respective Control Panel."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.58,
+    "input_tokens": 5123,
+    "output_tokens": 422,
+    "thinking_tokens": 0
+  }
+}

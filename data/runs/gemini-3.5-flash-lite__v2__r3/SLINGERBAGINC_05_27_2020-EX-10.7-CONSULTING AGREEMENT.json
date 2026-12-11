@@ -1,0 +1,59 @@
+{
+  "doc_id": "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Slinger Bag Inc.",
+          "alias": "the \"Company\""
+        },
+        {
+          "name": "Aitan Zacharin",
+          "alias": "the \"Consultant\""
+        }
+      ],
+      "quote": "THIS AGREEMENT made this 30th day of April (the \"Effective Date\") between Slinger Bag Inc., a Nevada company (the \"Company\") and Aitan Zacharin, an individual residing in Bet Shemesh, Israel (the \"Consultant\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 4,
+        "day": 30
+      },
+      "quote": "THIS AGREEMENT made this 30th day of April (the \"Effective Date\") between Slinger Bag Inc., a Nevada company (the \"Company\") and Aitan Zacharin, an individual residing in Bet Shemesh, Israel (the \"Consultant\")"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 4,
+        "day": 30
+      },
+      "quote": "THIS AGREEMENT made this 30th day of April (the \"Effective Date\") between Slinger Bag Inc., a Nevada company (the \"Company\") and Aitan Zacharin, an individual residing in Bet Shemesh, Israel (the \"Consultant\")"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2023,
+        "month": 4,
+        "day": 30
+      },
+      "quote": "Unless terminated earlier in accordance with the provisions hereof, this Agreement will commence on the Effective Date and will continue for a period of three (3) years therefrom (the \"Term\")."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement will be construed and interpreted in accordance with the laws of the State of New York without reference to its conflicts of laws principles or the conflicts of laws principles of any other jurisdiction, and each of the parties hereto expressly attorns to the jurisdiction of the courts of the State of New York."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The Company may terminate Consultant's engagement at any time by giving Consultant 60 days prior written Notice of the termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.63,
+    "input_tokens": 7311,
+    "output_tokens": 581,
+    "thinking_tokens": 0
+  }
+}

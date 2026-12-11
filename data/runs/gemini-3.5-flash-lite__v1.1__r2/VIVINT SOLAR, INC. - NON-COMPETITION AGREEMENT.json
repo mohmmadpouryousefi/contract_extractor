@@ -1,0 +1,51 @@
+{
+  "doc_id": "VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "VIVINT SOLAR, INC.",
+          "alias": "Vivint Solar"
+        },
+        {
+          "name": "VIVINT, INC.",
+          "alias": "Vivint"
+        }
+      ],
+      "quote": "This NON-COMPETITION AGREEMENT AMENDMENT NO. 1 (this \"Amendment\") is entered into as of August 16, 2017, by and between VIVINT SOLAR, INC., a Delaware corporation (together with its successors and permitted assigns, \"Vivint Solar\"), and VIVINT, INC., a Utah corporation (together with its successors and permitted assigns \"Vivint\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 8,
+        "day": 16
+      },
+      "quote": "This NON-COMPETITION AGREEMENT AMENDMENT NO. 1 (this \"Amendment\") is entered into as of August 16, 2017, by and between VIVINT SOLAR, INC., a Delaware corporation (together with its successors and permitted assigns, \"Vivint Solar\"), and VIVINT, INC., a Utah corporation (together with its successors and permitted assigns \"Vivint\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 1.36,
+    "input_tokens": 1051,
+    "output_tokens": 411,
+    "thinking_tokens": 0
+  }
+}

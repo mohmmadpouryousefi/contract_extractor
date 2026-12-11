@@ -1,0 +1,59 @@
+{
+  "doc_id": "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "EDGE Communications Solutions, LLC",
+          "alias": "EDGE"
+        },
+        {
+          "name": "FTE Networks, Inc.",
+          "alias": "FTE"
+        }
+      ],
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\"), made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\") is entered into by and between EDGE Communications Solutions, LLC, with its principal place of business at 6505 Windcrest Drive, Suite 200, Plano, TX 75024 (hereinafter referred to as \"EDGE\"), and FTE Networks, Inc. with its principal place of business at 999 Vanderbilt Beach Road, Suite 601, Naples, FL 34108 (hereinafter referred to as \"FTE\" or \"Subcontractor\") sets forth the terms and conditions by which FTE will supply labor, materials, equipment, supervision and/or services for FTE's scope of work."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 2,
+        "day": 17
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\"), made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\") is entered into by and between EDGE Communications Solutions, LLC, with its principal place of business at 6505 Windcrest Drive, Suite 200, Plano, TX 75024 (hereinafter referred to as \"EDGE\"), and FTE Networks, Inc. with its principal place of business at 999 Vanderbilt Beach Road, Suite 601, Naples, FL 34108 (hereinafter referred to as \"FTE\" or \"Subcontractor\") sets forth the terms and conditions by which FTE will supply labor, materials, equipment, supervision and/or services for FTE's scope of work."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 2,
+        "day": 17
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\"), made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\") is entered into by and between EDGE Communications Solutions, LLC, with its principal place of business at 6505 Windcrest Drive, Suite 200, Plano, TX 75024 (hereinafter referred to as \"EDGE\"), and FTE Networks, Inc. with its principal place of business at 999 Vanderbilt Beach Road, Suite 601, Naples, FL 34108 (hereinafter referred to as \"FTE\" or \"Subcontractor\") sets forth the terms and conditions by which FTE will supply labor, materials, equipment, supervision and/or services for FTE's scope of work."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 2,
+        "day": 16
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\"), made effective this 17t h day of February 2016, through February 16, 2019 (the \"Initial Term\") is entered into by and between EDGE Communications Solutions, LLC, with its principal place of business at 6505 Windcrest Drive, Suite 200, Plano, TX 75024 (hereinafter referred to as \"EDGE\"), and FTE Networks, Inc. with its principal place of business at 999 Vanderbilt Beach Road, Suite 601, Naples, FL 34108 (hereinafter referred to as \"FTE\" or \"Subcontractor\") sets forth the terms and conditions by which FTE will supply labor, materials, equipment, supervision and/or services for FTE's scope of work."
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "The construction, interpretation, and performance of this Agreement and all transactions under it shall be governed by the laws of the State of Texas, irrespective of its conflict of law principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice to the other setting forth the effective date of such termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 2.7,
+    "input_tokens": 7986,
+    "output_tokens": 1097,
+    "thinking_tokens": 0
+  }
+}

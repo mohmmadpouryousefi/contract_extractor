@@ -1,0 +1,59 @@
+{
+  "doc_id": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "HOVIONE INTER AG",
+          "alias": "HOVIONE"
+        },
+        {
+          "name": "INTERSECT ENT, Inc.",
+          "alias": "INTERSECT"
+        }
+      ],
+      "quote": "THIS SUPPLY AGREEMENT (this \"Agreement\") is made this, 20t h day of January, 2020 (the \"Effective Date\"), by and between HOVIONE INTER AG, together with its subsidiaries and affiliates, and organized and existing under the laws of Switzerland and having its registered office at Pilatusstrasse 23, CH-6003, Luzern, Switzerland (hereafter referred to as \"HOVIONE\"), and INTERSECT ENT, Inc. together with its subsidiaries and affiliates, and organized and existing under the laws of Delaware and having its registered office at 1555 Adams Drive, Menlo Park, CA 94025 (hereafter referred to as \"INTERSECT\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 20
+      },
+      "quote": "THIS SUPPLY AGREEMENT (this \"Agreement\") is made this, 20t h day of January, 2020 (the \"Effective Date\"), by and between HOVIONE INTER AG, together with its subsidiaries and affiliates, and organized and existing under the laws of Switzerland and having its registered office at Pilatusstrasse 23, CH-6003, Luzern, Switzerland (hereafter referred to as \"HOVIONE\"), and INTERSECT ENT, Inc. together with its subsidiaries and affiliates, and organized and existing under the laws of Delaware and having its registered office at 1555 Adams Drive, Menlo Park, CA 94025 (hereafter referred to as \"INTERSECT\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 20
+      },
+      "quote": "THIS SUPPLY AGREEMENT (this \"Agreement\") is made this, 20t h day of January, 2020 (the \"Effective Date\"), by and between HOVIONE INTER AG, together with its subsidiaries and affiliates, and organized and existing under the laws of Switzerland and having its registered office at Pilatusstrasse 23, CH-6003, Luzern, Switzerland (hereafter referred to as \"HOVIONE\"), and INTERSECT ENT, Inc. together with its subsidiaries and affiliates, and organized and existing under the laws of Delaware and having its registered office at 1555 Adams Drive, Menlo Park, CA 94025 (hereafter referred to as \"INTERSECT\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2025,
+        "month": 1,
+        "day": 20
+      },
+      "quote": "Unless terminated in accordance with the provisions of Section 10.2 below, the term of this Agreement shall commence on the Effective Date and shall continue in effect for a FIVE (5) year period."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement is to be governed by and construed in accordance with the laws of the State of New York, United States, notwithstanding any conflict of law provisions to the contrary."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "If the Parties cannot mutually agree, following good faith negotiations, on an equitable adjustment to pricing, then either HOVIONE or INTERSECT may terminate this Agreement for business reasons on not less than ninety (90) days prior written notice, without any further obligation to the other party; provided, however, that INTERSECT shall remain liable for all sums owed to HOVIONE for orders of API that were placed prior to the date of termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v1.1",
+    "latency_s": 2.2,
+    "input_tokens": 8109,
+    "output_tokens": 926,
+    "thinking_tokens": 0
+  }
+}
