@@ -2,7 +2,7 @@
 
 Extracts structured fields from commercial contracts with an LLM, validates the output against a typed schema, and measures accuracy field by field against expert labels.
 
-> **Status:** work in progress. Text pipeline, evaluation, three prompt iterations (v2 is the best; v3 was worse), quote verification and repeated runs are done on the dev set. The PDF path and the final test-set score are still open (see [Roadmap](#roadmap)).
+> **Status:** work in progress. Text pipeline, evaluation, three prompt iterations (v2 is the best; v3 brought no gain), quote verification and repeated runs are done on the dev set. Next: freeze the evaluation, then score the held-out test set once (see [Roadmap](#roadmap)).
 
 ## Why this project
 
@@ -93,19 +93,30 @@ The model's output varies between runs with the same input, so each prompt versi
 | agreement_date              | 0.89 [0.84 – 0.93] | 1.00 [1.00 – 1.00] | 0.97 [0.97 – 0.97] |
 | effective_date              | 0.93 [0.89 – 0.96] | 0.92 [0.89 – 0.96] | 0.95 [0.92 – 0.96] |
 | expiration_date             | 0.76 [0.75 – 0.77] | 0.81 [0.78 – 0.82] | 0.78 [0.75 – 0.83] |
-| governing_law               | 0.86 [0.86 – 0.86] | 0.88 [0.86 – 0.91] | 0.86 [0.80 – 0.91] |
+| governing_law               | 0.86 [0.86 – 0.86] | 0.88 [0.86 – 0.91] | 0.88 [0.86 – 0.91] |
 | termination_for_convenience | 0.78 [0.78 – 0.78] | 0.86 [0.84 – 0.89] | 0.77 [0.74 – 0.82] |
-| **micro**                   | **0.89 [0.88 – 0.90]** | **0.93 [0.92 – 0.94]** | **0.91 [0.91 – 0.92]** |
+| **micro**                   | **0.89 [0.88 – 0.90]** | **0.93 [0.92 – 0.94]** | **0.92 [0.91 – 0.92]** |
 
 v1.1 = baseline prompt (v1) with the schema fix (`const` → `enum`); v2 = precise field definitions from error analysis; v3 = v2 plus three rules for consistent v2 errors (see [Prompt v3](#prompt-v3)). **v2 remains the prompt in use.** The very first run (v1, before the schema fix) scored micro F1 0.86 with one schema error.
 
+The [min – max] ranges only show run-to-run noise. The second source of noise is *which* 20 contracts happened to be in dev. A bootstrap over contracts covers that: resample the 20 contracts 2,000 times, pool the 3 runs, and use the same resampled contracts for every version so the differences are paired.
+
+| Micro F1, 95% CI over contracts | Estimate | 95% CI |
+| ------------------------------- | -------- | ------ |
+| v1.1                            | 0.891    | 0.843 – 0.935 |
+| v2                              | 0.932    | 0.893 – 0.965 |
+| v3                              | 0.916    | 0.866 – 0.956 |
+| **v2 − v1.1** (paired)          | **+0.041** | **+0.018 – +0.067** |
+| v3 − v2 (paired)                | −0.016   | −0.045 – +0.010 |
+
 **Reading these numbers honestly:**
 
-- **v2 is a real improvement on dev:** the micro ranges don't overlap (0.88–0.90 vs. 0.92–0.94), and neither do they for `parties`, `agreement_date`, `expiration_date` and `termination_for_convenience`.
+- **v2 is a real improvement on dev:** the micro ranges over runs don't overlap (0.88–0.90 vs. 0.92–0.94), and the paired bootstrap over contracts gives +0.041 [+0.018 – +0.067], which excludes 0. Per field the run ranges also don't overlap for `parties`, `agreement_date`, `expiration_date` and `termination_for_convenience`.
+- **The confidence intervals of single versions are wide** (about ±0.04 with 20 contracts) and overlap for all three versions. Only the *paired* difference is precise enough to tell versions apart.
 - **The `effective_date` "regression" seen after one run each was noise:** over 3 runs the two versions are the same (0.93 vs. 0.92, identical ranges). A single run would have led to the wrong conclusion.
 - `governing_law` ranges overlap, so no claim either way.
 - An earlier version of the evaluation under-counted correct answers (spelling variants, `England and Wales`). Fixing it raised v1.1 from 0.87 to 0.90 with **no change to the model output**. All numbers above use the same, fixed evaluation.
-- **v3 is worse than v2**, although the micro ranges touch at 0.92. The clearer evidence is per contract-field: v3 turned two answers that v2 got right in all 3 runs into answers that are wrong in all 3 runs, and made a third one wrong in 2 of 3, and its total number of correct runs fell from 315 to 309 (of 351).
+- **v3 is not better than v2, and it is not clearly worse in micro F1:** the paired difference is −0.016 [−0.045 – +0.010], which includes 0. Per contract-field it shows real damage: two answers that v2 got right in all 3 runs are wrong in all 3 runs in v3, a third is wrong in 2 of 3, and total correct runs fell from 315 to 310 (of 351). No gain plus stable regressions is enough to keep v2.
 - v2 was written from dev-set errors, so the dev scores are optimistic. The held-out test set gives the real number.
 
 Cost and speed (v2, one run of 20 contracts): 221k input / 13k output tokens; latency p50 2.2 s, p95 4.7 s. The longer v2 prompt adds ~3% input tokens.
@@ -118,11 +129,11 @@ For each contract and field, the 3 answers are compared (after the same normaliz
 | ------ | --------------- | -------- | ---------------------- | ------------------------ |
 | v1.1   | 117             | 9        | 13%                    | 48%                      |
 | v2     | 117             | 7        | 7%                     | 57%                      |
-| v3     | 117             | 8        | 10%                    | 38%                      |
+| v3     | 117             | 7        | 10%                    | 38%                      |
 
 - **High precision:** in v2, 6 of the 7 unstable answers were wrong in at least one run. The seventh was a party name the model spelled `SP ZO.O` in one run and `SP ZO.0` in another; both count as correct.
 - **Moderate recall:** instability catches 6 of the 14 contract-fields with any error in v2. The other 8 are wrong **consistently** (same wrong answer 3 times): the suspected label errors, the internal contradiction, and systematic misreadings. Repeated runs can't see those.
-- **v3 looks the same:** 7 of its 8 unstable answers have an error, but only 7 of the 18 contract-fields with any error are unstable.
+- **v3 looks the same:** 6 of its 7 unstable answers have an error, but only 6 of the 17 contract-fields with any error are unstable.
 - **Some "fixes" were luck:** v2's rule on conditional termination fixed the INTERSECT contract in the first run, but over 3 runs it is right only 1 time in 3. The rule "England, not English" is followed in 1 of 3 runs.
 
 In production this gives a cheap triage rule that needs no gold labels: run twice, and send disagreements to a human. Consistent errors need a different signal, such as disagreement between two models.
@@ -172,7 +183,7 @@ v3 targets only the v2 errors that are **wrong in all 3 runs** and are **not** s
 
 The schema (`schema.py`) is unchanged, although its `governing_law` description ("US state or country name only") conflicts with the prompt's "list all, separated by '; '". The schema is sent with every prompt, so changing it would make v2 impossible to reproduce and would mix two changes into one comparison.
 
-The success criterion, set before the run: each targeted cell should move from 0 of 3 correct, and no cell that v2 gets right in 3 of 3 runs may get worse. **v3 fails both parts.**
+The success criterion, set before the run: each targeted cell should move from 0 of 3 correct, and no cell that v2 gets right in 3 of 3 runs may get worse. **v3 fails both parts.** (Numbers below use the evaluation after the freeze fix, see [Roadmap](#roadmap).)
 
 **Targeted cells (correct runs out of 3, v2 → v3):**
 
@@ -190,7 +201,7 @@ The success criterion, set before the run: each targeted cell should move from 0
 | Cerence `termination_for_convenience`  | 3  | 0  | Same quote as v2 ("may be terminated by Nuance at any time, in its sole discretion, prior to the Distribution"), now read as false. |
 | ArcGroup `expiration_date`             | 3  | 1  | Drops the day in 2 of 3 runs. This is plausibly a side effect of the ON2 example, which ends in "day null". |
 | INTERSECT `termination_for_convenience`| 1  | 0  | The conditional-termination error, unstable in v2, is now consistent. |
-| FTE / Usio `termination_for_convenience`, SouthernStar `governing_law` | 3 | 2 | One run wrong each. In SouthernStar the model says "Federal Republic of Germany", which the evaluator does not match to "Germany" (logged, not changed). |
+| FTE / Usio `termination_for_convenience` | 3 | 2 | One run wrong each. |
 
 Two cells moved where the label itself is in doubt, so neither counts as a gain or a loss. IGENE `expiration_date` is now "perpetual" in 3 of 3 runs, which is the reading the notes argue for. ATMOS `termination_for_convenience` went from 0 to 2 of 3 while FTE went from 3 to 2 of 3, and CUAD labels that pair inconsistently.
 
@@ -231,6 +242,7 @@ The gold labels (`data/processed/gold.jsonl`) and every run's results (`data/run
 
 ```bash
 uv sync
+uv run pytest                       # unit tests for the matching and scoring rules
 uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
 uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-3.5-flash-lite__v2 --split dev
 ```
@@ -253,9 +265,12 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 - [x] **Quote verification:** 90/90 quotes grounded; remaining errors are interpretation errors
 - [x] Investigate the `effective_date` drop in v2: a single contract that flips between runs
 - [x] Repeated runs (3×) per version: v2's gain is real, the `effective_date` drop was noise; instability flags errors with high precision, moderate recall
-- [x] Prompt v3 from the candidates in `notes/error_analysis.md`, only for errors that are stable across runs: tested 3×, worse than v2 (1 of 3 targets fixed; two cells that v2 got right 3 of 3 times are now wrong 3 of 3 times); v2 remains the prompt
-- [ ] PDF path: OCR + LLM vs. sending the PDF to a multimodal model
-- [ ] Final score on the held-out test set (50 contracts)
+- [x] Prompt v3 from the candidates in `notes/error_analysis.md`, only for errors that are stable across runs: tested 3×, no gain over v2 (1 of 3 targets fixed; two cells that v2 got right 3 of 3 times are now wrong 3 of 3 times); v2 remains the prompt
+- [x] **Freeze before test:** long country names now match ("Federal Republic of Germany" = "Germany"; long forms taken from labels outside the test split), so one v3 answer flips to correct and v1/v1.1/v2 scores are unchanged; 26 unit tests pin the matching rules (`uv run pytest`); paired bootstrap CIs over contracts in `compare_runs.py`
+- [ ] Final score on the held-out test set (v2, 3 runs, 50 contracts)
+- [ ] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged on test
+- [ ] (Optional) PDF path on the 20 dev contracts: text vs. sending the PDF to a multimodal model
+- [ ] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
 
 ## License and attribution
 

@@ -6,7 +6,6 @@ CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement
 CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement,termination_for_convenience,0,0,1,0,missed,true,false
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,parties,0,0,3,0,missed,"[{""name"": ""Web site owners"", ""alias"": ""Affiliates""}, {""name"": ""Software Publishers"", ""alias"": null}, {""name"": ""element 5 GmbH and its subsidiaries"", ""alias"": ""element 5""}]",null
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,agreement_date,0,1,0,0,extra,null,"{""year"": 2005, ""month"": 12, ""day"": 2}"
-SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,governing_law,0,1,1,0,wrong,"""Germany""","""Federal Republic of Germany"""
 WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,expiration_date,0,0,1,0,missed,"""perpetual""",null
 WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT,governing_law,0,1,1,0,wrong,"""England""","""English law"""
 INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT,governing_law,0,1,1,0,wrong,"""Florida""","""New York"""

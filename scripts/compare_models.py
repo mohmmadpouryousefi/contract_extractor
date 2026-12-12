@@ -73,7 +73,7 @@ def main() -> None:
           f"where they disagree, A is wrong in {(~cells.correct_a[~cells.agree]).mean():.0%}.")
 
     # ---- does B catch A's *consistent* errors (the ones repeated runs can't see)? ----
-    stability_path = RUNS / args.a / "stability.csv"
+    stability_path = RUNS / args.a / f"stability_{args.split}.csv"
     if stability_path.exists():
         stab = pd.read_csv(stability_path)
         consistent = stab[stab.stable & (stab.pattern == "always wrong")][["doc_id", "field"]]

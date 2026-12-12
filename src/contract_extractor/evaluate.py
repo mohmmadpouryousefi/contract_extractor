@@ -5,6 +5,7 @@ import re
 from difflib import SequenceMatcher
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from contract_extractor.gold import clean_alias
@@ -35,16 +36,29 @@ COUNTRY_WORDS = {"united kingdom", "uk", "u k", "united states", "usa", "u s a",
                  "canada", "china", "prc", "germany", "france", "japan", "india", "israel", "australia",
                  "netherlands", "switzerland", "singapore", "ireland", "italy", "spain", "sweden"}
 
+# Long or abbreviated country names -> one short name. Whole cleaned phrases only, so e.g. "Czech Republic"
+# is left alone. Long forms taken from CUAD's governing-law labels outside the test split.
+COUNTRY_ALIASES = {
+    "people s republic china": "china", "prc": "china",
+    "federal republic germany": "germany",
+    "republic kazakhstan": "kazakhstan",
+    "republic south africa": "south africa",
+    "united states america": "united states", "usa": "united states", "u s a": "united states",
+    "us": "united states", "u s": "united states", "america": "united states",
+    "uk": "united kingdom", "u k": "united kingdom",
+}
+
 
 def law_places(law: str) -> set[str]:
     """'England, United Kingdom; Wales, United Kingdom' -> {'england', 'wales'}
-    'the State of New York, U.S.A.' -> {'new york'};  'England and Wales' -> {'england', 'wales'}"""
+    'the State of New York, U.S.A.' -> {'new york'};  'England and Wales' -> {'england', 'wales'}
+    'Federal Republic of Germany' -> {'germany'}"""
     places = set()
     for part in re.split(r";|,|\band\b", law.lower()):
         part = re.sub(r"\b(the|state|commonwealth|province|laws?|of)\b", " ", part)
         part = " ".join(re.sub(r"[^a-z ]", " ", part).split())
         if part:
-            places.add(part)
+            places.add(COUNTRY_ALIASES.get(part, part))
     regions = places - COUNTRY_WORDS
     return regions or places  # "Canada" alone stays {"canada"}
 
@@ -170,6 +184,39 @@ def summarize(rows: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     total = summary[["tp", "fp", "fn"]].sum()
     p, r = total.tp / (total.tp + total.fp), total.tp / (total.tp + total.fn)
     return summary, {"precision": p, "recall": r, "f1": 2 * p * r / (p + r)}
+
+
+def bootstrap_micro_f1(versions: list[pd.DataFrame], n: int = 2000, seed: int = 0) -> dict:
+    """95% bootstrap CIs for micro F1, resampling *contracts* (not rows: parties have several rows per contract).
+
+    `versions` are row tables from evaluate_run (repeats of one version concatenated). Every resample draws the
+    same contracts for all versions, so the CI of a difference is paired. Returns
+    {"versions": [(f1, lo, hi), ...], "diffs": {(i, j): (f1_j - f1_i, lo, hi)}}.
+    """
+    docs = sorted(set().union(*(set(v.doc_id) for v in versions)))
+    per_doc = [v.groupby("doc_id")[["tp", "fp", "fn"]].sum().reindex(docs, fill_value=0).to_numpy(float)
+               for v in versions]
+    rng = np.random.default_rng(seed)
+    draws = rng.integers(0, len(docs), size=(n, len(docs)))
+    weights = np.stack([np.bincount(d, minlength=len(docs)) for d in draws])  # (n, docs): times each doc is drawn
+
+    def f1(totals: np.ndarray) -> np.ndarray:  # micro F1 = 2TP / (2TP + FP + FN)
+        tp, fp, fn = totals[..., 0], totals[..., 1], totals[..., 2]
+        denom = 2 * tp + fp + fn
+        return np.divide(2 * tp, denom, out=np.full_like(tp, np.nan), where=denom > 0)
+
+    point = [float(f1(p.sum(axis=0))) for p in per_doc]
+    samples = [f1(weights @ p) for p in per_doc]
+
+    def ci(x: np.ndarray) -> tuple[float, float]:
+        lo, hi = np.nanpercentile(x, [2.5, 97.5])
+        return float(lo), float(hi)
+
+    return {
+        "versions": [(point[i], *ci(samples[i])) for i in range(len(versions))],
+        "diffs": {(i, j): (point[j] - point[i], *ci(samples[j] - samples[i]))
+                  for i in range(len(versions)) for j in range(i + 1, len(versions))},
+    }
 
 
 def canonical(field: str, value) -> str:

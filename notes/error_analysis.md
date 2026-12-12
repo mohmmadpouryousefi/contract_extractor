@@ -71,7 +71,7 @@ Other WPPPLC errors: governing_law "English" vs. gold "England" (deliberately no
 - governing_law: prefer the operative clause in the body over summary tables/schedules; litigation venue ≠ governing law.
 ## Prompt v3: which v2 errors were targeted
 
-Rule from the roadmap: only errors that are wrong in all 3 v2 runs, and only if they are not suspected label errors. v2 has 8 such contract-fields (stability.csv, pattern "always wrong").
+Rule from the roadmap: only errors that are wrong in all 3 v2 runs, and only if they are not suspected label errors. v2 has 8 such contract-fields (stability_dev.csv, pattern "always wrong").
 
 | Contract-field                     | v2 answer (3/3)                      | Decision | Why |
 | ---------------------------------- | ------------------------------------ | -------- | --- |
@@ -111,7 +111,7 @@ Correct runs out of 3, v2 → v3, for every contract-field that changed:
 | INTERSECT termination_for_convenience | 1 | 0 | Unstable in v2, now consistently wrong (conditional termination read as TFC). |
 | FTENETWORKS termination_for_convenience | 3 | 2 | One run false. Label pair with ATMOS is inconsistent in CUAD. |
 | Usio termination_for_convenience    | 3  | 2  | One run true. |
-| SouthernStar governing_law          | 3  | 2  | One run "Federal Republic of Germany", which law_places() normalizes to "federal republic germany" ≠ "germany". **Evaluator miss**, logged; not fixed here because changing evaluate.py means re-scoring every run. |
+| SouthernStar governing_law          | 3  | 3  | One run said "Federal Republic of Germany", first scored as wrong. **Evaluator miss**, fixed in the pre-test freeze (COUNTRY_ALIASES), after which all runs were re-scored: only this answer changed. |
 | ATMOS termination_for_convenience   | 0  | 2  | Not targeted; label-inconsistent pair with FTE → neither gain nor loss. |
 | ATMOS expiration_date               | 2  | 3  | |
 | WPPPLC effective_date               | 1  | 2  | Unstable in both. |
@@ -121,5 +121,5 @@ Takeaways:
 - Rules leak: agreement_date and termination_for_convenience text is identical in v2 and v3, yet both fields regressed on contracts the new rules don't mention.
 - 2 of 3 rules ignored, like "England, not English" in v2.
 - First quote `not_found` (v3 r1, IntlFastFood): "Governing Law: State of New Location: York, U.S.A."; line 829 of the contract has no "Location:". Value matches the table → corrupted quote, not fabricated evidence. v3 totals: 268 verified, 4 near, 1 not_found of 273.
-- v3 stability: 8 unstable cells, 7 with errors; 7 of 18 error cells unstable; wrong-run rate 10% stable / 38% unstable.
-- Decision: v3 rejected, v2 stays `LATEST`. No v3.1: more dev-specific rules would overfit dev further.
+- v3 stability (after the freeze re-score): 7 unstable cells, 6 with errors; 6 of 17 error cells unstable; wrong-run rate 10% stable / 38% unstable.
+- Decision: v3 rejected (paired bootstrap v3 − v2 = −0.016 [−0.045, +0.010]: no gain), v2 stays `LATEST`. No v3.1: more dev-specific rules would overfit dev further.

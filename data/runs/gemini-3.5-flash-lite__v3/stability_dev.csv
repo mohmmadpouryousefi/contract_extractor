@@ -83,7 +83,7 @@ SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT,termination_for_convenienc
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,agreement_date,1,0,null,True,always wrong
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,effective_date,1,3,null,True,always correct
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,expiration_date,1,3,"""perpetual""",True,always correct
-SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,governing_law,2,2,"""Germany""",False,sometimes wrong
+SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,governing_law,1,3,"""Germany""",True,always correct
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,parties,1,0,"[{""name"": ""Web site owners"", ""alias"": ""Affiliates""}, {""name"": ""Software Publishers"", ""alias"": null}, {""name"": ""element 5 GmbH and its subsidiaries"", ""alias"": ""element 5""}]",True,always wrong
 SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement,termination_for_convenience,1,3,true,True,always correct
 TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement,agreement_date,1,3,"{""year"": 2005, ""month"": 8, ""day"": 22}",True,always correct

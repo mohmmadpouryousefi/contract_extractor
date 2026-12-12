@@ -10,7 +10,14 @@ from pathlib import Path
 
 import pandas as pd
 
-from contract_extractor.evaluate import FIELDS, canonical, evaluate_run, load_gold, summarize
+from contract_extractor.evaluate import (
+    FIELDS,
+    bootstrap_micro_f1,
+    canonical,
+    evaluate_run,
+    load_gold,
+    summarize,
+)
 
 RUNS = Path("data/runs")
 
@@ -20,7 +27,7 @@ def repeat_dirs(base: str) -> list[Path]:
     return [RUNS / base, *extra]
 
 
-def analyse(base: str, records: list[dict]) -> dict:
+def analyse(base: str, records: list[dict], split: str) -> dict:
     dirs = repeat_dirs(base)
     f1 = {}
     per_run = []
@@ -40,7 +47,7 @@ def analyse(base: str, records: list[dict]) -> dict:
     print("F1 per run:")
     print(scores.round(2).to_string())
 
-    result = {"base": base, "n_runs": len(dirs), "scores": scores}
+    result = {"base": base, "n_runs": len(dirs), "scores": scores, "rows": pd.concat(per_run)}
     if len(dirs) < 2:
         print("only one run - nothing to compare for stability")
         return result
@@ -76,7 +83,7 @@ def analyse(base: str, records: list[dict]) -> dict:
         for i, a in enumerate(c.answers, 1):
             print(f"      run {i}   = {a[:100]}")
 
-    out = RUNS / base / "stability.csv"
+    out = RUNS / base / f"stability_{split}.csv"
     cells.drop(columns=["answers"]).to_csv(out, index=False)
     print(f"\nstability per contract-field -> {out}")
     result["cells"] = cells
@@ -87,10 +94,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--runs", nargs="+", required=True, help="base run names inside data/runs/")
     parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--bootstrap", type=int, default=2000, help="bootstrap resamples for the CIs")
     args = parser.parse_args()
 
     records = load_gold(args.split)
-    results = [analyse(base, records) for base in args.runs]
+    results = [analyse(base, records, args.split) for base in args.runs]
 
     if len(results) > 1:
         print("\n================ comparison (F1: mean [min - max]) ================")
@@ -102,6 +110,18 @@ def main() -> None:
             for r in results
         }, index=[*FIELDS, "MICRO"])
         print(table.to_string())
+
+    # ---- sampling noise over contracts: which contracts we happened to pick ----
+    boot = bootstrap_micro_f1([r["rows"] for r in results], n=args.bootstrap, seed=0)
+    print(f"\n================ micro F1, 95% bootstrap CI over {len(records)} contracts "
+          f"({args.bootstrap} resamples, all repeats pooled) ================")
+    for r, (f1, lo, hi) in zip(results, boot["versions"]):
+        print(f"  {r['base']:40} {f1:.3f} [{lo:.3f} - {hi:.3f}]")
+    if boot["diffs"]:
+        print("paired differences (same resampled contracts for both; CI excluding 0 = difference holds up):")
+    for (i, j), (d, lo, hi) in boot["diffs"].items():
+        verdict = "excludes 0" if lo > 0 or hi < 0 else "includes 0"
+        print(f"  {results[j]['base']} - {results[i]['base']}: {d:+.3f} [{lo:+.3f} - {hi:+.3f}]  {verdict}")
 
 
 if __name__ == "__main__":

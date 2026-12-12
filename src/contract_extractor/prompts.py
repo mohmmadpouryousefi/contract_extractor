@@ -84,6 +84,6 @@ PROMPTS = {
     "v2": V2,
     "v3": V3,
 }
-# v3 was worse than v2 on dev (3 runs each: micro F1 0.91 vs 0.93, stable regressions in untargeted
-# cells), so v2 stays the default. See README "Prompt v3".
+# v3 brought no gain over v2 on dev (3 runs each: micro F1 0.92 vs 0.93, paired bootstrap CI of the difference
+# includes 0) and had stable regressions in untargeted cells, so v2 stays the default. See README "Prompt v3".
 LATEST = "v2"
