@@ -1,0 +1,51 @@
+{
+  "doc_id": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Shelby J. Butterfield",
+          "alias": null
+        },
+        {
+          "name": "BUTTERFIELD FAMILY TRUST",
+          "alias": null
+        }
+      ],
+      "quote": "The undersigned hereby agree to jointly prepare and file with the applicable regulatory authorities this Schedule 13G or Schedule 13D and any future amendments thereto reporting each of the undersigned's ownership of securities of the issuer named herein, and hereby affirm that such Schedule 13G or Schedule 13D is being filed on behalf of each of the undersigned pursuant to and in accordance with the provisions of Rule 13d-1(k) under the Securities Exchange Act of 1934."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 27
+      },
+      "quote": "Dated: March 27, 2020."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.13,
+    "input_tokens": 843,
+    "output_tokens": 346,
+    "thinking_tokens": 0
+  }
+}

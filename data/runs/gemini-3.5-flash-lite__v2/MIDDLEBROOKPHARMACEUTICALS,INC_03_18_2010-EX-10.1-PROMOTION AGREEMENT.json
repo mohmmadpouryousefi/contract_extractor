@@ -1,0 +1,55 @@
+{
+  "doc_id": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MiddleBrook Pharmaceuticals, Inc.",
+          "alias": "MBRK"
+        },
+        {
+          "name": "DoctorDirectory.com, Inc.",
+          "alias": "DD"
+        }
+      ],
+      "quote": "This Promotion Agreement (\"Agreement\") is entered into as of February 3, 2010 (\"Effective Date\") by and between MiddleBrook Pharmaceuticals, Inc. (\"MBRK\") , a Delaware corporation with offices at 7 Village Circle, Suite 100, Westlake, TX 76262 and DoctorDirectory.com, Inc. (\"DD\") , a South Carolina Corporation, with offices at One Page Avenue, Suite 280, Asheville, NC 28801."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2010,
+        "month": 2,
+        "day": 3
+      },
+      "quote": "This Promotion Agreement (\"Agreement\")  is entered into as of February 3, 2010 (\"Effective Date\")  by and between  MiddleBrook Pharmaceuticals, Inc. ("
+    },
+    "effective_date": {
+      "value": {
+        "year": 2010,
+        "month": 2,
+        "day": 3
+      },
+      "quote": "This Promotion Agreement (\"Agreement\")  is entered into as of February 3, 2010 (\"Effective Date\")  by and between  MiddleBrook Pharmaceuticals, Inc. ("
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "North Carolina",
+      "quote": "The Parties agree that the venue for any action, injunctive application or dispute determinable by a court of law arising  out of this Agreement and that this Agreement shall be governed by and construed and enforced in accordance with the  laws of the State of North Carolina, without giving effect to choice of law or arbitration provisions, and that the federal  and state courts therein shall have jurisdiction over the subject matter and the Parties."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.86,
+    "input_tokens": 13377,
+    "output_tokens": 525,
+    "thinking_tokens": 0
+  }
+}

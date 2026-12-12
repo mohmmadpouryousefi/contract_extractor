@@ -1,0 +1,59 @@
+{
+  "doc_id": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Mortgage Logic.com, Inc.",
+          "alias": "Client"
+        },
+        {
+          "name": "TrueLink, Inc.",
+          "alias": "TrueLink"
+        }
+      ],
+      "quote": "This Agreement is entered into on February 26, 1999, (the \"Effective Date\") by and between Mortgage Logic.com, Inc. (\"Client\"), with an address at Two Venture Plaza, 2 Venture, Irvine, California 92618 and TrueLink, Inc. (\"TrueLink\"), with an address at 3026 South Higuera, San Luis Obispo, California 93401."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1999,
+        "month": 2,
+        "day": 26
+      },
+      "quote": "This Agreement is entered into on February 26, 1999, (the \"Effective Date\") by and between Mortgage Logic.com, Inc. (\"Client\"), with an address at Two Venture Plaza, 2 Venture, Irvine, California 92618 and TrueLink, Inc. (\"TrueLink\"), with an address at 3026 South Higuera, San Luis Obispo, California 93401."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1999,
+        "month": 2,
+        "day": 26
+      },
+      "quote": "This Agreement is entered into on February 26, 1999, (the \"Effective Date\") by and between Mortgage Logic.com, Inc. (\"Client\"), with an address at Two Venture Plaza, 2 Venture, Irvine, California 92618 and TrueLink, Inc. (\"TrueLink\"), with an address at 3026 South Higuera, San Luis Obispo, California 93401."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2000,
+        "month": 2,
+        "day": 26
+      },
+      "quote": "This Agreement will take effect on the Effective Date and remain in effect for a period of 1 year; provided, that Sections 2 and 3 level shall terminate promptly upon (a) any action or omission by Client or any of its customers which constitutes a breach of or default by TrueLink under any System Agreement or Credit Repository Agreement, which breach or default has either not been cured or cannot be cured within the applicable cure period and the consequences of which is that TrueLink will lose material rights it had pursuant to said Agreements or (b) any violations or breach by Client of Sections 8a - 8c."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement shall be governed, construed and interpreted in accordance with the laws of the State of California (without respect to principles of conflicts of law)."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Subject to Section 4 hereof, TrueLink will continue to provide the requested Hosting Services and Support Services until the last day of the month following the month in which Client provides TrueLink with a written notice of its election to terminate this Agreement."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.2,
+    "input_tokens": 6921,
+    "output_tokens": 780,
+    "thinking_tokens": 0
+  }
+}

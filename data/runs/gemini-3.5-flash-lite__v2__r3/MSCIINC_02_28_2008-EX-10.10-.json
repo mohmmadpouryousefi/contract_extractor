@@ -1,0 +1,55 @@
+{
+  "doc_id": "MSCIINC_02_28_2008-EX-10.10-",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Morgan Stanley & Co. Incorporated",
+          "alias": "MS"
+        },
+        {
+          "name": "MSCI Inc.",
+          "alias": "MSCI"
+        }
+      ],
+      "quote": "This Intellectual Property Agreement (the \"Agreement\"), is entered into as of November 20, 2007 (the \"Effective Date\"), by and between Morgan Stanley & Co. Incorporated, a Delaware corporation (\"MS\") and MSCI Inc., a Delaware corporation (\"MSCI\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2007,
+        "month": 11,
+        "day": 20
+      },
+      "quote": "This Intellectual Property Agreement (the \"Agreement\"), is entered into as of November 20, 2007 (the \"Effective Date\"), by and between Morgan Stanley & Co. Incorporated, a Delaware corporation (\"MS\") and MSCI Inc., a Delaware corporation (\"MSCI\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2007,
+        "month": 11,
+        "day": 20
+      },
+      "quote": "This Intellectual Property Agreement (the \"Agreement\"), is entered into as of November 20, 2007 (the \"Effective Date\"), by and between Morgan Stanley & Co. Incorporated, a Delaware corporation (\"MS\") and MSCI Inc., a Delaware corporation (\"MSCI\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be construed in accordance with and governed by the substantive internal laws of the State of New York."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.45,
+    "input_tokens": 3102,
+    "output_tokens": 470,
+    "thinking_tokens": 0
+  }
+}

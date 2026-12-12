@@ -1,0 +1,55 @@
+{
+  "doc_id": "ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "ENERGY XXI GULF COAST, INC.",
+          "alias": "Shipper"
+        },
+        {
+          "name": "ENERGY XXI USA, INC.",
+          "alias": "Transporter"
+        }
+      ],
+      "quote": "This Transportation Agreement (the \"Agreement\"), dated as of March 11, 2015 (the \"Effective Date\"), is by and between ENERGY XXI GULF COAST, INC., a Delaware corporation (\"Shipper\"), and ENERGY XXI USA, INC., a Delaware corporation (\"Transporter\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 3,
+        "day": 11
+      },
+      "quote": "This Transportation Agreement (the \"Agreement\"), dated as of March 11, 2015 (the \"Effective Date\"), is by and between ENERGY XXI GULF COAST, INC., a Delaware corporation (\"Shipper\"), and ENERGY XXI USA, INC., a Delaware corporation (\"Transporter\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2015,
+        "month": 3,
+        "day": 11
+      },
+      "quote": "This Transportation Agreement (the \"Agreement\"), dated as of March 11, 2015 (the \"Effective Date\"), is by and between ENERGY XXI GULF COAST, INC., a Delaware corporation (\"Shipper\"), and ENERGY XXI USA, INC., a Delaware corporation (\"Transporter\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "The validity, construction and performance of this Agreement shall be governed by the laws of the State of Texas, not including any of its conflicts of law rules that would direct or refer to the laws of another jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Subject to the other provisions of this Agreement, the term of this Agreement shall commence on the Effective Date and shall remain in effect until terminated by either Party upon thirty (30) days' prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.77,
+    "input_tokens": 15465,
+    "output_tokens": 545,
+    "thinking_tokens": 0
+  }
+}

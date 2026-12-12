@@ -1,0 +1,63 @@
+{
+  "doc_id": "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Kathy Ireland, Inc.",
+          "alias": "KI Inc."
+        },
+        {
+          "name": "The Sterling/Winters Co.",
+          "alias": "SW"
+        },
+        {
+          "name": "Diplomat Ambassador Eyewear Group",
+          "alias": "Diplomat"
+        }
+      ],
+      "quote": "This Endorsement Agreement (\"Agreement\") is made and entered into as of August 24, 1995, by and among the following parties: (a) Kathy Ireland, Inc. (\"KI Inc.\"), furnishing the services of Kathy Ireland (\"KI\"), c/o The Sterling/Winters Co., 1900 Avenue of the Stars, Suite #1640, Los Angeles, California 90067; (b) The Sterling/Winters Co. (\"SW\"), 1900 Avenue of the Stars, Suite #1640, Los Angeles, California 90067; and (c) Diplomat Ambassador Eyewear Group (\"Diplomat\"), 1010 Arch Street, 3rd Floor, Philadelphia, Pennsylvania 19107."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1995,
+        "month": 8,
+        "day": 24
+      },
+      "quote": "This Endorsement Agreement (\"Agreement\") is made and entered into as of August 24, 1995, by and among the following parties:"
+    },
+    "effective_date": {
+      "value": {
+        "year": 1995,
+        "month": 8,
+        "day": 1
+      },
+      "quote": "The term of the license hereby granted shall commence August 1, 1995 and continue until January 30, 2000, unless sooner terminated in the manner provided in the immediately succeeding sentence or as otherwise provided in this Agreement."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2000,
+        "month": 1,
+        "day": 30
+      },
+      "quote": "The term of the license hereby granted shall commence August 1, 1995 and continue until January 30, 2000, unless sooner terminated in the manner provided in the immediately succeeding sentence or as otherwise provided in this Agreement."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of California without regard to conflict of law principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Notwithstanding the foregoing, if the management of Kmart stores elects not to carry KI eyewear prior to the end of the first license year (January 30, 1997), then either party shall have the right to terminate this Agreement as of such date."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.08,
+    "input_tokens": 8616,
+    "output_tokens": 707,
+    "thinking_tokens": 0
+  }
+}

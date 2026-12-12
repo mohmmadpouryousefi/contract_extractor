@@ -1,0 +1,55 @@
+{
+  "doc_id": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Morgan Stanley Investment Management Inc.",
+          "alias": "Licensor"
+        },
+        {
+          "name": "Morgan Stanley Direct Lending Fund",
+          "alias": "Licensee"
+        }
+      ],
+      "quote": "This TRADEMARK LICENSE AGREEMENT (the \"Agreement\") is effective as of the [·] day of [·], 2019 (\"Effective Date\") between Morgan Stanley Investment Management Inc. (\"Licensor\"), and Morgan Stanley Direct Lending Fund, a Delaware corporation (\"Licensee\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": null,
+        "day": null
+      },
+      "quote": "This TRADEMARK LICENSE AGREEMENT (the \"Agreement\") is effective as of the [·] day of [·], 2019 (\"Effective Date\") between Morgan Stanley Investment Management Inc. (\"Licensor\"), and Morgan Stanley Direct Lending Fund, a Delaware corporation (\"Licensee\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": null,
+        "day": null
+      },
+      "quote": "This TRADEMARK LICENSE AGREEMENT (the \"Agreement\") is effective as of the [·] day of [·], 2019 (\"Effective Date\") between Morgan Stanley Investment Management Inc. (\"Licensor\"), and Morgan Stanley Direct Lending Fund, a Delaware corporation (\"Licensee\")."
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "The term of this Agreement commences on the Effective Date and continues in perpetuity, unless termination occurs pursuant to Sections 4.2 through 4.4."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED AND INTERPRETED IN ACCORDANCE WITH, THE LAW OF THE STATE OF NEW YORK."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Licensor reserves the right to terminate this Agreement immediately upon written notice for any reason, including if the usage of the Brand is not in compliance with the standards and policies."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.88,
+    "input_tokens": 4162,
+    "output_tokens": 546,
+    "thinking_tokens": 0
+  }
+}

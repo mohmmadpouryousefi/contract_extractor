@@ -1,0 +1,51 @@
+{
+  "doc_id": "AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Hanover Direct, Inc.",
+          "alias": "HDI"
+        },
+        {
+          "name": "The Deerskin Companies, Inc.",
+          "alias": "Company"
+        }
+      ],
+      "quote": "This SITE DEVELOPMENT AND HOSTING AGREEMENT (the \"Agreement\") dated as of August 9, 1999 is made between Hanover Direct, Inc. (\"HDI\"), a New Jersey Corporation, located at 1500 Harbor Boulevard, Weehawken, NJ 07087, and The Deerskin Companies, Inc. (the \"Company\"), a Nevada corporation, located at 2500 Arrowhead Drive, Carson City, NV 89706."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1999,
+        "month": 8,
+        "day": 9
+      },
+      "quote": "This SITE DEVELOPMENT AND HOSTING AGREEMENT (the \"Agreement\") dated as of August 9, 1999 is made between Hanover Direct, Inc. (\"HDI\"), a New Jersey Corporation, located at 1500 Harbor Boulevard, Weehawken, NJ 07087, and The Deerskin Companies, Inc. (the \"Company\"), a Nevada corporation, located at 2500 Arrowhead Drive, Carson City, NV 89706."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed and construed and enforced in accordance with the laws of the State of New York applicable to contracts made and to be performed exclusively in that State without giving effect to the principles of conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement shall be automatically renewed for an additional one year period on each anniversary of the Effective Date, unless terminated by either Party hereto upon ninety (90) days written notice to the other."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.61,
+    "input_tokens": 4404,
+    "output_tokens": 529,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "doc_id": "GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Physician Sales & Service, Inc.",
+          "alias": "PSS"
+        },
+        {
+          "name": "William W. McInnes",
+          "alias": null
+        },
+        {
+          "name": "Edward Shulman",
+          "alias": null
+        },
+        {
+          "name": "Donna C.E. Williamson",
+          "alias": null
+        },
+        {
+          "name": "David L. Bogetz",
+          "alias": null
+        },
+        {
+          "name": "Melvin L. Hecktman",
+          "alias": null
+        },
+        {
+          "name": "Thomas G. Hixon",
+          "alias": null
+        },
+        {
+          "name": "Steve Richardson",
+          "alias": null
+        },
+        {
+          "name": "Guy W. Edwards",
+          "alias": null
+        },
+        {
+          "name": "Stanton Keith Pritchard",
+          "alias": null
+        },
+        {
+          "name": "Louie Vaughan",
+          "alias": null
+        }
+      ],
+      "quote": "This Affiliate Agreement represents an agreement between the undersigned and PSS regarding certain rights and obligations of the undersigned in connection with the shares of PSS to be received by the undersigned as a result of the Merger."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1997,
+        "month": 12,
+        "day": 14
+      },
+      "quote": "This Affiliate Agreement is executed as of the 14th day of December, 1997."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Affiliate Agreement shall be governed by the laws of the State of Delaware."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.73,
+    "input_tokens": 5064,
+    "output_tokens": 524,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "ScanSource, Inc.",
+          "alias": "Distributor"
+        },
+        {
+          "name": "Cisco Systems, Inc.",
+          "alias": "Cisco"
+        }
+      ],
+      "quote": "This Nonexclusive Value Added Distributor Agreement (\"Agreement\"), between ScanSource, Inc., a South Carolina corporation, with its principal place of business at 6 Logue Court, Greenville, South Carolina, 29615 (\"Distributor\"), and Cisco Systems, Inc., a California corporation with its principal place of business at 170 West Tasman Drive, San Jose, California 95134 - 1706, (\"Cisco\") is entered into as of the date last written below (\"the Effective Date\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2007,
+        "month": 1,
+        "day": 22
+      },
+      "quote": "Date: January 22, 2007"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2007,
+        "month": 1,
+        "day": 22
+      },
+      "quote": "This Nonexclusive Value Added Distributor Agreement (\"Agreement\"), between ScanSource, Inc., a South Carolina corporation, with its principal place of business at 6 Logue Court, Greenville, South Carolina, 29615 (\"Distributor\"), and Cisco Systems, Inc., a California corporation with its principal place of business at 170 West Tasman Drive, San Jose, California 95134 - 1706, (\"Cisco\") is entered into as of the date last written below (\"the Effective Date\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2009,
+        "month": 1,
+        "day": 22
+      },
+      "quote": "This Agreement shall commence on the Effective Date and continue thereafter for a period of two (2) years, unless extended by written agreement of both parties or sooner terminated as set forth below."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "The validity, interpretation, and performance of this Agreement shall be controlled by and construed under the laws of the State of New York, United States of America, as if performed wholly within the state and without giving effect to the principles of conflicts of law, and the state and federal courts of California shall have jurisdiction over any claim arising under this Agreement."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either party may terminate this Agreement, without cause, by giving the other party [*****] days prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.07,
+    "input_tokens": 18616,
+    "output_tokens": 661,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Rogers Cable Communications Inc.",
+          "alias": "Rogers"
+        },
+        {
+          "name": "EuroMedia Holdings Corp.",
+          "alias": "Licensor"
+        }
+      ],
+      "quote": "VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT between Rogers Cable Communications Inc. (\"Rogers\") and EuroMedia Holdings Corp. (\"Licensor\") offering EurocinemaSM Video-on-Demand service made as of July 11 , 2006 (the \"Effective Date\") (the \"Agreement\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2006,
+        "month": 7,
+        "day": 11
+      },
+      "quote": "VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT between Rogers Cable Communications Inc. (\"Rogers\") and EuroMedia Holdings Corp. (\"Licensor\") offering EurocinemaSM Video-on-Demand service made as of July 11 , 2006 (the \"Effective Date\") (the \"Agreement\")"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2006,
+        "month": 7,
+        "day": 11
+      },
+      "quote": "VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT between Rogers Cable Communications Inc. (\"Rogers\") and EuroMedia Holdings Corp. (\"Licensor\") offering EurocinemaSM Video-on-Demand service made as of July 11 , 2006 (the \"Effective Date\") (the \"Agreement\")"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2010,
+        "month": 6,
+        "day": 30
+      },
+      "quote": "The term of this Agreement (the \"Initial Term\") shall commence as of the Effective Date and, unless earlier terminated in accordance with this Agreement, shall terminate on June 30, 2010."
+    },
+    "governing_law": {
+      "value": "Province of Ontario",
+      "quote": "This Agreement shall be governed by laws of the Province of Ontario and the federal laws of Canada applicable therein."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Notwithstanding any other provision of this Agreement, Rogers may terminate this Agreement, at any time, upon sixty (60) days' prior written notice to Licensor."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.84,
+    "input_tokens": 6926,
+    "output_tokens": 581,
+    "thinking_tokens": 0
+  }
+}

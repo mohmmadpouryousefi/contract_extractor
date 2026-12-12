@@ -1,0 +1,59 @@
+{
+  "doc_id": "PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Hyatt Franchising Latin America, L.L.C.",
+          "alias": "Hyatt"
+        },
+        {
+          "name": "Playa Hotels & Resorts, B.V.",
+          "alias": "Playa"
+        }
+      ],
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\") is made and entered into as of December 14, 2016 (the \"Effective Date\"), by and between Hyatt Franchising Latin America, L.L.C., a limited liability company organized and existing under the laws of the State of Delaware (U.S.A.) with its principal place of business located at 71 South Wacker Drive, Chicago, Illinois 60606, U.S.A. (\"Hyatt\"), and Playa Hotels & Resorts, B.V., a private limited liability company organized and existing under the laws of the Netherlands with its registered address at Prins Bernhardplein 200, 1097 JB Amsterdam, the Netherlands (\"Playa\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 12,
+        "day": 14
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\") is made and entered into as of December 14, 2016 (the \"Effective Date\"), by and between Hyatt Franchising Latin America, L.L.C., a limited liability company organized and existing under the laws of the State of Delaware (U.S.A.) with its principal place of business located at 71 South Wacker Drive, Chicago, Illinois 60606, U.S.A. (\"Hyatt\"), and Playa Hotels & Resorts, B.V., a private limited liability company organized and existing under the laws of the Netherlands with its registered address at Prins Bernhardplein 200, 1097 JB Amsterdam, the Netherlands (\"Playa\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 12,
+        "day": 14
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (the \"Agreement\") is made and entered into as of December 14, 2016 (the \"Effective Date\"), by and between Hyatt Franchising Latin America, L.L.C., a limited liability company organized and existing under the laws of the State of Delaware (U.S.A.) with its principal place of business located at 71 South Wacker Drive, Chicago, Illinois 60606, U.S.A. (\"Hyatt\"), and Playa Hotels & Resorts, B.V., a private limited liability company organized and existing under the laws of the Netherlands with its registered address at Prins Bernhardplein 200, 1097 JB Amsterdam, the Netherlands (\"Playa\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 31
+      },
+      "quote": "During the period beginning on the Effective Date and ending on December 31, 2018 (the \"Development Term\"), each Party (the \"Offering Party\") agrees to provide to the other Party (the \"Receiving Party\") a right of first offer with respect to any proposed offer or arrangement, which the Offering Party (or its affiliate) desires to accept, under which the Offering Party or one of its affiliates would acquire the ownership of real property in the Market Area (the \"Development Property\") on which a Hyatt All-Inclusive Resort would operate (a \"Development Opportunity\")."
+    },
+    "governing_law": {
+      "value": "Illinois",
+      "quote": "Except to the extent governed by the Federal Arbitration Act or other federal law, this Agreement and all claims arising from the relationship between Hyatt (and/or any of its Affiliates) and Playa (and/or any of its Affiliates) under this Agreement will be governed by the laws of the State of Illinois (U.S.A.), without regard to its conflict of laws rules, except that any Illinois law or any other law regulating the offer or sale of franchises, business opportunities, or similar interests, or governing the relationship between a franchisor and a franchisee or any similar relationship, will not apply unless its jurisdictional requirements are met independently without reference to this Section 4."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.6,
+    "input_tokens": 5272,
+    "output_tokens": 1062,
+    "thinking_tokens": 0
+  }
+}

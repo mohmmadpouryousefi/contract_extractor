@@ -123,3 +123,23 @@ Takeaways:
 - First quote `not_found` (v3 r1, IntlFastFood): "Governing Law: State of New Location: York, U.S.A."; line 829 of the contract has no "Location:". Value matches the table → corrupted quote, not fabricated evidence. v3 totals: 268 verified, 4 near, 1 not_found of 273.
 - v3 stability (after the freeze re-score): 7 unstable cells, 6 with errors; 6 of 17 error cells unstable; wrong-run rate 10% stable / 38% unstable.
 - Decision: v3 rejected (paired bootstrap v3 − v2 = −0.016 [−0.045, +0.010]: no gain), v2 stays `LATEST`. No v3.1: more dev-specific rules would overfit dev further.
+
+## Held-out test (v2, 3 runs): error categories
+
+Evaluation frozen before the run (commit 21fdac4). Everything below is logged only. Nothing in gold.py, evaluate.py or the labels was changed after seeing test.
+
+**parties (F1 0.76, run 1: 113 TP / 27 FP / 42 FN)**
+- TELEGLOBE (construction and maintenance agreement among telecom carriers): 45 gold parties = 29% of all test gold parties. The model returned 26 entries using the defined short names as `name` (alias empty): "Advantel" for "Advantage Telecommunications Ltd.", "C&W", "JT", "KT", "China Unicom" … → 13 TP, 13 FP, 32 FN. Model error (the name should be the full legal name), and it dominates the parties score and the CI width.
+- GULFSOUTH (affiliate letter agreement): the model lists 10 individuals plus 2 companies. The individuals sign as "the undersigned" shareholders, so they are arguably the real parties; CUAD lists the merger companies (GSMS, PSS, PSS Merger Corp). **Disputed label**, 10 FP.
+- Label-parsing artifacts (`parse_parties`), 3–4 FN per run: ABILITY "Each of the foregoing parties is referred to herein as a "Party"…", a combined entry "TELCOSTAR PTE, LTD. and Ability Computer & Software Industries Ltd", and "[ * * * ]" (redacted name, normalizes to an empty string so it can never match); HEALTHGATE "together, Blackwell and Munksgaard shall be referred to as "the Publishers")".
+
+**expiration_date (F1 0.64, run 1: 15 FN, 4 FP)**
+- 9 of 15 FN: CUAD "perpetual", model null (CreditCards, AmericanPhysicians, Aimmune, Eton, PalmerSquare, EnergyXXI, Scansource, SeparateAccountII, Tuniu). Same pattern as WPPPLC on dev, where v2 has the exact instruction and the model ignores it → **systematic, confirmed on held-out data**.
+- **Gold conversion bug, two-digit years:** gold.py's rule "≤ 30 → 20xx, else 19xx" fails for dates after 2030. Gpaq raw `12/31/34` → gold 1934, contract says "shall terminate on December 31, 2034"; the model's 2034-12-31 is right but scored wrong. RGC raw `1/1/36` → 1936 (20 years from 1 Jan 2016); the model's 2035-12-31 would stay wrong even with the right century. So the rule costs 1 TP per run on test (none on dev).
+- Remaining: 4 dates missed (Securian, Middlebrook, Penntex, TELEGLOBE), 2 extra dates.
+
+**Quotes:** 4 not_found of 653 (3 runs), all termination_for_convenience, all with "..." / "[...]" inserted: abridged real text, not invented. 22 near.
+
+**Instability (pre-registered measurement):** 17 unstable of 296 cells, 17 with an error (precision 100%); 17 of 51 error cells caught (recall 33%). Wrong-run rate 12% stable / 57% unstable.
+
+**Contamination note for the review-flag step:** these test errors have now been read closely (short name used as name, extra signers, abridged quotes, missed perpetual). Any flag designed after this is informed by test, so a test measurement of it is no longer clean. Either design on dev only and state the caveat, or evaluate on a fresh set (the 130 unused contracts).

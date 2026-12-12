@@ -1,0 +1,55 @@
+{
+  "doc_id": "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Mutual Insurance Corporation of America",
+          "alias": "MICOA"
+        },
+        {
+          "name": "Stratton, Cheeseman & Walsh-Nevada, Inc.",
+          "alias": "Agency"
+        }
+      ],
+      "quote": "Mutual Insurance Corporation of America, a Michigan insurance corporation (MICOA) and Stratton, Cheeseman & Walsh-Nevada, Inc., a Nevada corporation, (\"Agency\"), (sometimes commonly referred to as the Parties) agree as follows:"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1999,
+        "month": 5,
+        "day": 25
+      },
+      "quote": "Signed and effective this 25th day of May, 1999."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1999,
+        "month": 5,
+        "day": 25
+      },
+      "quote": "Signed and effective this 25th day of May, 1999."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Nevada",
+      "quote": "This Agreement shall be interpreted under the laws of the State of Nevada."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement shall terminate, subject to any automatic renewal or extension for one year as required by law, upon either party giving at least one hundred twenty (120) days advance written notice to the other, if not otherwise contrary to applicable law or this Agreement."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.58,
+    "input_tokens": 5026,
+    "output_tokens": 424,
+    "thinking_tokens": 0
+  }
+}

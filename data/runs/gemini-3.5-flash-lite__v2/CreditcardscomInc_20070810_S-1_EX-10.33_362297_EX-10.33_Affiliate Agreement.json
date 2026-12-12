@@ -1,0 +1,51 @@
+{
+  "doc_id": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Chase Bank USA, N.A.",
+          "alias": "Chase"
+        },
+        {
+          "name": "Affiliate in the Chase Affiliate Program",
+          "alias": "Affiliate"
+        }
+      ],
+      "quote": "THIS AGREEMENT sets forth the terms and conditions agreed to between Chase Bank USA, N.A. (?Chase?) and you as an \"Affiliate\" in the Chase Affiliate Program (the \"Affiliate Program\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2007,
+        "month": 4,
+        "day": 6
+      },
+      "quote": "Exhibit 10.33   Last Updated: April 6, 2007     CHASE AFFILIATE AGREEMENT"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement will be governed in all respects by the laws of the State of Delaware, including its conflict with law provisions."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either Affiliate or Chase may terminate this Agreement at any time, with or without cause, by giving the other party written or e-mail notice of termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.37,
+    "input_tokens": 6306,
+    "output_tokens": 367,
+    "thinking_tokens": 0
+  }
+}

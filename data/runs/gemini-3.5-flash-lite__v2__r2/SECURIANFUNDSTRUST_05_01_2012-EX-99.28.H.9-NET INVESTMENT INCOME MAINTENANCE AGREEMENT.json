@@ -1,0 +1,59 @@
+{
+  "doc_id": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Advantus Capital Management, Inc.",
+          "alias": "the Investment Adviser"
+        },
+        {
+          "name": "Securian Financial Services, Inc.",
+          "alias": "the Underwriter"
+        },
+        {
+          "name": "Securian Funds Trust",
+          "alias": "the Trust"
+        }
+      ],
+      "quote": "RESTATED NET INVESTMENT INCOME MAINTENANCE AGREEMENT, effective as of May 1, 2012, by and between Advantus Capital  Management, Inc. (the \"Investment Adviser\"), Securian Financial Services, Inc. (the \"Underwriter\") and Securian Funds Trust (the \"Trust\"), a  Delaware statutory trust, on behalf of the Trust's Advantus Money Market Fund (the \"Fund\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2012,
+        "month": 5,
+        "day": 1
+      },
+      "quote": "IN WITNESS WHEREOF, the parties hereto have caused this Agreement to be duly executed as of the day and year first above written."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2012,
+        "month": 5,
+        "day": 1
+      },
+      "quote": "RESTATED NET INVESTMENT INCOME MAINTENANCE AGREEMENT, effective as of May 1, 2012, by and between Advantus Capital  Management, Inc. (the \"Investment Adviser\"), Securian Financial Services, Inc. (the \"Underwriter\") and Securian Funds Trust (the \"Trust\"), a  Delaware statutory trust, on behalf of the Trust's Advantus Money Market Fund (the \"Fund\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "This Agreement will terminate upon the termination of the Advisory Agreement except the Investment Adviser's Right of  Recovery set forth in section 1.5 herein."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.67,
+    "input_tokens": 2715,
+    "output_tokens": 535,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "doc_id": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Pfizer Inc.",
+          "alias": "Manufacturer"
+        },
+        {
+          "name": "Upjohn Inc.",
+          "alias": "Customer"
+        }
+      ],
+      "quote": "THIS MANUFACTURING AND SUPPLY AGREEMENT (this \"Agreement\"), dated as of [●] (the \"Effective Date\"), is by and between Pfizer Inc., a Delaware corporation (hereinafter \"Manufacturer\"), and Upjohn Inc., a Delaware corporation (hereinafter \"Customer\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement and all Actions (whether in contract or tort) that may be based upon, arise out of or relate to this Agreement or the negotiation, execution or performance hereof or thereof shall be governed by and construed in accordance with the Law of the State of Delaware, without regard to any Laws or principles thereof that would result in the application of the Laws of any other jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.17,
+    "input_tokens": 48094,
+    "output_tokens": 332,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Domini Advisor Trust",
+          "alias": "Trust"
+        },
+        {
+          "name": "Domini Social Investments LLC",
+          "alias": "Domini"
+        }
+      ],
+      "quote": "SPONSORSHIP AGREEMENT, dated as of February 4, 2005, by and between Domini Advisor Trust, a Massachusetts business trust (the \"Trust\"), and Domini Social Investments LLC, a Massachusetts limited liability company (\"Domini\" or the \"Sponsor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 2,
+        "day": 4
+      },
+      "quote": "SPONSORSHIP AGREEMENT, dated as of February 4, 2005, by and between Domini Advisor Trust, a Massachusetts business trust (the \"Trust\"), and Domini Social Investments LLC, a Massachusetts limited liability company (\"Domini\" or the \"Sponsor\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 2,
+        "day": 4
+      },
+      "quote": "This Agreement shall become effective as of the day and year first above written and shall govern the relations between the parties hereto thereafter, unless terminated as set forth in this Section 6."
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "This Agreement shall become effective as of the day and year first above written and shall govern the relations between the parties hereto thereafter, unless terminated as set forth in this Section 6."
+    },
+    "governing_law": {
+      "value": "Massachusetts",
+      "quote": "This Agreement shall be construed and enforced and interpreted in accordance with and governed by the laws of the Commonwealth of Massachusetts without reference to principles of conflicts of law."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be terminated at any time, without the payment of any penalty, with respect to any series or the Trust, by the Board of Trustees of the Trust, or by the Sponsor, in each case on not less than 60 days' written notice to the other party."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.73,
+    "input_tokens": 2952,
+    "output_tokens": 548,
+    "thinking_tokens": 0
+  }
+}

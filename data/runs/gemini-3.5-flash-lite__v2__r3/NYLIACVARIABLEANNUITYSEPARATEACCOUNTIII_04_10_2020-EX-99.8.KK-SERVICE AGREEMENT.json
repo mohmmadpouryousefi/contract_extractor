@@ -1,0 +1,55 @@
+{
+  "doc_id": "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "FIDELITY INVESTMENTS INSTITUTIONAL OPERATIONS COMPANY, INC.",
+          "alias": "FIIOC"
+        },
+        {
+          "name": "NEW YORK LIFE INSURANCE AND ANNUITY CORPORATION",
+          "alias": "Company"
+        }
+      ],
+      "quote": "This Agreement is entered into and effective as of the 1st day of January, 1998, by and between FIDELITY INVESTMENTS INSTITUTIONAL OPERATIONS COMPANY, INC. (\"FIIOC\") and NEW YORK LIFE INSURANCE AND ANNUITY CORPORATION (\"Company\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1998,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "This Agreement is entered into and effective as of the 1st day of January, 1998, by and between FIDELITY INVESTMENTS INSTITUTIONAL OPERATIONS COMPANY, INC. (\"FIIOC\") and NEW YORK LIFE INSURANCE AND ANNUITY CORPORATION (\"Company\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1998,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "This Agreement is entered into and effective as of the 1st day of January, 1998, by and between FIDELITY INVESTMENTS INSTITUTIONAL OPERATIONS COMPANY, INC. (\"FIIOC\") and NEW YORK LIFE INSURANCE AND ANNUITY CORPORATION (\"Company\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Commonwealth of Massachusetts",
+      "quote": "This Agreement shall be construed and the provisions hereof interpreted under and in accordance with the laws of the Commonwealth of Massachusetts."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be terminated by Company at any time upon written notice to FIIOC."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.71,
+    "input_tokens": 1952,
+    "output_tokens": 493,
+    "thinking_tokens": 0
+  }
+}

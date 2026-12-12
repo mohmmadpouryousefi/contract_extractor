@@ -1,0 +1,51 @@
+{
+  "doc_id": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "BOSCH INTERNATIONAL, LLC",
+          "alias": "CLIENT"
+        },
+        {
+          "name": "BOSCH TECHNOLOGIES, LLC",
+          "alias": "BOSCH"
+        }
+      ],
+      "quote": "THIS AGREEMENT is made on this 1st day of December, 2015 by and between BOSCH INTERNATIONAL, LLC, a Nevada Limited Liability Company located at 3753 Howard Hughes Pkwy #200 Las Vegas NV 89169 (hereinafter \"CLIENT\"), and BOSCH TECHNOLOGIES, LLC, a Nevada Limited Liability Company located at 6795 Edmonds Street 3rd Floor, Las Vegas, NV 89118 (hereinafter \"BOSCH\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 12,
+        "day": 1
+      },
+      "quote": "THIS AGREEMENT is made on this 1st day of December, 2015 by and between BOSCH INTERNATIONAL, LLC, a Nevada Limited Liability Company located at 3753 Howard Hughes Pkwy #200 Las Vegas NV 89169 (hereinafter \"CLIENT\"), and BOSCH TECHNOLOGIES, LLC, a Nevada Limited Liability Company located at 6795 Edmonds Street 3rd Floor, Las Vegas, NV 89118 (hereinafter \"BOSCH\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.54,
+    "input_tokens": 1830,
+    "output_tokens": 460,
+    "thinking_tokens": 0
+  }
+}

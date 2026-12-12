@@ -1,0 +1,51 @@
+{
+  "doc_id": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Beijing SINA Internet Information Service Co., Ltd.",
+          "alias": "Licensor"
+        },
+        {
+          "name": "Beijing Yisheng Leju Information Services Co., Ltd.",
+          "alias": "Licensee"
+        }
+      ],
+      "quote": "This Domain Name and Content License Agreement (the \"Agreement\") is made and entered into, by and between Beijing SINA Internet Information Service Co., Ltd. ( ), a limited liability company organized under the laws of the People's Republic of China (hereinafter \"Licensor\") and Beijing Yisheng Leju Information Services Co., Ltd., a limited liability company organized under the laws of the People's Republic of China (\"Licensee\" and together with Licensor, the \"Parties\" and each a \"Party\") and is made effective as of the Effective Date (defined below)."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": null,
+        "day": null
+      },
+      "quote": "The initial term of this Agreement (the \"Initial Term\") shall commence on the Effective Date and shall continue for a period of ten (10) years thereafter."
+    },
+    "governing_law": {
+      "value": "People's Republic of China",
+      "quote": "This Agreement and any dispute or claim arising out of or in connection with it or its subject matter shall be governed by, and construed in accordance with, the laws of the People's Republic of China (without regard to its conflicts of laws rules that would mandate the application of the laws of another jurisdiction)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.64,
+    "input_tokens": 11188,
+    "output_tokens": 445,
+    "thinking_tokens": 0
+  }
+}

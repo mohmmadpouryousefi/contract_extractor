@@ -28,3 +28,20 @@
 | Latency p50 / p95 | 2.2 s / 4.7 s | 1.9 s / 2.7 s | |
 
 Verdict: v3 rejected (no gain, stable regressions), `LATEST` stays `v2`. Numbers re-scored after the pre-test freeze (country-name fix).
+
+## Held-out test (v2, 3 runs, 50 contracts) — final score
+
+| Field | Dev v2 | Test v2 |
+|---|---|---|
+| Parties | 0.98 [0.98–0.98] | 0.76 [0.76–0.77] |
+| Agreement Date | 1.00 [1.00–1.00] | 0.96 [0.95–0.98] |
+| Effective Date | 0.92 [0.89–0.96] | 0.91 [0.90–0.91] |
+| Expiration Date | 0.81 [0.78–0.82] | 0.64 [0.64–0.64] |
+| Governing Law | 0.88 [0.86–0.91] | 0.96 [0.96–0.96] |
+| Termination For Convenience | 0.86 [0.84–0.89] | 0.85 [0.84–0.87] |
+| micro F1 | 0.93 [0.92–0.94] | **0.83 [0.83–0.83]**, bootstrap 95% CI [0.730, 0.917] |
+| Status | 60/60 ok | 150/150 ok |
+| Tokens / run | 221K in / 13K out | 534K in / 29K out (~$0.23) |
+| Latency p50 / p95 | 2.2 s / 4.7 s | 1.9 s / 2.6–3.0 s |
+
+Sensitivity (not the score): without TELEGLOBE (45 of 155 gold parties) micro F1 0.887; without the parties field 0.883.

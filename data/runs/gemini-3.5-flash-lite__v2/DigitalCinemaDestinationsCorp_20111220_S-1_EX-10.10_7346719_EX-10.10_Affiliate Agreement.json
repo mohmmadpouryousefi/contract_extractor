@@ -1,0 +1,55 @@
+{
+  "doc_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "National CineMedia, LLC",
+          "alias": "NCM"
+        },
+        {
+          "name": "Digital Cinema Destinations Corp.",
+          "alias": "Network Affiliate"
+        }
+      ],
+      "quote": "THIS NETWORK AFFILIATE AGREEMENT (this \"Agreement\") is made as of this 14th day of March, 2011 by and between National CineMedia, LLC, a Delaware limited liability company (\"NCM\"), and Digital Cinema Destinations Corp., a Delaware corporation (\"Network Affiliate\" and with NCM, each a \"Party\" and collectively, the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2011,
+        "month": 3,
+        "day": 14
+      },
+      "quote": "THIS NETWORK AFFILIATE AGREEMENT (this \"Agreement\") is made as of this 14th day of March, 2011 by and between National CineMedia, LLC, a Delaware limited liability company (\"NCM\"), and Digital Cinema Destinations Corp., a Delaware corporation (\"Network Affiliate\" and with NCM, each a \"Party\" and collectively, the \"Parties\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2016,
+        "month": 3,
+        "day": 14
+      },
+      "quote": "Unless earlier terminated as provided below, the term of this Agreement shall begin on the Effective Date and shall continue for a period of five (5) years from the Effective Date (the \"Initial Term\") after which this Agreement may be extended on mutual agreement of the parties (a \"Renewal Term,\" and together with the Initial Term, the \"Term\")."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be binding on the Parties as of the date hereof and is to be construed in accordance with and governed by the internal laws of the State of Delaware without giving effect to any choice of law rule that would cause the application of the laws of any jurisdiction other than the internal laws of the State of Delaware to the rights and duties of the Parties."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.1,
+    "input_tokens": 23875,
+    "output_tokens": 571,
+    "thinking_tokens": 0
+  }
+}

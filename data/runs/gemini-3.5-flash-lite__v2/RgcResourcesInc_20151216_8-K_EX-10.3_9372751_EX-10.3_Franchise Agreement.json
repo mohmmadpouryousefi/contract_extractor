@@ -1,0 +1,59 @@
+{
+  "doc_id": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "TOWN OF VINTON, VIRGINIA",
+          "alias": "Grantor"
+        },
+        {
+          "name": "ROANOKE GAS COMPANY",
+          "alias": "Grantee"
+        }
+      ],
+      "quote": "THIS AGREEMENT (\"Agreement\"), made and entered into this 17th day of November, 2015, by and between the TOWN OF VINTON, VIRGINIA, a Virginia municipal corporation (\"Grantor\"), and ROANOKE GAS COMPANY, a Virginia corporation (\"Grantee\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 11,
+        "day": 17
+      },
+      "quote": "THIS AGREEMENT (\"Agreement\"), made and entered into this 17th day of November, 2015, by and between the TOWN OF VINTON, VIRGINIA, a Virginia municipal corporation (\"Grantor\"), and ROANOKE GAS COMPANY, a Virginia corporation (\"Grantee\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "The effective date of the Franchise will be January 1, 2016."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2035,
+        "month": 12,
+        "day": 31
+      },
+      "quote": "The term of the Franchise shall be twenty (20) years, commencing on January 1, 2016."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.74,
+    "input_tokens": 1838,
+    "output_tokens": 469,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "JingWei HengTong Technology (ShenZhen) Co., Ltd.",
+          "alias": "Party A"
+        },
+        {
+          "name": "ShenZhen JingWei Communication Co., Ltd.",
+          "alias": "Party B"
+        }
+      ],
+      "quote": "This Intellectual Property Agreement (this \"Agreement\") is entered into in ShenZhen on February 08, 2007 between the following two parties: Party A: JingWei HengTong Technology (ShenZhen) Co., Ltd. (经纬恒通科技（深圳）有限公司 ) Registration Address: Room 1605 B,Tianan Hi-tech Plaza Tower A,Tian An Cyber Park,Futian District,Shenzhen,China Party B: ShenZhen JingWei Communication Co., Ltd.(深圳经纬通信技术有限公司) Registration Address: Tianxiang Building Block A 13th, Tian An Cyber Park, Futian District, Shenzhen."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2007,
+        "month": 2,
+        "day": 8
+      },
+      "quote": "This Intellectual Property Agreement (this \"Agreement\") is entered into in ShenZhen on February 08, 2007 between the following two parties:"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2007,
+        "month": 2,
+        "day": 8
+      },
+      "quote": "This Agreement has been duly executed as of the date first set forth above and shall be effective simultaneously."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2012,
+        "month": 2,
+        "day": 8
+      },
+      "quote": "The term of this Agreement is five (5) years unless the early termination in accordance with this Agreement."
+    },
+    "governing_law": {
+      "value": "PRC",
+      "quote": "The validity, implementation and interpretation of this Agreement shall be governed by the laws of PRC."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "During the term of this Agreement, Party A may terminate this Agreement at any time with a written notice to Party B 30 days before such termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.66,
+    "input_tokens": 4188,
+    "output_tokens": 565,
+    "thinking_tokens": 0
+  }
+}

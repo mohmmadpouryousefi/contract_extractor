@@ -1,0 +1,55 @@
+{
+  "doc_id": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MacroGenics, Inc.",
+          "alias": "MacroGenics"
+        },
+        {
+          "name": "Green Cross Corp.",
+          "alias": "Green Cross"
+        }
+      ],
+      "quote": "This Collaboration Agreement (\"Agreement\"), effective as of June , 2010 (the \"Effective Date\"), is entered into by and between MacroGenics, Inc., a Delaware corporation with a place of business at 1500 East Gude Drive, Rockville, MD 20850 (\"MacroGenics\"), and Green Cross Corp., a Korean company with a place of business at 303 BojeongDong, GiheungGu, Yongin, 446770, Korea (\"Green Cross\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2010,
+        "month": 6,
+        "day": null
+      },
+      "quote": "This Collaboration Agreement (\"Agreement\"), effective as of June , 2010 (the \"Effective Date\"), is entered into by and between MacroGenics, Inc., a Delaware corporation with a place of business at 1500 East Gude Drive, Rockville, MD 20850 (\"MacroGenics\"), and Green Cross Corp., a Korean company with a place of business at 303 BojeongDong, GiheungGu, Yongin, 446770, Korea (\"Green Cross\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2010,
+        "month": 6,
+        "day": null
+      },
+      "quote": "This Collaboration Agreement (\"Agreement\"), effective as of June , 2010 (the \"Effective Date\"), is entered into by and between MacroGenics, Inc., a Delaware corporation with a place of business at 1500 East Gude Drive, Rockville, MD 20850 (\"MacroGenics\"), and Green Cross Corp., a Korean company with a place of business at 303 BojeongDong, GiheungGu, Yongin, 446770, Korea (\"Green Cross\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.23,
+    "input_tokens": 34545,
+    "output_tokens": 660,
+    "thinking_tokens": 0
+  }
+}

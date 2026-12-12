@@ -1,0 +1,151 @@
+{
+  "doc_id": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Advantel",
+          "alias": null
+        },
+        {
+          "name": "C&W",
+          "alias": null
+        },
+        {
+          "name": "China Telecom",
+          "alias": null
+        },
+        {
+          "name": "China Unicom",
+          "alias": null
+        },
+        {
+          "name": "Concert Ltd",
+          "alias": null
+        },
+        {
+          "name": "Chunghwa Telecom",
+          "alias": null
+        },
+        {
+          "name": "CWHKTI",
+          "alias": null
+        },
+        {
+          "name": "Global One",
+          "alias": null
+        },
+        {
+          "name": "JT",
+          "alias": null
+        },
+        {
+          "name": "KDD",
+          "alias": null
+        },
+        {
+          "name": "KPN",
+          "alias": null
+        },
+        {
+          "name": "KT",
+          "alias": null
+        },
+        {
+          "name": "Layer 2",
+          "alias": null
+        },
+        {
+          "name": "MCIITI",
+          "alias": null
+        },
+        {
+          "name": "MFN",
+          "alias": null
+        },
+        {
+          "name": "NCIC",
+          "alias": null
+        },
+        {
+          "name": "NTT Com",
+          "alias": null
+        },
+        {
+          "name": "Onelink",
+          "alias": null
+        },
+        {
+          "name": "PLDT",
+          "alias": null
+        },
+        {
+          "name": "SingTel",
+          "alias": null
+        },
+        {
+          "name": "StarHub",
+          "alias": null
+        },
+        {
+          "name": "Teleglobe",
+          "alias": null
+        },
+        {
+          "name": "Telstra",
+          "alias": null
+        },
+        {
+          "name": "TFN",
+          "alias": null
+        },
+        {
+          "name": "TM",
+          "alias": null
+        },
+        {
+          "name": "Williams",
+          "alias": null
+        }
+      ],
+      "quote": "The Initial Parties are Advantel, C&W, China Telecom, China Unicom, Concert Ltd, Chunghwa Telecom, CWHKTI, Global One, JT, KDD, KPN, KT, Layer 2, MCIITI, MFN, NCIC, NTT Com, Onelink, PLDT, SingTel, StarHub, Teleglobe, Telstra, TFN, TM and Williams."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 4,
+        "day": 18
+      },
+      "quote": "THIS AGREEMENT, made and entered into this 18th day of April 2000, between and among the Parties signatory hereto (hereinafter collectively called \"Parties\" and individually called \"Party\"), which Parties are identified in Schedule A,"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2000,
+        "month": 4,
+        "day": 18
+      },
+      "quote": "This Agreement shall become effective on the date and year first above written and shall continue in operation for at least an initial period of twenty-five (25) years following the RFS Date (hereinafter referred to as \"initial Period\") and shall be terminable thereafter by agreement of the Parties."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "However, any Party may terminate its participation in this Agreement at the end of the Initial Period or any time thereafter by giving not less than one (1) year's prior notice thereof, in writing, to the other Parties."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.88,
+    "input_tokens": 20093,
+    "output_tokens": 1008,
+    "thinking_tokens": 0
+  }
+}

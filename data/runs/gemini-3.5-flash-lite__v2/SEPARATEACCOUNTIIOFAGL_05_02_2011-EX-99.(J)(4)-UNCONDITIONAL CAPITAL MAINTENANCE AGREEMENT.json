@@ -1,0 +1,55 @@
+{
+  "doc_id": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "American International Group, Inc.",
+          "alias": "AIG"
+        },
+        {
+          "name": "American General Life Insurance Company of Delaware",
+          "alias": "the Company"
+        }
+      ],
+      "quote": "This Unconditional Capital Maintenance Agreement (this \"Agreement\"), is made, entered into and effective as of March 30, 2011, by and between American International Group, Inc., a corporation organized under the laws of the State of Delaware (\"AIG\"), and American General Life Insurance Company of Delaware, a corporation organized under the laws of the Delaware (the \"Company\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2011,
+        "month": 3,
+        "day": 30
+      },
+      "quote": "This Unconditional Capital Maintenance Agreement (this \"Agreement\"), is made, entered into and effective as of March 30, 2011, by and between American International Group, Inc., a corporation organized under the laws of the State of Delaware (\"AIG\"), and American General Life Insurance Company of Delaware, a corporation organized under the laws of the Delaware (the \"Company\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2011,
+        "month": 3,
+        "day": 30
+      },
+      "quote": "This Unconditional Capital Maintenance Agreement (this \"Agreement\"), is made, entered into and effective as of March 30, 2011, by and between American International Group, Inc., a corporation organized under the laws of the State of Delaware (\"AIG\"), and American General Life Insurance Company of Delaware, a corporation organized under the laws of the Delaware (the \"Company\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of New York, without giving effect to the principles of conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "AIG shall have the absolute right to terminate this Agreement upon thirty (30) days' prior written notice to the Company, which notice shall state the effective date of termination (the \"Termination Date\"); PROVIDED, HOWEVER, that AIG agrees not to terminate this Agreement unless (a) AIG significantly modifies the corporate structure or ownership of the Company, or (b) AIG sells the Company to an acquirer (i) having a rating from at least one of S&P, Moody's, A.M. Best or a substitute agency, which is a nationally recognized statistical rating organization, that is at least equal to the lower of (x) AIG's then-current rating from such agency or (y) the Company's then-current rating as supported by this Agreement from such agency; or (ii) such that, immediately on the effective date of the sale by AIG of the Company, the Company's capitalization is consistent with the minimum capital adequacy standards and criteria of at least one of S&P, Moody's, A.M. Best or a substitute agency, which is a nationally recognized statistical rating organization, for a rating that is equal to or better than the Company's then-current rating on the date immediately preceding such sale."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.19,
+    "input_tokens": 4574,
+    "output_tokens": 803,
+    "thinking_tokens": 0
+  }
+}

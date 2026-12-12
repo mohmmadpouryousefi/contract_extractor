@@ -1,0 +1,59 @@
+{
+  "doc_id": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Vericel Corporation",
+          "alias": "Vericel"
+        },
+        {
+          "name": "MediWound Ltd.",
+          "alias": "MediWound"
+        }
+      ],
+      "quote": "THIS SUPPLY AGREEMENT (the \"Agreement\") is entered into as of May 6, 2019 (the \"Effective Date\"), by and between Vericel Corporation, a corporation organized and existing under the laws of Michigan and having a principal place of business at 64 Sidney Street, Cambridge, MA 02139 (\"Vericel\") and MediWound Ltd., a corporation organized and existing under the laws of Israel and having a principal place of business at 42 Hayarkon Street, Yavne, Israel 8122745 (\"MediWound\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 5,
+        "day": 6
+      },
+      "quote": "THIS SUPPLY AGREEMENT (the \"Agreement\") is entered into as of May 6, 2019 (the \"Effective Date\"), by and between Vericel Corporation, a corporation organized and existing under the laws of Michigan and having a principal place of business at 64 Sidney Street, Cambridge, MA 02139 (\"Vericel\") and MediWound Ltd., a corporation organized and existing under the laws of Israel and having a principal place of business at 42 Hayarkon Street, Yavne, Israel 8122745 (\"MediWound\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 5,
+        "day": 6
+      },
+      "quote": "THIS SUPPLY AGREEMENT (the \"Agreement\") is entered into as of May 6, 2019 (the \"Effective Date\"), by and between Vericel Corporation, a corporation organized and existing under the laws of Michigan and having a principal place of business at 64 Sidney Street, Cambridge, MA 02139 (\"Vericel\") and MediWound Ltd., a corporation organized and existing under the laws of Israel and having a principal place of business at 42 Hayarkon Street, Yavne, Israel 8122745 (\"MediWound\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2024,
+        "month": 5,
+        "day": 6
+      },
+      "quote": "The term of this Agreement will commence upon the Effective Date and will continue until the fifth (5th) anniversary of the Effective Date, unless earlier terminated or extended under this Article 8 (the \"Initial Term\")."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement, and all claims arising under or in connection therewith, shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Following the Initial Term, Vericel may, without penalty or prejudice to any other rights or remedies Vericel may have, in its sole discretion terminate or reduce the scope of any individual activities contemplated by this Agreement or any Additional Service or with respect to any Product or terminate this Agreement as a whole with or without cause, upon [***] prior written notice of such termination or reduction (which such written notice may be provided during the Initial Term)."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.32,
+    "input_tokens": 22469,
+    "output_tokens": 838,
+    "thinking_tokens": 0
+  }
+}

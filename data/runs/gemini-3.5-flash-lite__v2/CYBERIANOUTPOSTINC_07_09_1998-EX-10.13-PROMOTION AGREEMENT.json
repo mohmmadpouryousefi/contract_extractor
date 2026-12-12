@@ -1,0 +1,59 @@
+{
+  "doc_id": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "CNET, Inc.",
+          "alias": "CNET"
+        },
+        {
+          "name": "Cyberian Outpost, Inc.",
+          "alias": "the Company"
+        }
+      ],
+      "quote": "This Promotion Agreement (the \"Agreement\") is dated as of January 26, 1998 between CNET, Inc. (\"CNET\") and Cyberian Outpost, Inc. (the \"Company\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1998,
+        "month": 1,
+        "day": 26
+      },
+      "quote": "This Promotion Agreement (the \"Agreement\") is dated as of January 26, 1998 between CNET, Inc. (\"CNET\") and Cyberian Outpost, Inc. (the \"Company\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1998,
+        "month": 1,
+        "day": 26
+      },
+      "quote": "This Promotion Agreement (the \"Agreement\") is dated as of January 26, 1998 between CNET, Inc. (\"CNET\") and Cyberian Outpost, Inc. (the \"Company\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 1999,
+        "month": 1,
+        "day": 26
+      },
+      "quote": "The term of this Agreement (the \"Term\") will begin on February 1, 1998 and end on the first anniversary of the date of this Agreement; provided that (a) either party may terminate this Agreement, effective at any time after the first three"
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement will be construed in accordance with and governed by the laws of the State of California, without regard to principles of conflicts of law."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The term of this Agreement (the \"Term\") will begin on February 1, 1998 and end on the first anniversary of the date of this Agreement; provided that (a) either party may terminate this Agreement, effective at any time after the first three months of the Term, by giving 30 days' written notice of termination to the other party"
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.86,
+    "input_tokens": 5508,
+    "output_tokens": 594,
+    "thinking_tokens": 0
+  }
+}

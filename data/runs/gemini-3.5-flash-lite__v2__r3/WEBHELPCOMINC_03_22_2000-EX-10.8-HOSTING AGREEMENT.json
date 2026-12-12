@@ -1,0 +1,47 @@
+{
+  "doc_id": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "eGain Communications Corporation",
+          "alias": "eGain"
+        },
+        {
+          "name": "Eliance Corporation",
+          "alias": "Customer"
+        }
+      ],
+      "quote": "This Agreement (including its Exhibit A and all other documents referenced herein) is entered into by eGain Communications Corporation (\"eGain\") and Eliance Corporation (\"Customer\") for the purpose of providing Customer with Web-based access to eGain's software specified in Exhibit A, including any updates, upgrades or revisions provided under this Agreement (\"Software\"), and certain other services relating to the processing of and response to online inquiries and messages (\"Online Messages\") received by Customer from its customers and other users of Customer's Web site (\"Users\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of California exclusive of its conflict of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "In addition, either party may terminate this Agreement by giving to the other party written notice of such termination upon the other party's material breach of any material term (subject to the other party's right to cure within thirty (30) days after receipt of such notice), the other party's insolvency, or the institution of any bankruptcy or similar proceedings by or against the other party."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.59,
+    "input_tokens": 4459,
+    "output_tokens": 417,
+    "thinking_tokens": 0
+  }
+}

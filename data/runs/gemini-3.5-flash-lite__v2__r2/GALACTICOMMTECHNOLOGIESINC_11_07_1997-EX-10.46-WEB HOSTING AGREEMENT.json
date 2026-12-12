@@ -1,0 +1,51 @@
+{
+  "doc_id": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Galacticomm",
+          "alias": null
+        },
+        {
+          "name": "Horst Entertainment Inc.",
+          "alias": null
+        }
+      ],
+      "quote": "This agreement shall void and nullify any and all previous agreements to this date between Galacticomm and Horst Entertainment Inc."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1997,
+        "month": 9,
+        "day": 9
+      },
+      "quote": "Galacticomm                                   Date"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "FLorida",
+      "quote": "Any disputes arising herein shall be settled in a court in FLorida."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "In the event Galacticomm, Inc. chooses to terminate this agreement, Horst Entertainment Inc. will have the right to purchase a license copy of the software in the amount of $15,000.00."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.2,
+    "input_tokens": 961,
+    "output_tokens": 317,
+    "thinking_tokens": 0
+  }
+}

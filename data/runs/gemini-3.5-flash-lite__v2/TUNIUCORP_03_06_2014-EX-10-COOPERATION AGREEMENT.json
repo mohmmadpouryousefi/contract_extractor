@@ -1,0 +1,55 @@
+{
+  "doc_id": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Nanjing Tuniu Technology Co., Ltd.",
+          "alias": "Party A"
+        },
+        {
+          "name": "Beijing Tuniu Technology Co., Ltd.",
+          "alias": "Party B"
+        }
+      ],
+      "quote": "This Cooperation Agreement (2014 Amendment) (this \"Agreement\") is entered into on January 24, 2014 in Beijing by and between: (1) Nanjing Tuniu Technology Co., Ltd., with its registered address at 3-5/F Building No.6, Southeast University Science Park, 6 Changjianghou Street, Xuanwu District, Nanjing and its legal representative being Yu Dunde (\"Party A\"); (2) Beijing Tuniu Technology Co., Ltd., with its registered address at R1006 10/F Building No.4, Yard No.1 of Shangdishi Street, Haidian District, Beijing and its legal representative being Yu Dunde (\"Party B\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 1,
+        "day": 24
+      },
+      "quote": "This Cooperation Agreement (2014 Amendment) (this \"Agreement\") is entered into on January 24, 2014 in Beijing by and between:"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 1,
+        "day": 24
+      },
+      "quote": "This Agreement shall take effect as of the date when the authorized representatives of the Parties sign hereon."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "People's Republic of China",
+      "quote": "This Agreement shall be governed by and interpreted pursuant to the laws of the People's Republic of China that are promulgated and are publicly available, provided that the general international business practices shall apply if the laws of the People's Republic of China that are promulgated and are publicly available do not involve any matter in relation to this Agreement."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, by sending a written notice to Party A but Party A may not terminate or rescind this Agreement;"
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.75,
+    "input_tokens": 4144,
+    "output_tokens": 591,
+    "thinking_tokens": 0
+  }
+}

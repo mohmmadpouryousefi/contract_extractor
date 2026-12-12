@@ -1,0 +1,297 @@
+doc_id,field,n_answers,n_correct,gold,stable,pattern
+ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT,agreement_date,1,3,"{""year"": 2019, ""month"": 10, ""day"": 1}",True,always correct
+ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT,effective_date,1,3,"{""year"": 2019, ""month"": 11, ""day"": 1}",True,always correct
+ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT,expiration_date,1,3,"{""year"": 2020, ""month"": 12, ""day"": 31}",True,always correct
+ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT,governing_law,1,3,"""Israel""",True,always correct
+ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT,parties,1,0,"[{""name"": ""[ * * * ]"", ""alias"": ""Provider""}, {""name"": ""TELCOSTAR PTE, LTD."", ""alias"": null}, {""name"": ""Ability Computer & Software Industries Ltd"", ""alias"": null}, {""name"": ""TELCOSTAR PTE, LTD. and Ability Computer & Software Industries Ltd"", ""alias"": ""Recipient""}, {""name"": ""Each of the foregoing parties is referred to herein as a \u201cParty\u201d and together as the \u201cParties\u201d."", ""alias"": null}]",True,always wrong
+ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT,agreement_date,1,3,"{""year"": 1995, ""month"": 8, ""day"": 24}",True,always correct
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT,effective_date,1,3,"{""year"": 1995, ""month"": 8, ""day"": 1}",True,always correct
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT,expiration_date,1,3,"{""year"": 2000, ""month"": 1, ""day"": 30}",True,always correct
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT,governing_law,1,3,"""California""",True,always correct
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT,parties,1,0,"[{""name"": ""Kathy Ireland, Inc."", ""alias"": ""KI Inc.""}, {""name"": ""Kathy Ireland"", ""alias"": ""KI""}, {""name"": ""The Sterling/Winters Co."", ""alias"": ""SW""}, {""name"": ""Diplomat Ambassador Eyewear Group"", ""alias"": ""Diplomat""}]",True,always wrong
+AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT,termination_for_convenience,1,0,false,True,always wrong
+AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT,agreement_date,1,3,"{""year"": 1999, ""month"": 5, ""day"": 25}",True,always correct
+AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT,effective_date,1,3,"{""year"": 1999, ""month"": 5, ""day"": 25}",True,always correct
+AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT,expiration_date,1,0,"""perpetual""",True,always wrong
+AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT,governing_law,1,3,"""Nevada""",True,always correct
+AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT,parties,1,3,"[{""name"": ""Mutual Insurance Corporation of America"", ""alias"": null}, {""name"": ""Stratton, Cheeseman & Walsh-Nevada, Inc."", ""alias"": ""Agency""}]",True,always correct
+AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT,termination_for_convenience,1,0,false,True,always wrong
+AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,agreement_date,1,3,"{""year"": 1999, ""month"": 8, ""day"": 9}",True,always correct
+AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,effective_date,1,3,null,True,always correct
+AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,expiration_date,1,3,null,True,always correct
+AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,governing_law,1,3,"""New York""",True,always correct
+AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,parties,1,3,"[{""name"": ""Hanover Direct, Inc."", ""alias"": ""HDI""}, {""name"": ""The Deerskin Companies, Inc."", ""alias"": ""Company""}]",True,always correct
+AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT,termination_for_convenience,1,0,false,True,always wrong
+AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement,agreement_date,1,3,"{""year"": 2020, ""month"": 2, ""day"": 4}",True,always correct
+AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement,effective_date,1,3,"{""year"": 2020, ""month"": 2, ""day"": 4}",True,always correct
+AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement,expiration_date,1,0,"""perpetual""",True,always wrong
+AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement,governing_law,1,3,"""California""",True,always correct
+AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement,parties,1,3,"[{""name"": ""Xencor, Inc."", ""alias"": ""Xencor""}, {""name"": ""Aimmune Therapeutics, Inc."", ""alias"": ""Aimmune""}]",True,always correct
+AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement,termination_for_convenience,1,3,true,True,always correct
+BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT,agreement_date,1,3,"{""year"": 1999, ""month"": 2, ""day"": 26}",True,always correct
+BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT,effective_date,1,3,"{""year"": 1999, ""month"": 2, ""day"": 26}",True,always correct
+BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT,expiration_date,1,3,"{""year"": 2000, ""month"": 2, ""day"": 26}",True,always correct
+BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT,governing_law,1,3,"""California""",True,always correct
+BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT,parties,1,3,"[{""name"": ""Mortgage Logic.com, Inc."", ""alias"": ""Client""}, {""name"": ""TrueLink, Inc."", ""alias"": ""TrueLink""}]",True,always correct
+BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT,termination_for_convenience,2,1,false,False,sometimes wrong
+CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT,agreement_date,1,3,"{""year"": 1999, ""month"": 10, ""day"": 29}",True,always correct
+CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT,effective_date,1,3,"{""year"": 1999, ""month"": 10, ""day"": 29}",True,always correct
+CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT,expiration_date,1,3,"{""year"": 2004, ""month"": 10, ""day"": 29}",True,always correct
+CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT,governing_law,1,3,"""California""",True,always correct
+CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT,parties,1,3,"[{""name"": ""Corio Inc."", ""alias"": ""CORIO""}, {""name"": ""Commerce One, Inc."", ""alias"": ""COMMERCE ONE""}]",True,always correct
+CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT,agreement_date,1,3,"{""year"": 1998, ""month"": 1, ""day"": 26}",True,always correct
+CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT,effective_date,2,1,"{""year"": 1998, ""month"": 2, ""day"": 1}",False,sometimes wrong
+CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT,expiration_date,1,3,"{""year"": 1999, ""month"": 1, ""day"": 26}",True,always correct
+CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT,governing_law,1,3,"""California""",True,always correct
+CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT,parties,1,3,"[{""name"": ""CNET, Inc."", ""alias"": ""CNET""}, {""name"": ""Cyberian Outpost, Inc."", ""alias"": ""Company""}]",True,always correct
+CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4,agreement_date,1,3,null,True,always correct
+CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4,effective_date,1,3,null,True,always correct
+CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4,expiration_date,1,3,null,True,always correct
+CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4,governing_law,1,3,null,True,always correct
+CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4,parties,1,3,"[{""name"": ""Bank of America, N.A."", ""alias"": ""Bank of America""}, {""name"": ""Cardlytics"", ""alias"": ""Supplier""}]",True,always correct
+CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4,termination_for_convenience,1,3,true,True,always correct
+ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement,agreement_date,1,3,null,True,always correct
+ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement,effective_date,1,3,null,True,always correct
+ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement,expiration_date,2,1,null,False,sometimes wrong
+ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement,governing_law,1,3,"""People's Republic of China""",True,always correct
+ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement,parties,1,3,"[{""name"": ""Beijing SINA Internet Information Service Co., Ltd."", ""alias"": ""Licensor""}, {""name"": ""Beijing Yisheng Leju Information Services Co., Ltd."", ""alias"": ""Licensee""}]",True,always correct
+ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement,termination_for_convenience,1,3,false,True,always correct
+CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement,agreement_date,2,2,"{""year"": 2007, ""month"": 4, ""day"": 6}",False,sometimes wrong
+CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement,effective_date,1,3,null,True,always correct
+CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement,expiration_date,1,0,"""perpetual""",True,always wrong
+CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement,governing_law,1,3,"""Delaware""",True,always correct
+CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement,parties,1,0,"[{""name"": ""Chase Bank USA, N.A."", ""alias"": ""Chase""}, {""name"": ""You"", ""alias"": ""Affiliate""}]",True,always wrong
+CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement,termination_for_convenience,1,3,true,True,always correct
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement,agreement_date,1,3,"{""year"": 2019, ""month"": 12, ""day"": 17}",True,always correct
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement,effective_date,1,3,"{""year"": 2019, ""month"": 12, ""day"": 17}",True,always correct
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement,expiration_date,1,3,null,True,always correct
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement,governing_law,1,3,"""New York""",True,always correct
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement,parties,1,3,"[{""name"": ""Vyera Pharmaceuticals, LLC"", ""alias"": null}, {""name"": ""CytoDyn Inc."", ""alias"": ""CytoDyn""}]",True,always correct
+CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement,termination_for_convenience,1,3,true,True,always correct
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT,agreement_date,1,3,"{""year"": 2005, ""month"": 2, ""day"": 4}",True,always correct
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT,effective_date,1,3,"{""year"": 2005, ""month"": 2, ""day"": 4}",True,always correct
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT,expiration_date,2,2,"""perpetual""",False,sometimes wrong
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT,governing_law,1,3,"""Massachusetts""",True,always correct
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT,parties,1,3,"[{""name"": ""Domini Advisor Trust"", ""alias"": ""Trust""}, {""name"": ""Domini Social Investments LLC"", ""alias"": ""Domini""}]",True,always correct
+DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement,agreement_date,1,3,"{""year"": 2011, ""month"": 3, ""day"": 14}",True,always correct
+DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement,expiration_date,1,3,"{""year"": 2016, ""month"": null, ""day"": null}",True,always correct
+DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement,governing_law,1,3,"""Delaware""",True,always correct
+DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement,parties,1,3,"[{""name"": ""National CineMedia, LLC"", ""alias"": ""NCM""}, {""name"": ""Digital Cinema Destinations Corp."", ""alias"": null}]",True,always correct
+DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement,termination_for_convenience,1,3,false,True,always correct
+ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT,agreement_date,1,3,"{""year"": 2016, ""month"": 11, ""day"": 6}",True,always correct
+ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT,effective_date,1,3,"{""year"": 2016, ""month"": 11, ""day"": 6}",True,always correct
+ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT,expiration_date,1,3,"{""year"": 2023, ""month"": 11, ""day"": 6}",True,always correct
+ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT,governing_law,1,3,"""California""",True,always correct
+ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT,parties,1,3,"[{""name"": ""Dialog Semiconductor"", ""alias"": ""DIALOG""}, {""name"": ""Energous Corporation"", ""alias"": ""ENERGOUS""}]",True,always correct
+ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT,agreement_date,1,3,"{""year"": 2015, ""month"": 3, ""day"": 11}",True,always correct
+ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT,effective_date,1,3,"{""year"": 2015, ""month"": 3, ""day"": 11}",True,always correct
+ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT,expiration_date,1,0,"""perpetual""",True,always wrong
+ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT,governing_law,1,3,"""Texas""",True,always correct
+ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT,parties,1,3,"[{""name"": ""Energy XXI Gulf Coast, Inc."", ""alias"": ""Shipper""}, {""name"": ""Energy XXI USA, Inc."", ""alias"": ""Transporter""}]",True,always correct
+ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement,agreement_date,1,3,"{""year"": 2019, ""month"": 6, ""day"": 12}",True,always correct
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement,effective_date,1,0,"{""year"": 2019, ""month"": 9, ""day"": 2}",True,always wrong
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement,expiration_date,1,0,"""perpetual""",True,always wrong
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement,governing_law,1,3,"""Delaware""",True,always correct
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement,parties,1,3,"[{""name"": ""Eton Pharmaceuticals, Inc."", ""alias"": ""ETON""}, {""name"": ""Aucta Pharmaceuticals, Inc."", ""alias"": ""Aucta""}]",True,always correct
+EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement,termination_for_convenience,1,3,true,True,always correct
+EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement,agreement_date,1,3,"{""year"": 2006, ""month"": 7, ""day"": 11}",True,always correct
+EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement,effective_date,1,3,"{""year"": 2006, ""month"": 7, ""day"": 11}",True,always correct
+EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement,expiration_date,1,3,"{""year"": 2010, ""month"": 6, ""day"": 30}",True,always correct
+EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement,governing_law,1,3,"""Ontario, Canada""",True,always correct
+EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement,parties,1,3,"[{""name"": ""Rogers Cable Communications Inc."", ""alias"": ""Rogers""}, {""name"": ""EuroMedia Holdings Corp."", ""alias"": ""Licensor""}]",True,always correct
+EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement,termination_for_convenience,1,3,true,True,always correct
+FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION,agreement_date,1,3,null,True,always correct
+FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION,effective_date,1,3,null,True,always correct
+FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION,governing_law,1,3,null,True,always correct
+FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION,parties,1,3,"[{""name"": ""Centre for Probe Development and Commercialization"", ""alias"": ""CPDC""}, {""name"": ""FUSION Pharmaceuticals Inc."", ""alias"": ""FUSION""}]",True,always correct
+FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION,termination_for_convenience,1,3,true,True,always correct
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement,agreement_date,1,3,"{""year"": 2018, ""month"": 3, ""day"": 22}",True,always correct
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement,effective_date,1,0,"{""year"": 2018, ""month"": 3, ""day"": 14}",True,always wrong
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement,expiration_date,1,3,"{""year"": 2020, ""month"": 3, ""day"": 14}",True,always correct
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement,governing_law,1,3,"""Virginia""",True,always correct
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement,parties,1,3,"[{""name"": ""Freeze Tag Inc."", ""alias"": ""Company""}, {""name"": ""American Diabetes Association"", ""alias"": ""Association""}]",True,always correct
+FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement,termination_for_convenience,1,0,false,True,always wrong
+GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT,agreement_date,1,3,"{""year"": 1997, ""month"": 9, ""day"": 9}",True,always correct
+GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT,effective_date,1,3,null,True,always correct
+GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT,expiration_date,1,3,null,True,always correct
+GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT,governing_law,1,0,null,True,always wrong
+GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT,parties,1,3,"[{""name"": ""Galacticomm"", ""alias"": null}, {""name"": ""Horst Entertainment Inc"", ""alias"": null}]",True,always correct
+GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT,termination_for_convenience,1,0,false,True,always wrong
+GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT,agreement_date,1,3,"{""year"": 1997, ""month"": 12, ""day"": 14}",True,always correct
+GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT,effective_date,1,3,null,True,always correct
+GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT,expiration_date,1,3,null,True,always correct
+GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT,governing_law,1,3,"""Delaware""",True,always correct
+GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT,parties,2,0,"[{""name"": ""Gulf South Medical Supply, Inc."", ""alias"": ""GSMS""}, {""name"": ""Physician Sales & Service, Inc."", ""alias"": ""PSS""}, {""name"": ""PSS Merger Corp."", ""alias"": null}]",False,always wrong
+GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement,agreement_date,1,3,null,True,always correct
+GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement,effective_date,1,3,null,True,always correct
+GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement,expiration_date,1,0,"{""year"": 1934, ""month"": 12, ""day"": 31}",True,always wrong
+GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement,governing_law,1,3,"""Ohio""",True,always correct
+GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement,parties,1,3,"[{""name"": ""NATIONAL FOOTBALL MUSEUM, INC. d/b/a Pro Football Hall of Fame"", ""alias"": ""PFHOF""}, {""name"": ""HOF Village, LLC"", ""alias"": ""Village Media Company""}, {""name"": ""HOF Village, LLC"", ""alias"": ""HOFV""}]",True,always correct
+GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement,termination_for_convenience,1,3,false,True,always correct
+HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1),agreement_date,1,3,"{""year"": 1998, ""month"": 3, ""day"": 20}",True,always correct
+HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1),effective_date,1,3,"{""year"": 1998, ""month"": 1, ""day"": 1}",True,always correct
+HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1),expiration_date,1,3,"{""year"": 2000, ""month"": 2, ""day"": 28}",True,always correct
+HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1),governing_law,1,0,"""England; Wales""",True,always wrong
+HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1),parties,1,0,"[{""name"": ""HealthGate Data Corp."", ""alias"": ""HealthGate""}, {""name"": ""Blackwell Science Limited"", ""alias"": ""Blackwell""}, {""name"": ""Munksgaard A/S"", ""alias"": ""Munskgaard""}, {""name"": ""together, Blackwell and Munksgaard shall be referred to as \""the Publishers\"")"", ""alias"": null}]",True,always wrong
+HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1),termination_for_convenience,1,3,false,True,always correct
+JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT,agreement_date,1,3,"{""year"": 2007, ""month"": 2, ""day"": 8}",True,always correct
+JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT,effective_date,1,3,"{""year"": 2007, ""month"": 2, ""day"": 8}",True,always correct
+JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT,expiration_date,1,3,"{""year"": 2012, ""month"": 2, ""day"": 8}",True,always correct
+JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT,governing_law,1,3,"""People's Republic of China""",True,always correct
+JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT,parties,1,3,"[{""name"": ""JingWei HengTong Technology"", ""alias"": ""ShenZhen""}, {""name"": ""ShenZhen JingWei Communication Co., Ltd."", ""alias"": null}]",True,always correct
+JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT,agreement_date,2,2,"{""year"": 2010, ""month"": 6, ""day"": null}",False,sometimes wrong
+MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT,effective_date,1,3,"{""year"": 2010, ""month"": 6, ""day"": null}",True,always correct
+MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT,expiration_date,1,3,null,True,always correct
+MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT,governing_law,1,3,null,True,always correct
+MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT,parties,1,3,"[{""name"": ""MacroGenics, Inc."", ""alias"": ""MacroGenics""}, {""name"": ""Green Cross Corp."", ""alias"": ""Green Cross""}]",True,always correct
+MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+"MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",agreement_date,1,3,"{""year"": 2010, ""month"": 2, ""day"": 3}",True,always correct
+"MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",effective_date,1,3,"{""year"": 2010, ""month"": 2, ""day"": 3}",True,always correct
+"MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",expiration_date,1,0,"{""year"": 2013, ""month"": 2, ""day"": 3}",True,always wrong
+"MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",governing_law,1,3,"""North Carolina""",True,always correct
+"MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",parties,1,3,"[{""name"": ""MiddleBrook Pharmaceuticals, Inc."", ""alias"": ""MBRK""}, {""name"": ""DoctorDirectory.com, Inc"", ""alias"": ""DD""}]",True,always correct
+"MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",termination_for_convenience,1,3,false,True,always correct
+MSCIINC_02_28_2008-EX-10.10-,agreement_date,1,3,"{""year"": 2007, ""month"": 11, ""day"": 20}",True,always correct
+MSCIINC_02_28_2008-EX-10.10-,effective_date,1,3,"{""year"": 2007, ""month"": 11, ""day"": 20}",True,always correct
+MSCIINC_02_28_2008-EX-10.10-,expiration_date,1,3,null,True,always correct
+MSCIINC_02_28_2008-EX-10.10-,governing_law,1,3,"""New York""",True,always correct
+MSCIINC_02_28_2008-EX-10.10-,parties,1,3,"[{""name"": ""Morgan Stanley & Co. Incorporated"", ""alias"": ""MS""}, {""name"": ""MSCI Inc."", ""alias"": ""MSCI""}]",True,always correct
+MSCIINC_02_28_2008-EX-10.10-,termination_for_convenience,1,3,false,True,always correct
+MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement,agreement_date,1,3,"{""year"": 2019, ""month"": null, ""day"": null}",True,always correct
+MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement,effective_date,1,3,"{""year"": 2019, ""month"": null, ""day"": null}",True,always correct
+MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement,expiration_date,1,3,"""perpetual""",True,always correct
+MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement,governing_law,1,3,"""New York""",True,always correct
+MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement,parties,1,3,"[{""name"": ""Morgan Stanley Investment Management Inc."", ""alias"": ""Licensor""}, {""name"": ""Morgan Stanley Direct Lending Fund"", ""alias"": ""Licensee""}]",True,always correct
+MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement,termination_for_convenience,1,3,true,True,always correct
+NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT,agreement_date,1,3,"{""year"": 2020, ""month"": 3, ""day"": 27}",True,always correct
+NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT,effective_date,1,3,null,True,always correct
+NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT,expiration_date,1,3,null,True,always correct
+NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT,governing_law,1,3,null,True,always correct
+NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT,parties,1,0,"[{""name"": ""Shelby J. Butterfield"", ""alias"": ""Co-Trustee""}]",True,always wrong
+NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT,agreement_date,1,3,"{""year"": 1998, ""month"": 1, ""day"": 1}",True,always correct
+NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT,effective_date,1,3,"{""year"": 1998, ""month"": 1, ""day"": 1}",True,always correct
+NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT,expiration_date,1,3,null,True,always correct
+NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT,governing_law,1,3,"""Massachusetts""",True,always correct
+NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT,parties,1,3,"[{""name"": ""Fidelity Investments Institutional Operations Company, Inc."", ""alias"": ""FIIOC""}, {""name"": ""New York Life Insurance and Annuity Corporation"", ""alias"": ""Company""}]",True,always correct
+NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun),agreement_date,1,3,"{""year"": 2016, ""month"": 12, ""day"": 14}",True,always correct
+PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun),effective_date,1,3,"{""year"": 2016, ""month"": 12, ""day"": 14}",True,always correct
+PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun),expiration_date,1,0,null,True,always wrong
+PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun),governing_law,1,3,"""Illinois""",True,always correct
+PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun),parties,1,3,"[{""name"": ""Hyatt Franchising Latin America, L.L.C."", ""alias"": ""Hyatt""}, {""name"": ""Playa Hotels & Resorts, B.V."", ""alias"": ""Playa""}]",True,always correct
+PLAYAHOTELS&RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun),termination_for_convenience,1,3,false,True,always correct
+PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT,agreement_date,1,3,"{""year"": 2020, ""month"": 5, ""day"": 12}",True,always correct
+PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT,effective_date,1,3,"{""year"": 2020, ""month"": 5, ""day"": 12}",True,always correct
+PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT,expiration_date,1,3,null,True,always correct
+PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT,governing_law,1,3,"""Pennsylvania""",True,always correct
+PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT,parties,1,3,"[{""name"": ""Marv Enterprises, LLC"", ""alias"": ""Marv""}, {""name"": ""Premier Biomedical, Inc."", ""alias"": ""Premier""}, {""name"": ""Technology Health, Inc."", ""alias"": ""THI""}]",True,always correct
+PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement,agreement_date,2,2,"{""year"": 2020, ""month"": null, ""day"": null}",False,sometimes wrong
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement,effective_date,2,2,"{""year"": 2020, ""month"": null, ""day"": null}",False,sometimes wrong
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement,expiration_date,1,0,"""perpetual""",True,always wrong
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement,governing_law,1,3,"""New York""",True,always correct
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement,parties,1,3,"[{""name"": ""Palmer Square Capital Management LLC"", ""alias"": ""Licensor""}, {""name"": ""Palmer Square Capital BDC Inc."", ""alias"": ""Licensee""}]",True,always correct
+PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement,termination_for_convenience,1,3,true,True,always correct
+PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement,agreement_date,1,0,"{""year"": 2008, ""month"": 9, ""day"": 18}",True,always wrong
+PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement,effective_date,2,0,"{""year"": 2008, ""month"": 9, ""day"": 18}",False,always wrong
+PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement,expiration_date,1,3,null,True,always correct
+PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement,governing_law,1,3,"""Netherlands""",True,always correct
+PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement,parties,1,3,"[{""name"": ""Elephant Talk Communication Holding AG"", ""alias"": ""ELEPHANT TALK""}, {""name"": ""T-Mobile Netherlands B.V."", ""alias"": ""T-Mobile""}]",True,always correct
+PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement,termination_for_convenience,1,0,true,True,always wrong
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement,agreement_date,1,3,"{""year"": 2015, ""month"": 4, ""day"": 14}",True,always correct
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement,effective_date,1,3,"{""year"": 2015, ""month"": 4, ""day"": 14}",True,always correct
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement,expiration_date,1,0,"{""year"": 2030, ""month"": 12, ""day"": 31}",True,always wrong
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement,governing_law,1,3,"""Texas""",True,always correct
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement,parties,1,3,"[{""name"": ""PennTex North Louisiana Operating, LLC"", ""alias"": ""Transporter""}, {""name"": ""MRD Operating LLC"", ""alias"": ""Customer""}]",True,always correct
+PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement,termination_for_convenience,2,2,false,False,sometimes wrong
+RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement,agreement_date,1,3,"{""year"": 2017, ""month"": 10, ""day"": 2}",True,always correct
+RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement,effective_date,1,3,null,True,always correct
+RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement,expiration_date,1,3,null,True,always correct
+RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement,governing_law,1,3,"""New York""",True,always correct
+RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement,parties,1,3,"[{""name"": ""Synchron"", ""alias"": ""Investor""}, {""name"": ""Rare Element Resources Ltd."", ""alias"": ""Company""}]",True,always correct
+RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement,termination_for_convenience,1,3,false,True,always correct
+RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement,agreement_date,1,3,"{""year"": 2015, ""month"": 11, ""day"": 17}",True,always correct
+RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement,effective_date,1,3,"{""year"": 2016, ""month"": 1, ""day"": 1}",True,always correct
+RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement,expiration_date,1,0,"{""year"": 1936, ""month"": 1, ""day"": 1}",True,always wrong
+RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement,governing_law,1,3,null,True,always correct
+RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement,parties,1,3,"[{""name"": ""TOWN OF VINTON, VIRGINIA"", ""alias"": ""Grantor""}, {""name"": ""ROANOKE GAS COMPANY"", ""alias"": ""Grantee""}]",True,always correct
+RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement,termination_for_convenience,1,3,false,True,always correct
+SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT,agreement_date,1,3,"{""year"": 2012, ""month"": 5, ""day"": 1}",True,always correct
+SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT,effective_date,1,3,"{""year"": 2012, ""month"": 5, ""day"": 1}",True,always correct
+SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT,expiration_date,1,0,"{""year"": 2013, ""month"": 5, ""day"": 1}",True,always wrong
+SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT,governing_law,1,3,null,True,always correct
+SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT,parties,1,0,"[{""name"": ""Advantus Capital  Management, Inc."", ""alias"": ""Investment Adviser""}, {""name"": ""Securian Financial Services, Inc."", ""alias"": ""Underwriter""}, {""name"": ""Securian Funds Trust"", ""alias"": ""Trust""}, {""name"": ""Trust\u2019s Advantus Money Market Fund"", ""alias"": ""Fund""}]",True,always wrong
+SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,agreement_date,1,3,"{""year"": 2011, ""month"": 3, ""day"": 30}",True,always correct
+SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,effective_date,1,3,"{""year"": 2011, ""month"": 3, ""day"": 30}",True,always correct
+SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,expiration_date,2,1,"""perpetual""",False,sometimes wrong
+SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,governing_law,1,3,"""New York""",True,always correct
+SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,parties,1,3,"[{""name"": ""American International Group, Inc."", ""alias"": ""AIG""}, {""name"": ""American General Life Insurance Company"", ""alias"": ""Company""}]",True,always correct
+SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1,agreement_date,1,3,"{""year"": 2007, ""month"": 1, ""day"": 22}",True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1,effective_date,1,3,"{""year"": 2007, ""month"": 1, ""day"": 22}",True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1,expiration_date,1,3,"{""year"": 2009, ""month"": 1, ""day"": 22}",True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1,governing_law,1,3,"""New York""",True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1,parties,1,3,"[{""name"": ""ScanSource, Inc."", ""alias"": ""Distributor""}, {""name"": ""Cisco Systems, Inc."", ""alias"": ""Cisco""}]",True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1,termination_for_convenience,1,3,true,True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2,agreement_date,1,3,null,True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2,effective_date,1,3,null,True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2,expiration_date,1,0,"""perpetual""",True,always wrong
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2,governing_law,1,3,"""California""",True,always correct
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2,parties,1,0,"[{""name"": ""Customer"", ""alias"": null}, {""name"": ""Cisco Systems, Inc. or its subsidiaries licensing the Software instead of Cisco Systems"", ""alias"": ""Cisco""}, {""name"": ""Customer"", ""alias"": null}]",True,always wrong
+ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2,termination_for_convenience,1,3,true,True,always correct
+"SightLife Surgical, Inc. - STRATEGIC SALES & MARKETING AGREEMENT",agreement_date,2,2,"{""year"": 2017, ""month"": 4, ""day"": 28}",False,sometimes wrong
+"SightLife Surgical, Inc. - STRATEGIC SALES & MARKETING AGREEMENT",effective_date,1,3,"{""year"": 2017, ""month"": 4, ""day"": 28}",True,always correct
+"SightLife Surgical, Inc. - STRATEGIC SALES & MARKETING AGREEMENT",expiration_date,1,3,"{""year"": 2020, ""month"": 4, ""day"": 28}",True,always correct
+"SightLife Surgical, Inc. - STRATEGIC SALES & MARKETING AGREEMENT",governing_law,1,3,"""California""",True,always correct
+"SightLife Surgical, Inc. - STRATEGIC SALES & MARKETING AGREEMENT",parties,1,3,"[{""name"": ""SightLife Surgical, Inc."", ""alias"": ""Surgical""}, {""name"": ""Imprimis Pharmaceuticals, Inc."", ""alias"": ""Imprimis""}]",True,always correct
+"SightLife Surgical, Inc. - STRATEGIC SALES & MARKETING AGREEMENT",termination_for_convenience,1,3,true,True,always correct
+TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT,agreement_date,1,3,"{""year"": 2000, ""month"": 4, ""day"": 18}",True,always correct
+TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT,effective_date,1,3,"{""year"": 2000, ""month"": 4, ""day"": 18}",True,always correct
+TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT,expiration_date,2,0,"{""year"": 2025, ""month"": 4, ""day"": 18}",False,always wrong
+TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT,governing_law,1,3,null,True,always correct
+TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT,parties,1,0,"[{""name"": ""Advantage Telecommunications Ltd."", ""alias"": null}, {""name"": ""Cable & Wireless Global Network Limited"", ""alias"": null}, {""name"": ""Cable & Wireless HKT international Limited"", ""alias"": null}, {""name"": ""China Telecom"", ""alias"": null}, {""name"": ""China United Telecommunications Corporation"", ""alias"": null}, {""name"": ""Chunghwa Telecom Co., Ltd."", ""alias"": null}, {""name"": ""Concert Global Network Services, Ltd."", ""alias"": null}, {""name"": ""Global One Communications Network, Inc."", ""alias"": null}, {""name"": ""Japan Telecom Co., Ltd."", ""alias"": null}, {""name"": ""KDD Corporation"", ""alias"": null}, {""name"": ""Korea Telecom"", ""alias"": null}, {""name"": ""KPN Telecom B.V."", ""alias"": null}, {""name"": ""Layer 2 Communications Group Ltd."", ""alias"": null}, {""name"": ""MCI International Telecommunications. Inc."", ""alias"": null}, {""name"": ""Metromedia Fiber Network Services, Inc."", ""alias"": null}, {""name"": ""New Century InfoComm Ltd., Preparatory Office"", ""alias"": null}, {""name"": ""NTT Communications Corporation"", ""alias"": null}, {""name"": ""Onelink Cable Network Limited"", ""alias"": null}, {""name"": ""Philippine Long Distance Telephone Company"", ""alias"": null}, {""name"": ""Singapore Telecommunications Limited"", ""alias"": null}, {""name"": ""StarHub Pte Ltd"", ""alias"": null}, {""name"": ""Taiwan Fixed Network Co., Ltd. Preparatory Office"", ""alias"": null}, {""name"": ""Teleglobe USA Inc."", ""alias"": null}, {""name"": ""Telekom Malaysia Berhad"", ""alias"": null}, {""name"": ""Telstra Global Networks Limited"", ""alias"": null}, {""name"": ""Williams Communications, Inc."", ""alias"": null}, {""name"": ""APT Satellite Telecommunications Limited"", ""alias"": null}, {""name"": ""Bayan Telecommunications, Inc."", ""alias"": null}, {""name"": ""China Netcom Corporation Ltd."", ""alias"": null}, {""name"": ""The Communications Authority of Thailand"", ""alias"": null}, {""name"": ""CTI International Limited"", ""alias"": null}, {""name"": ""Dacom Corporation"", ""alias"": null}, {""name"": ""edge2net Inc."", ""alias"": null}, {""name"": ""Eastern Telecommunications Philippines, Incorporated"", ""alias"": null}, {""name"": ""Global Access Ltd."", ""alias"": null}, {""name"": ""Globe Telecom, Inc."", ""alias"": null}, {""name"": ""GNG Networks. Inc."", ""alias"": null}, {""name"": ""GTE Intelligent Network Service Incorporated"", ""alias"": null}, {""name"": ""PT Indosat"", ""alias"": null}, {""name"": ""Maxis International Sdn. Bhd"", ""alias"": null}, {""name"": ""New World Telephone Limited"", ""alias"": null}, {""name"": ""NTT Com Asia Ltd."", ""alias"": null}, {""name"": ""Onse Telecom Corporation"", ""alias"": null}, {""name"": ""Telia AB"", ""alias"": null}, {""name"": ""TT dotCom Sdn Bhd"", ""alias"": null}]",True,always wrong
+TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT,agreement_date,1,3,"{""year"": 2014, ""month"": 1, ""day"": 24}",True,always correct
+TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT,effective_date,2,2,"{""year"": 2014, ""month"": 1, ""day"": 24}",False,sometimes wrong
+TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT,expiration_date,1,0,"""perpetual""",True,always wrong
+TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT,governing_law,1,3,"""People's Republic of China""",True,always correct
+TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT,parties,1,3,"[{""name"": ""Nanjing Tuniu Technology Co., Ltd."", ""alias"": ""Party A""}, {""name"": ""Beijing Tuniu Technology Co., Ltd."", ""alias"": ""Party B""}]",True,always correct
+TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement,expiration_date,1,3,null,True,always correct
+UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement,governing_law,1,3,"""Delaware""",True,always correct
+UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement,parties,1,0,"[{""name"": ""Pifzer Inc."", ""alias"": ""Manufacturer""}, {""name"": ""Upjohn Inc."", ""alias"": ""Customer""}]",True,always wrong
+UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement,termination_for_convenience,2,1,false,False,sometimes wrong
+VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,agreement_date,1,3,"{""year"": 2014, ""month"": 2, ""day"": 18}",True,always correct
+VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,effective_date,1,3,"{""year"": 2014, ""month"": 2, ""day"": 18}",True,always correct
+VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,expiration_date,1,3,"""perpetual""",True,always correct
+VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,governing_law,1,3,"""New York""",True,always correct
+VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,parties,1,3,"[{""name"": ""American International Group, Inc."", ""alias"": ""AIG""}, {""name"": ""American General Life Insurance Company"", ""alias"": ""Company""}]",True,always correct
+VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT,termination_for_convenience,2,1,false,False,sometimes wrong
+VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT,agreement_date,1,3,"{""year"": 2019, ""month"": 5, ""day"": 6}",True,always correct
+VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT,effective_date,1,3,"{""year"": 2019, ""month"": 5, ""day"": 6}",True,always correct
+VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT,expiration_date,1,3,"{""year"": 2024, ""month"": 5, ""day"": 6}",True,always correct
+VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT,governing_law,1,3,"""New York""",True,always correct
+VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT,parties,1,3,"[{""name"": ""Vericel Corporation"", ""alias"": ""Vericel""}, {""name"": ""MediWound Ltd."", ""alias"": ""MediWound""}]",True,always correct
+VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT,termination_for_convenience,1,3,true,True,always correct
+WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT,agreement_date,1,3,null,True,always correct
+WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT,effective_date,1,3,null,True,always correct
+WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT,expiration_date,1,3,null,True,always correct
+WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT,governing_law,1,3,"""California""",True,always correct
+WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT,parties,1,3,"[{""name"": ""eGain Communications Corporation"", ""alias"": ""eGain""}, {""name"": ""Eliance Corporation"", ""alias"": ""Customer""}]",True,always correct
+WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT,termination_for_convenience,1,3,false,True,always correct
+"XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",agreement_date,1,3,"{""year"": 2015, ""month"": 12, ""day"": 1}",True,always correct
+"XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",effective_date,1,3,null,True,always correct
+"XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",expiration_date,1,3,null,True,always correct
+"XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",governing_law,1,3,null,True,always correct
+"XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",parties,1,3,"[{""name"": ""BOSCH INTERNATIONAL, LLC"", ""alias"": ""CLIENT""}, {""name"": ""BOSCH TECHNOLOGIES, LLC"", ""alias"": ""BOSCH""}]",True,always correct
+"XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT",termination_for_convenience,1,3,false,True,always correct

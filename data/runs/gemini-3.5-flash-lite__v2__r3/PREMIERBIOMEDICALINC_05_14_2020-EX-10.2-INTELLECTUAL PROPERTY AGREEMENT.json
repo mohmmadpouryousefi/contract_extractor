@@ -1,0 +1,59 @@
+{
+  "doc_id": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Marv Enterprises, LLC",
+          "alias": "Marv"
+        },
+        {
+          "name": "Premier Biomedical, Inc.",
+          "alias": "Premier"
+        },
+        {
+          "name": "Technology Health, Inc.",
+          "alias": "THI"
+        }
+      ],
+      "quote": "Marv Enterprises, LLC, a Limited Liability Company organized under the laws of the Commonwealth of Pennsylvania (\"Marv\"),   Premier Biomedical, Inc. (OTC Pink: BIEI), a Nevada corporation (\"Premier\"),   Technology Health, Inc. (OTC Pink: HALB), a Colorado corporation f/k/a Halberd Corporation (\"THI\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 5,
+        "day": 12
+      },
+      "quote": "This Intellectual Property Agreement (this \"Agreement\") is entered into on May 12, 2020 (\"Effective Date\"), concerning the pursuits set forth herein for the collective development, implementation and commercialization of a potential treatment for the COVID-19 virus and its effects on the human body (collectively referred to herein as the \"Joint Venture\") by and between:"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 5,
+        "day": 12
+      },
+      "quote": "This Intellectual Property Agreement (this \"Agreement\") is entered into on May 12, 2020 (\"Effective Date\"), concerning the pursuits set forth herein for the collective development, implementation and commercialization of a potential treatment for the COVID-19 virus and its effects on the human body (collectively referred to herein as the \"Joint Venture\") by and between:"
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Pennsylvania",
+      "quote": "This Agreement and the rights of the Parties hereunder shall be governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania including all matters of construction, validity, performance, and enforcement and without giving effect to the principles of conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.78,
+    "input_tokens": 5511,
+    "output_tokens": 566,
+    "thinking_tokens": 0
+  }
+}

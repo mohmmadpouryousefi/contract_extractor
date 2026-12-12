@@ -1,0 +1,55 @@
+{
+  "doc_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Xencor, Inc.",
+          "alias": "Xencor"
+        },
+        {
+          "name": "Aimmune Therapeutics, Inc.",
+          "alias": "Aimmune"
+        }
+      ],
+      "quote": "This License, Development and Commercialization Agreement (this \"Agreement\"), dated as of February 4, 2020 (the \"Effective Date\"), is made by and between Xencor, Inc. (\"Xencor\"), and Aimmune Therapeutics, Inc. (\"Aimmune\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 2,
+        "day": 4
+      },
+      "quote": "This License, Development and Commercialization Agreement (this \"Agreement\"), dated as of February 4, 2020 (the \"Effective Date\"), is made by and between Xencor, Inc. (\"Xencor\"), and Aimmune Therapeutics, Inc. (\"Aimmune\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 2,
+        "day": 4
+      },
+      "quote": "This License, Development and Commercialization Agreement (this \"Agreement\"), dated as of February 4, 2020 (the \"Effective Date\"), is made by and between Xencor, Inc. (\"Xencor\"), and Aimmune Therapeutics, Inc. (\"Aimmune\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of California applicable to agreements made and to be performed entirely within such state, without regard to the conflicts of law principles of such state; provided that any matters relating to the construction or effect of any Patent will be governed by the patent laws of the relevant jurisdiction in which such Patent is granted."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Aimmune may terminate this Agreement in its entirety at any time for its convenience upon sixty (60) days' prior written notice to Xencor."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.09,
+    "input_tokens": 37136,
+    "output_tokens": 558,
+    "thinking_tokens": 0
+  }
+}

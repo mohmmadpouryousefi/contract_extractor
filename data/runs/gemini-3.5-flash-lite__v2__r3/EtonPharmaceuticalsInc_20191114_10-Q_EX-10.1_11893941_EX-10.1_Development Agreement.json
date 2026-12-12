@@ -1,0 +1,51 @@
+{
+  "doc_id": "EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Eton Pharmaceuticals, Inc.",
+          "alias": "ETON"
+        },
+        {
+          "name": "Aucta Pharmaceuticals, Inc.",
+          "alias": "Aucta"
+        }
+      ],
+      "quote": "THIS EXCLUSIVE LICENSE AND PRODUCT DEVELOPMENT AGREEMENT (this \"Agreement\") is entered into as of June 12, 2019 (the \"Execution Date\") by and between Eton Pharmaceuticals, Inc., a Delaware corporation with offices at 21925 W. Field Pkwy, Suite 235, Deer Park, Illinois, USA (\"ETON\"), and Aucta Pharmaceuticals, Inc., a Delaware corporation with offices at 71 Suttons Lane, Piscataway, NJ 08854 (\"Aucta\") ."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 6,
+        "day": 12
+      },
+      "quote": "THIS EXCLUSIVE LICENSE AND PRODUCT DEVELOPMENT AGREEMENT (this \"Agreement\") is entered into as of June 12, 2019 (the \"Execution Date\") by and between Eton Pharmaceuticals, Inc., a Delaware corporation with offices at 21925 W. Field Pkwy, Suite 235, Deer Park, Illinois, USA (\"ETON\"), and Aucta Pharmaceuticals, Inc., a Delaware corporation with offices at 71 Suttons Lane, Piscataway, NJ 08854 (\"Aucta\") ."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed, interpreted and construed in accordance with the substantive laws of the Delaware, in the country of the United State of America, without regard to its conflict of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "ETON has the right to terminate this Agreement after approval of the Dossier or marketing application for the Product (or added new product), at its sole discretion, upon providing one hundred eighty (180) days' written notice to Aucta."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.99,
+    "input_tokens": 15009,
+    "output_tokens": 554,
+    "thinking_tokens": 0
+  }
+}

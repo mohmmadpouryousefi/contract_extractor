@@ -1,0 +1,55 @@
+{
+  "doc_id": "PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Elephant Talk Communication Holding AG",
+          "alias": "ELEPHANT TALK"
+        },
+        {
+          "name": "T-Mobile Netherlands B.V.",
+          "alias": "T-Mobile"
+        }
+      ],
+      "quote": "This Agreement is made between \"Elephant Talk Communication Holding AG\", a company incorporated under the laws of Switzerland, having its registered office at Baarerstrasse 135, CH-6301 Zug, Switzerland, legally and duly represented by its Chief Executive Officer Steven van der Velden and its Chief Operations Officer and Chief Technology Officer Martin Zuurbier, hereinafter referred to as: \"ELEPHANT TALK\" and T-Mobile Netherlands B.V., a company incorporated under the laws of the Netherlands, having its registered office at the Waldorpstraat 60, 2521 CC Den Haag, the Netherlands, legally and duly represented by its Managing Director Niek Jan van Damme and its Marketing Director, Bart Weijermars, hereinafter referred to as: \"T-Mobile\""
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2008,
+        "month": 9,
+        "day": 17
+      },
+      "quote": "Signed in September 17, 2008"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2008,
+        "month": 9,
+        "day": 17
+      },
+      "quote": "This Agreement shall come into force on the Date of the Agreement, and shall, subject to article 18, remain in full force and effect for an initial period of *** from the Commercial Launch Date."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "the Netherlands",
+      "quote": "This Agreement shall be governed by and construed in all respects exclusively in accordance with the laws of the Netherlands."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "The Agreement may be terminated by both Parties with a notification period of *** before the end of the Initial Term of the Agreement."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.77,
+    "input_tokens": 15522,
+    "output_tokens": 536,
+    "thinking_tokens": 0
+  }
+}

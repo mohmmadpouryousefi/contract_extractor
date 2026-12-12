@@ -1,0 +1,63 @@
+{
+  "doc_id": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "[ * * * ]",
+          "alias": "Provider"
+        },
+        {
+          "name": "TELCOSTAR PTE, LTD.",
+          "alias": "Recipient"
+        },
+        {
+          "name": "Ability Computer & Software Industries Ltd",
+          "alias": "Recipient"
+        }
+      ],
+      "quote": "This Services Agreement (this \"Agreement\") is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the \"Effective Date\"), by and between [ * * * ] (the \"Provider\"), and TELCOSTAR PTE, LTD., a company organized and existing under the laws of Singapore and Ability Computer & Software Industries Ltd, a company organized and existing under the laws of the State of Israel (each and both of them \"Recipient\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "This Services Agreement (this \"Agreement\") is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the \"Effective Date\"), by and between [ * * * ] (the \"Provider\"), and TELCOSTAR PTE, LTD., a company organized and existing under the laws of Singapore and Ability Computer & Software Industries Ltd, a company organized and existing under the laws of the State of Israel (each and both of them \"Recipient\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 11,
+        "day": 1
+      },
+      "quote": "This Services Agreement (this \"Agreement\") is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the \"Effective Date\"), by and between [ * * * ] (the \"Provider\"), and TELCOSTAR PTE, LTD., a company organized and existing under the laws of Singapore and Ability Computer & Software Industries Ltd, a company organized and existing under the laws of the State of Israel (each and both of them \"Recipient\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2020,
+        "month": 12,
+        "day": 31
+      },
+      "quote": "This Agreement be deemed effective as of the Effective Date, Agreement and shall terminate on December 31, 2020, unless terminated earlier in accordance with Section 3.2."
+    },
+    "governing_law": {
+      "value": "State of Israel",
+      "quote": "This Agreement and any claim, controversy or dispute arising out of or related to this Agreement, any of the transactions contemplated hereby and/or the interpretation and enforcement of the rights and duties of the Parties, whether arising in contract, tort, equity or otherwise, shall be governed by and construed in accordance with the domestic laws of the State of Israel (including in respect of the statute of limitations or other limitations period applicable to any such claim, controversy or dispute), without giving effect to any choice or conflict of law provision or rule (whether of the State of Israel or any other jurisdiction) that would cause the application of the laws of any jurisdiction other than the State of Israel."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Each of the Recipient and the Provider may, in their sole discretion, terminate this Agreement in whole or in part, at any time without cause, and without liability except, in the case of the Recipient, for required payment for services rendered and reimbursement for authorized expenses incurred, by providing at least 90 (ninety) days' prior written notice to the other party (such date, the \"Services Termination Date\")."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.19,
+    "input_tokens": 5876,
+    "output_tokens": 903,
+    "thinking_tokens": 0
+  }
+}

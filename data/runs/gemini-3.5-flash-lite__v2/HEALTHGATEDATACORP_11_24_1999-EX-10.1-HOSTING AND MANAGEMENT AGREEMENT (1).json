@@ -1,0 +1,63 @@
+{
+  "doc_id": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "HealthGate Data Corp.",
+          "alias": "HealthGate"
+        },
+        {
+          "name": "Blackwell Science Limited",
+          "alias": "Blackwell"
+        },
+        {
+          "name": "Munksgaard A/S",
+          "alias": "Munksgaard"
+        }
+      ],
+      "quote": "1. HealthGate Data Corp., a Delaware corporation (\"HealthGate\"), having an address at 380 Pleasant Street, Malden, Massachusetts, 02148, USA\n\nAND\n\n2. Blackwell Science Limited a company registered in England (\"Blackwell\"), whose registered office is Osney Mead, Oxford OX2 OEL, England, and Munksgaard A/S, a company registered in Denmark (\"Munksgaard\"), having an address at 35 Norre Sogade, Copenhagen DK-1016, Denmark (together, Blackwell and Munksgaard shall be referred to as \"the Publishers\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1998,
+        "month": 3,
+        "day": 20
+      },
+      "quote": "This AGREEMENT is made the 20 March day of 1998"
+    },
+    "effective_date": {
+      "value": {
+        "year": 1998,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "This Agreement shall commence on 1 January 1998."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2000,
+        "month": 2,
+        "day": 28
+      },
+      "quote": "The initial term of the Services, unless terminated as set out herein, shall continue up to and including 28 February 2000 (\"the Initial Term\")."
+    },
+    "governing_law": {
+      "value": "English",
+      "quote": "The parties hereby agree that this Agreement shall be construed in accordance with English law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.03,
+    "input_tokens": 27207,
+    "output_tokens": 540,
+    "thinking_tokens": 0
+  }
+}

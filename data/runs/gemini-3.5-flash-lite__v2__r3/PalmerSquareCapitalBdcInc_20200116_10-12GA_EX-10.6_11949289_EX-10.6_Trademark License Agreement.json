@@ -1,0 +1,55 @@
+{
+  "doc_id": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Palmer Square Capital Management LLC",
+          "alias": "Licensor"
+        },
+        {
+          "name": "Palmer Square Capital BDC Inc.",
+          "alias": "Licensee"
+        }
+      ],
+      "quote": "This TRADEMARK LICENSE AGREEMENT (this \"Agreement\") is made and effective as of [ ] day of [ ], 2020 (\"Effective Date\"), by and between Palmer Square Capital Management LLC, a Delaware limited liability company (the \"Licensor\"), and Palmer Square Capital BDC Inc., a corporation organized under the laws of the State of Maryland (the \"Licensee\") (each a \"party,\" and collectively, the \"parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": null,
+        "day": null
+      },
+      "quote": "This TRADEMARK LICENSE AGREEMENT (this \"Agreement\") is made and effective as of [ ] day of [ ], 2020 (\"Effective Date\"), by and between Palmer Square Capital Management LLC, a Delaware limited liability company (the \"Licensor\"), and Palmer Square Capital BDC Inc., a corporation organized under the laws of the State of Maryland (the \"Licensee\") (each a \"party,\" and collectively, the \"parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": null,
+        "day": null
+      },
+      "quote": "This TRADEMARK LICENSE AGREEMENT (this \"Agreement\") is made and effective as of [ ] day of [ ], 2020 (\"Effective Date\"), by and between Palmer Square Capital Management LLC, a Delaware limited liability company (the \"Licensor\"), and Palmer Square Capital BDC Inc., a corporation organized under the laws of the State of Maryland (the \"Licensee\") (each a \"party,\" and collectively, the \"parties\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement shall be terminable by Licensor at any time and in its sole discretion in the event that Licensor or Licensee receives notice of any Third Party Claim arising out of Licensee's use of the Licensed Mark; by Licensor or Licensee upon sixty (60) days' written notice to the other party; or by Licensee at any time in the event Licensee assigns or attempts to assign or sublicense this Agreement or any of Licensee's rights or duties hereunder without the prior written consent of Licensor."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.18,
+    "input_tokens": 3735,
+    "output_tokens": 675,
+    "thinking_tokens": 0
+  }
+}

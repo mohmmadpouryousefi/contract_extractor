@@ -2,7 +2,7 @@
 
 Extracts structured fields from commercial contracts with an LLM, validates the output against a typed schema, and measures accuracy field by field against expert labels.
 
-> **Status:** work in progress. Text pipeline, evaluation, three prompt iterations (v2 is the best; v3 brought no gain), quote verification and repeated runs are done on the dev set. Next: freeze the evaluation, then score the held-out test set once (see [Roadmap](#roadmap)).
+> **Status:** work in progress. Text pipeline, evaluation, three prompt iterations (v2 is the best; v3 brought no gain), quote verification and repeated runs are done. **Held-out test score (v2, 50 contracts): micro F1 0.83, 95% CI 0.73 – 0.92.** Next: flags for human review (see [Roadmap](#roadmap)).
 
 ## Why this project
 
@@ -120,6 +120,34 @@ The [min – max] ranges only show run-to-run noise. The second source of noise 
 - v2 was written from dev-set errors, so the dev scores are optimistic. The held-out test set gives the real number.
 
 Cost and speed (v2, one run of 20 contracts): 221k input / 13k output tokens; latency p50 2.2 s, p95 4.7 s. The longer v2 prompt adds ~3% input tokens.
+
+## Test set result (held-out, 50 contracts)
+
+v2 was run 3 times on the 50 test contracts. The evaluation was frozen and committed first, and nothing was changed after the scores were seen. **This is the project's real accuracy number.**
+
+| Field                       | Dev, v2 (20 contracts) | **Test, v2 (50 contracts)** |
+| --------------------------- | ---------------------- | --------------------------- |
+| parties                     | 0.98 [0.98 – 0.98]     | 0.76 [0.76 – 0.77]          |
+| agreement_date              | 1.00 [1.00 – 1.00]     | 0.96 [0.95 – 0.98]          |
+| effective_date              | 0.92 [0.89 – 0.96]     | 0.91 [0.90 – 0.91]          |
+| expiration_date             | 0.81 [0.78 – 0.82]     | 0.64 [0.64 – 0.64]          |
+| governing_law               | 0.88 [0.86 – 0.91]     | 0.96 [0.96 – 0.96]          |
+| termination_for_convenience | 0.86 [0.84 – 0.89]     | 0.85 [0.84 – 0.87]          |
+| **micro**                   | **0.93 [0.92 – 0.94]** | **0.83 [0.83 – 0.83]**      |
+
+F1, mean [min – max] over 3 runs. **Micro F1 with a 95% bootstrap CI over contracts: 0.83 [0.73 – 0.92].** All 150 requests succeeded. Cost is about $0.23 per run of 50 contracts (534k input / 29k output tokens), with latency p50 1.9 s and p95 2.6–3.0 s.
+
+**Where the drop from dev comes from:**
+
+- **parties (0.98 → 0.76) is mostly one contract.** Parties are counted per party, and one construction agreement between telecom carriers (TELEGLOBE) has 45 of the 155 gold parties in the test set. The model listed 26 of them under their defined short names ("Advantel", "C&W", "JT", "KT") instead of their full legal names, which gives 13 TP, 13 FP and 32 FN in that contract alone. This one contract also explains most of the wide CI. *Sensitivity only, not the score:* without it, micro F1 would be 0.89. The other party errors include 3–4 label-parsing artifacts (sentences such as "Each of the foregoing parties is referred to herein as a 'Party'" parsed as a party name). There is also one disputed label: in an affiliate letter agreement the model lists the individual shareholders who sign as "the undersigned", while CUAD lists the merger companies.
+- **expiration_date (0.81 → 0.64): missing "perpetual" is the main error.** 9 of the 15 misses are contracts that CUAD labels perpetual, where the model returns null. This is the same error as WPPPLC on dev, which v2's explicit instruction didn't fix. It turns out to be systematic, not a one-off. Two more errors come from gold conversion: the two-digit-year rule turns CUAD's `12/31/34` into 1934, while the contract says "December 31, 2034".
+- **governing_law improved (0.88 → 0.96)** and the other fields held steady, so the dev-to-test gap is not uniform overfitting. It concentrates in two fields with specific causes.
+
+**Instability on test**, measured once as planned: 17 of 296 contract-fields are unstable, and **all 17** have an error (precision 100%, vs. 86% on dev). They cover 17 of the 51 contract-fields with any error (recall 33%, vs. 43% on dev). Wrong-run rate is 12% for stable answers and 57% for unstable ones. The finding holds: disagreement between runs is a reliable flag that catches only about a third of the errors.
+
+**Quote verification on test:** 627 of 653 quotes are verified, 22 near and 4 not found. All 4 are termination clauses that the model shortened with "..." or "[...]". The text is real but abridged, which breaks the copy-character-for-character rule; no evidence was invented.
+
+Known label and conversion issues found on test are logged in `notes/error_analysis.md` and **not fixed**. Fixing them now would be tuning on the test set. The test set is now used up, so no further prompt changes will be scored on it.
 
 ## Run-to-run stability as an error signal
 
@@ -267,8 +295,8 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 - [x] Repeated runs (3×) per version: v2's gain is real, the `effective_date` drop was noise; instability flags errors with high precision, moderate recall
 - [x] Prompt v3 from the candidates in `notes/error_analysis.md`, only for errors that are stable across runs: tested 3×, no gain over v2 (1 of 3 targets fixed; two cells that v2 got right 3 of 3 times are now wrong 3 of 3 times); v2 remains the prompt
 - [x] **Freeze before test:** long country names now match ("Federal Republic of Germany" = "Germany"; long forms taken from labels outside the test split), so one v3 answer flips to correct and v1/v1.1/v2 scores are unchanged; 26 unit tests pin the matching rules (`uv run pytest`); paired bootstrap CIs over contracts in `compare_runs.py`
-- [ ] Final score on the held-out test set (v2, 3 runs, 50 contracts)
-- [ ] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged on test
+- [x] Final score on the held-out test set (v2, 3 runs, 50 contracts): **micro F1 0.83 [95% CI 0.73 – 0.92]**; drop from dev concentrated in parties (one 45-party contract) and missed "perpetual"
+- [ ] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged. Note: the test errors have now been read closely, so a flag evaluated on test would be informed by it. Either design on dev and state that caveat, or measure on a fresh set (the 130 unused contracts)
 - [ ] (Optional) PDF path on the 20 dev contracts: text vs. sending the PDF to a multimodal model
 - [ ] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
 

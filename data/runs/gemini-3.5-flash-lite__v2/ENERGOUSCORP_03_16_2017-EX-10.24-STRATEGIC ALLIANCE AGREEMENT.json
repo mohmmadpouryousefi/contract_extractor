@@ -1,0 +1,59 @@
+{
+  "doc_id": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Dialog Semiconductor (UK) Ltd.",
+          "alias": "DIALOG"
+        },
+        {
+          "name": "Energous Corporation",
+          "alias": "ENERGOUS"
+        }
+      ],
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (\"Agreement\") is made and entered into as of November 6, 2016 (the \"Effective Date\") by and between Dialog Semiconductor (UK) Ltd., a corporation organized under the laws of England and Wales, having its principal office at 100 Longwater Avenue, Green Park, Reading, RG2 6GP, United Kingdom (\"DIALOG\") and Energous Corporation, a Delaware corporation, having its principal office at 3590 North First Street, Suite 210, San Jose, CA 95134 (\"ENERGOUS\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 11,
+        "day": 6
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (\"Agreement\") is made and entered into as of November 6, 2016 (the \"Effective Date\") by and between Dialog Semiconductor (UK) Ltd., a corporation organized under the laws of England and Wales, having its principal office at 100 Longwater Avenue, Green Park, Reading, RG2 6GP, United Kingdom (\"DIALOG\") and Energous Corporation, a Delaware corporation, having its principal office at 3590 North First Street, Suite 210, San Jose, CA 95134 (\"ENERGOUS\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 11,
+        "day": 6
+      },
+      "quote": "THIS STRATEGIC ALLIANCE AGREEMENT (\"Agreement\") is made and entered into as of November 6, 2016 (the \"Effective Date\") by and between Dialog Semiconductor (UK) Ltd., a corporation organized under the laws of England and Wales, having its principal office at 100 Longwater Avenue, Green Park, Reading, RG2 6GP, United Kingdom (\"DIALOG\") and Energous Corporation, a Delaware corporation, having its principal office at 3590 North First Street, Suite 210, San Jose, CA 95134 (\"ENERGOUS\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2023,
+        "month": 11,
+        "day": 6
+      },
+      "quote": "Unless earlier terminated as provided herein, this Agreement continues in effect for an initial term of seven (7) years (\"Initial Term\") and will automatically renew for one or more annual periods after the Initial Term (each a \"Renewal Term\") unless either party gives notice of non-renewal at least one hundred eighty (180) days prior to the beginning of any Renewal Term."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement will be governed by and construed in accordance with the laws of the State of California, exclusive of conflict of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "ENERGOUS may, at any time after the third anniversary of the Effective Date, terminate this Agreement with or without cause upon not less than one hundred and eighty (180) days prior written notice to DIALOG."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.39,
+    "input_tokens": 17784,
+    "output_tokens": 829,
+    "thinking_tokens": 0
+  }
+}

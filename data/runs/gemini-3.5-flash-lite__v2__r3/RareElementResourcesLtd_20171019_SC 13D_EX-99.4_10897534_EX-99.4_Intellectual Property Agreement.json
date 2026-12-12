@@ -1,0 +1,51 @@
+{
+  "doc_id": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Synchron",
+          "alias": "Investor"
+        },
+        {
+          "name": "Rare Element Resources Ltd.",
+          "alias": "Company"
+        }
+      ],
+      "quote": "INTELLECTUAL PROPERTY RIGHTS AGREEMENT   Synchron, a California corporation having a principal place of business at 3550 General Atomics Court, San Diego, CA 92121-1122 (or one or more Affiliates, the \"Investor\"), and Rare Element Resources Ltd., a British Columbia Corporation having a principal place of business at P.O. Box 271049, Littleton, Colorado 80127 (the \"Company\") (Investor and Company each a \"Party\" and together the \"Parties\"), agree as follows:"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 10,
+        "day": 2
+      },
+      "quote": "Date: October 2, 2017"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This IP Agreement will be construed in accordance with the substantive laws of the state of New York and of the United States of America."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.48,
+    "input_tokens": 8262,
+    "output_tokens": 393,
+    "thinking_tokens": 0
+  }
+}
