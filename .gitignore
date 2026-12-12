@@ -11,3 +11,6 @@ wheels/
 data/raw/
 .env
 .ipynb_checkpoints/
+
+# Claude Code project notes (local only)
+CLAUDE.md

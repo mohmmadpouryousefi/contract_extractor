@@ -69,3 +69,57 @@ Other WPPPLC errors: governing_law "English" vs. gold "England" (deliberately no
 - schema.py governing_law description contradicts prompt v2 ("US state or country name only" vs. "list all, separated by '; '").
 - effective_date: later specific start date of term/services/appointment = effective_date (WPP). Repeated runs: v2 is not consistently wrong on WPPPLC but unstable (3 different answers) → a clearer rule may stabilize it; low priority.
 - governing_law: prefer the operative clause in the body over summary tables/schedules; litigation venue ≠ governing law.
+## Prompt v3: which v2 errors were targeted
+
+Rule from the roadmap: only errors that are wrong in all 3 v2 runs, and only if they are not suspected label errors. v2 has 8 such contract-fields (stability.csv, pattern "always wrong").
+
+| Contract-field                     | v2 answer (3/3)                      | Decision | Why |
+| ---------------------------------- | ------------------------------------ | -------- | --- |
+| IntlFastFood governing_law         | "State of New York, U.S.A." (table)  | rule     | Operative body clause beats summary table/schedule; venue/arbitration ≠ governing law. |
+| ON2 expiration_date                | null                                 | rule     | Agreement "April __, 2005", term "eighteen (18) months", no start named → count from effective/agreement date → 2006-10 (matches CUAD 10/[]/2006). Worked example added. |
+| Cerence effective_date             | 2019-09-30 ("dated as of")           | rule     | CUAD's evidence is the counterparts clause ("shall become effective when … signed … and delivered") → null. Checked all 20 dev texts: only Cerence has this wording, so the rule can't break another dev label. |
+| ATMOS termination_for_convenience  | true                                 | skip     | **CUAD is inconsistent.** ATMOS: "Thereafter, this Agreement shall be effective month to month, until terminated by Transporter or Shipper upon … written notice" → labeled No. FTENETWORKS: "After the Initial Term, this Agreement shall continue on a month to month basis until terminated by either party upon thirty (30) days prior written notice" → labeled Yes. Same pattern, opposite labels; a rule would only swap which one is wrong. |
+| WPPPLC expiration_date             | null                                 | skip     | v2 already has "may be terminated by either party giving 12 months' notice" as the example of "perpetual", nearly the contract's exact sentence. The model ignores it 3/3. Category: instruction not followed; more wording would just paste the dev case into the prompt. |
+| TomOnline expiration_date          | null, null, 2009-10-12               | excluded | Unstable (wrong 3/3 but with different answers), so not one of the 8; also a suspected label error (below). |
+| GLOBALTECH tfc, Usio governing_law, SouthernStar parties | — | skip | Suspected label errors (table above). |
+
+Not changed in v3: the schema.py governing_law description conflict (it's sent with every prompt; changing it would break v2 reproducibility and confound v2 vs v3). Left for a separate, schema-versioned change.
+
+Collateral risks to watch in the v3 runs:
+- "Venue is not governing law" could push contracts that only name courts toward null. Usio (gold "Virginia, Texas" from arbitration venues) is already null in v2, so no change is expected there.
+- The Cerence rule could make the model drop effective_date for contracts that are "dated as of X" and that CUAD labels effective = X (most dev contracts have effective = agreement date). A broader draft rule ("'dated as of X' alone is not the effective_date") was dropped for that reason; the final rule only covers the counterparts clause. Still check every effective_date cell that v2 gets right 3/3.
+
+### Suspected label error: TomOnline expiration_date
+
+- Contract 6.1: "The term of this Agreement shall continue for a period of five years following the initial date of execution of the Memorandum". Recital A: "Memorandum of Terms dated October 12, 2004".
+- Five years from the Memorandum → 2009-10-12 (v2 run 3 and some v1.1 runs gave exactly this).
+- CUAD: 8/22/10, i.e. five years from this agreement's date (22 Aug 2005), not from the Memorandum.
+- Not relabeled. The README error table (first v2 run) still counts it under date arithmetic: run 1 returned null, which is wrong under either reading.
+
+## Prompt v3 results (3 runs, dev)
+
+Correct runs out of 3, v2 → v3, for every contract-field that changed:
+
+| Contract-field                      | v2 | v3 | Note |
+| ----------------------------------- | -- | -- | ---- |
+| ON2 expiration_date                 | 0  | 3  | **Target, fixed.** |
+| Cerence effective_date              | 0  | 0  | Target, rule ignored (still quotes "dated as of September 30, 2019"). |
+| IntlFastFood governing_law          | 0  | 0  | Target, rule ignored (still the summary table). |
+| SouthernStar agreement_date         | 3  | 0  | Regression. Quote "Source: SOUTHERN STAR ENERGY INC., SB-2/A, 12/2/2005" is the EDGAR page footer, i.e. filing metadata. Verified quote, so quote checking can't catch it. |
+| Cerence termination_for_convenience | 3  | 0  | Regression. Same quote as v2, now read as false; TFC text identical in v2 and v3. |
+| ArcGroup expiration_date            | 3  | 1  | Regression: day dropped (2023-02-null). Plausibly from the ON2 example ending in "day null". |
+| INTERSECT termination_for_convenience | 1 | 0 | Unstable in v2, now consistently wrong (conditional termination read as TFC). |
+| FTENETWORKS termination_for_convenience | 3 | 2 | One run false. Label pair with ATMOS is inconsistent in CUAD. |
+| Usio termination_for_convenience    | 3  | 2  | One run true. |
+| SouthernStar governing_law          | 3  | 2  | One run "Federal Republic of Germany", which law_places() normalizes to "federal republic germany" ≠ "germany". **Evaluator miss**, logged; not fixed here because changing evaluate.py means re-scoring every run. |
+| ATMOS termination_for_convenience   | 0  | 2  | Not targeted; label-inconsistent pair with FTE → neither gain nor loss. |
+| ATMOS expiration_date               | 2  | 3  | |
+| WPPPLC effective_date               | 1  | 2  | Unstable in both. |
+| IGENE expiration_date               | 1  | 0  | Now "perpetual" 3/3, the reading argued for in the label-error table → not a real loss. |
+
+Takeaways:
+- Rules leak: agreement_date and termination_for_convenience text is identical in v2 and v3, yet both fields regressed on contracts the new rules don't mention.
+- 2 of 3 rules ignored, like "England, not English" in v2.
+- First quote `not_found` (v3 r1, IntlFastFood): "Governing Law: State of New Location: York, U.S.A."; line 829 of the contract has no "Location:". Value matches the table → corrupted quote, not fabricated evidence. v3 totals: 268 verified, 4 near, 1 not_found of 273.
+- v3 stability: 8 unstable cells, 7 with errors; 7 of 18 error cells unstable; wrong-run rate 10% stable / 38% unstable.
+- Decision: v3 rejected, v2 stays `LATEST`. No v3.1: more dev-specific rules would overfit dev further.

@@ -1,0 +1,51 @@
+{
+  "doc_id": "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Arkansas Western Pipeline Company",
+          "alias": "Transporter"
+        },
+        {
+          "name": "Associated Natural Gas Company, a division of Arkansas Western Gas Company",
+          "alias": "Shipper"
+        }
+      ],
+      "quote": "THIS AGREEMENT (\"Agreement\"), entered into on May 20, 1992, is between Arkansas Western Pipeline Company (\"Transporter\"), an Arkansas corporation, and Associated Natural Gas Company, a division of Arkansas Western Gas Company, (\"Shipper\");"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1992,
+        "month": 5,
+        "day": 20
+      },
+      "quote": "THIS AGREEMENT (\"Agreement\"), entered into on May 20, 1992, is between Arkansas Western Pipeline Company (\"Transporter\"), an Arkansas corporation, and Associated Natural Gas Company, a division of Arkansas Western Gas Company, (\"Shipper\");"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Arkansas",
+      "quote": "This Agreement and the rights and duties of Transporter and Shipper hereunder shall be governed by and interpreted in accordance with the laws of the State of Arkansas, without recourse to the law governing conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v3",
+    "latency_s": 1.76,
+    "input_tokens": 5370,
+    "output_tokens": 394,
+    "thinking_tokens": 0
+  }
+}
