@@ -1,0 +1,59 @@
+{
+  "doc_id": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Zounds Hearing, Inc.",
+          "alias": "Subcontractor"
+        },
+        {
+          "name": "InnerScope Hearing Technologies, Inc.",
+          "alias": "Manufacturer"
+        }
+      ],
+      "quote": "This MANUFACTURING, DESIGN AND MARKETING AGREEMENT (this \"Agreement\") is entered into by and between Zounds Hearing, Inc., a Delaware corporation (\"Subcontractor\") and InnerScope Hearing Technologies, Inc., a Nevada corporation, (the \"Manufacturer\") Manufacturer dated effective October 3, 2018 (the \"Effective Date\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 10,
+        "day": 3
+      },
+      "quote": "This MANUFACTURING, DESIGN AND MARKETING AGREEMENT (this \"Agreement\") is entered into by and between Zounds Hearing, Inc., a Delaware corporation (\"Subcontractor\") and InnerScope Hearing Technologies, Inc., a Nevada corporation, (the \"Manufacturer\") Manufacturer dated effective October 3, 2018 (the \"Effective Date\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 10,
+        "day": 3
+      },
+      "quote": "This MANUFACTURING, DESIGN AND MARKETING AGREEMENT (this \"Agreement\") is entered into by and between Zounds Hearing, Inc., a Delaware corporation (\"Subcontractor\") and InnerScope Hearing Technologies, Inc., a Nevada corporation, (the \"Manufacturer\") Manufacturer dated effective October 3, 2018 (the \"Effective Date\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2028,
+        "month": 10,
+        "day": 3
+      },
+      "quote": "Subject to earlier termination as provided in this Agreement, the initial term of this Agreement shall be for a period beginning on the Effective Date and ending ten (10) years thereafter unless this Agreement is terminated earlier as provided herein."
+    },
+    "governing_law": {
+      "value": "Arizona",
+      "quote": "The Parties agree that this Agreement shall be governed by and construed in accordance with the laws of the State of Arizona without regard to conflicts of law provisions thereof or any other applicable law and that exclusive venue shall be in the federal or state courts located in Maricopa County, Arizona."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "Either Party may terminate this Agreement and either may terminate a purchase order, effective upon written notice in any of the following events: (a) the other Party materially breaches this Agreement and such breach remains uncured for thirty (30) days following written notice of breach to the breaching Party; (b) the other Party (i) voluntarily suspends transaction of business; (ii) becomes insolvent or unable to pay any indebtedness as it matures; (iii) commences a voluntary case in bankruptcy or a voluntary petition seeking reorganization or to effect a plan or other arrangement with creditors; (iv) makes an assignment for the benefit of creditors; (v) applies for or consents to the appointment of a receiver or trustee for it or for any substantial portion of its property; (vi) makes an assignment to an agent authorized to liquidate any substantial part of its assets; (vii) has an involuntary case commenced against it with any court or other authority seeking liquidations, reorganization or a creditor's arrangement; (viii) by an order of any court or other authority, has appointed any receiver of trustee for it or for any substantial portion of its property; or (ix) has a writ or warranty of attachment or any petition seeking liquidation, reorganization or a creditor's arrangement or such order appointing a receiver or trustee is not vacated or stayed, or such writ, warranty of attachment or similar process is not vacated, released or bonded off within thirty (30) days after its entry or levy."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_version": "v2",
+    "latency_s": 66.06,
+    "input_tokens": 9759,
+    "output_tokens": 904,
+    "thinking_tokens": 5215
+  }
+}

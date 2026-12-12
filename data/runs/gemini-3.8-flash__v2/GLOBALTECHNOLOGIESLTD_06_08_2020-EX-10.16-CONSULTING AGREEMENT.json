@@ -1,0 +1,59 @@
+{
+  "doc_id": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Global Technologies, Ltd",
+          "alias": "Company"
+        },
+        {
+          "name": "Timothy Cabrera",
+          "alias": "Consultant"
+        }
+      ],
+      "quote": "This Consulting Agreement (the \"Agreement\") is made and entered into as of this 2nd day of January 2020, by and between Global Technologies, Ltd (hereinafter the \"Company\"), a Delaware corporation whose address is 501 1st Ave N., Suite 901, St. Petersburg, FL 33701 and Timothy Cabrera (hereinafter the \"Consultant\"), an individual whose address is 11718 SE Federal Hwy., Suite 372, Hobe Sound, FL 33455 (individually, a \"Party\"; collectively, the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 2
+      },
+      "quote": "This Consulting Agreement (the \"Agreement\") is made and entered into as of this 2nd day of January 2020, by and between Global Technologies, Ltd (hereinafter the \"Company\"), a Delaware corporation whose address is 501 1st Ave N., Suite 901, St. Petersburg, FL 33701 and Timothy Cabrera (hereinafter the \"Consultant\"), an individual whose address is 11718 SE Federal Hwy., Suite 372, Hobe Sound, FL 33455 (individually, a \"Party\"; collectively, the \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 2
+      },
+      "quote": "This Agreement shall be in full force and effect commencing on January 2, 2020 and shall remain in effect for one (1) year or until Consultant completes the services requested."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2021,
+        "month": 1,
+        "day": 2
+      },
+      "quote": "This Agreement shall be in full force and effect commencing on January 2, 2020 and shall remain in effect for one (1) year or until Consultant completes the services requested."
+    },
+    "governing_law": {
+      "value": "Florida",
+      "quote": "This Agreement and the legal relations among the Parties hereto shall be governed by and construed in accordance with the laws of the State of Florida, without regard to its conflict of law doctrine."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either Party shall have the right to terminate this Agreement with notice, and the effective date of termination shall be the date such notice is received (by mail, overnight delivery, or fax) by the terminated Party."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.8-flash",
+    "prompt_version": "v2",
+    "latency_s": 40.75,
+    "input_tokens": 4607,
+    "output_tokens": 711,
+    "thinking_tokens": 1958
+  }
+}
