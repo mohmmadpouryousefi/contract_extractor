@@ -1,8 +1,16 @@
 # Contract Extractor
 
-Extracts structured fields from commercial contracts with an LLM, validates the output against a typed schema, and measures accuracy field by field against expert labels.
+Extracts structured fields from commercial contracts with an LLM, validates the output against a typed schema, and measures accuracy field by field against expert labels (CUAD, 50 held-out contracts).
 
-> **Status:** work in progress. Text pipeline, evaluation, three prompt iterations (v2 is the best; v3 brought no gain), quote verification and repeated runs are done. **Held-out test score (v2, 50 contracts): micro F1 0.83, 95% CI 0.73 – 0.92.** Next: flags for human review (see [Roadmap](#roadmap)).
+## Results at a glance
+
+- **Held-out test: micro F1 0.83 (95% CI 0.73 – 0.92)** on 50 contracts, 3 runs, with `gemini-3.5-flash-lite` and the final prompt (v2). The evaluation was frozen and committed before the run. Cost is about $0.23 per 50 contracts, at 1.9 s per contract (median).
+- **Dev → test drop (0.93 → 0.83) has two specific causes.** In one 45-party contract the model gave short names instead of legal names (parties 0.98 → 0.76), and contracts with no end date were returned as null instead of "perpetual" (expiration 0.81 → 0.64). The other four fields stayed within a few points or improved.
+- **Disagreement between runs is a precise but partial review flag.** On test, all 17 answers that changed between runs were wrong at least once, but they cover only 17 of the 51 errors. The other errors are wrong the same way every time.
+- **No invented evidence.** 627 of 653 supporting quotes appear verbatim in the contract, and the 4 not found are abridged real clauses. The errors are misreadings of the right text, so quote checks alone can't catch them.
+- **Prompt changes were judged by 3 runs and criteria set in advance.** v2 beat v1.1 (paired difference +0.041, 95% CI +0.018 – +0.067). **v3 was rejected** by its pre-set criterion: it fixed 1 of its 3 target errors and broke 2 answers v2 always got right.
+
+> **Status:** work in progress. Next: flags for human review (see [Roadmap](#roadmap)). The full dev-set history (prompt versions, stability, error analysis, the v3 experiment) is in [`notes/dev_iterations.md`](notes/dev_iterations.md).
 
 ## Why this project
 
@@ -55,7 +63,7 @@ contract text ──► Gemini (structured output, JSON Schema from Pydantic)
 | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Send the whole contract, no chunking                        | The longest contract (~84k tokens) fits in the context window. Splitting risks losing links between clauses (e.g. a term defined relative to the Effective Date).                      |
 | **Partial dates** (`year` required, `month`/`day` optional) | CUAD has dates like `[]/[]/2015`. A full `date` type would force the model to invent a month and day.                                                                                  |
-| `quote` for every field                                     | Makes each value checkable against the source, automatically (see [Quote verification](#quote-verification)).                                                                         |
+| `quote` for every field                                     | Makes each value checkable against the source, automatically (see [Test set result](#test-set-result-held-out-50-contracts)).                                                                         |
 | `"perpetual"` as a one-value `enum`, not `const`            | Gemini ignored `const`, and the model returned a free string (`"2009-10-12"`). Pydantic validation caught it. Lesson: check which JSON Schema features the provider actually supports. |
 | Two-digit years: `≤ 30 → 20xx`, otherwise `19xx`            | CUAD contracts date from the 1990s to 2020.                                                                                                                                            |
 | 15 of 1,200 gold labels excluded from scoring               | Unfilled templates (`dated ____, 20__`): the correct answer is undefined, so scoring them would add noise.                                                                             |
@@ -83,44 +91,6 @@ The matching rules cover **format differences only**:
 
 `"English"` vs. `"England"` is deliberately **not** accepted. A downstream system expecting a jurisdiction would break on it.
 
-## Results (dev set, 20 contracts, `gemini-3.5-flash-lite`)
-
-The model's output varies between runs with the same input, so each prompt version was run **3 times**. Scores are F1, shown as mean [min – max] over the runs.
-
-| Field                       | v1.1 (3 runs)      | v2 (3 runs)        | v3 (3 runs)        |
-| --------------------------- | ------------------ | ------------------ | ------------------ |
-| parties                     | 0.95 [0.95 – 0.95] | 0.98 [0.98 – 0.98] | 0.97 [0.97 – 0.97] |
-| agreement_date              | 0.89 [0.84 – 0.93] | 1.00 [1.00 – 1.00] | 0.97 [0.97 – 0.97] |
-| effective_date              | 0.93 [0.89 – 0.96] | 0.92 [0.89 – 0.96] | 0.95 [0.92 – 0.96] |
-| expiration_date             | 0.76 [0.75 – 0.77] | 0.81 [0.78 – 0.82] | 0.78 [0.75 – 0.83] |
-| governing_law               | 0.86 [0.86 – 0.86] | 0.88 [0.86 – 0.91] | 0.88 [0.86 – 0.91] |
-| termination_for_convenience | 0.78 [0.78 – 0.78] | 0.86 [0.84 – 0.89] | 0.77 [0.74 – 0.82] |
-| **micro**                   | **0.89 [0.88 – 0.90]** | **0.93 [0.92 – 0.94]** | **0.92 [0.91 – 0.92]** |
-
-v1.1 = baseline prompt (v1) with the schema fix (`const` → `enum`); v2 = precise field definitions from error analysis; v3 = v2 plus three rules for consistent v2 errors (see [Prompt v3](#prompt-v3)). **v2 remains the prompt in use.** The very first run (v1, before the schema fix) scored micro F1 0.86 with one schema error.
-
-The [min – max] ranges only show run-to-run noise. The second source of noise is *which* 20 contracts happened to be in dev. A bootstrap over contracts covers that: resample the 20 contracts 2,000 times, pool the 3 runs, and use the same resampled contracts for every version so the differences are paired.
-
-| Micro F1, 95% CI over contracts | Estimate | 95% CI |
-| ------------------------------- | -------- | ------ |
-| v1.1                            | 0.891    | 0.843 – 0.935 |
-| v2                              | 0.932    | 0.893 – 0.965 |
-| v3                              | 0.916    | 0.866 – 0.956 |
-| **v2 − v1.1** (paired)          | **+0.041** | **+0.018 – +0.067** |
-| v3 − v2 (paired)                | −0.016   | −0.045 – +0.010 |
-
-**Reading these numbers honestly:**
-
-- **v2 is a real improvement on dev:** the micro ranges over runs don't overlap (0.88–0.90 vs. 0.92–0.94), and the paired bootstrap over contracts gives +0.041 [+0.018 – +0.067], which excludes 0. Per field the run ranges also don't overlap for `parties`, `agreement_date`, `expiration_date` and `termination_for_convenience`.
-- **The confidence intervals of single versions are wide** (about ±0.04 with 20 contracts) and overlap for all three versions. Only the *paired* difference is precise enough to tell versions apart.
-- **The `effective_date` "regression" seen after one run each was noise:** over 3 runs the two versions are the same (0.93 vs. 0.92, identical ranges). A single run would have led to the wrong conclusion.
-- `governing_law` ranges overlap, so no claim either way.
-- An earlier version of the evaluation under-counted correct answers (spelling variants, `England and Wales`). Fixing it raised v1.1 from 0.87 to 0.90 with **no change to the model output**. All numbers above use the same, fixed evaluation.
-- **v3 is not better than v2, and it is not clearly worse in micro F1:** the paired difference is −0.016 [−0.045 – +0.010], which includes 0. Per contract-field it shows real damage: two answers that v2 got right in all 3 runs are wrong in all 3 runs in v3, a third is wrong in 2 of 3, and total correct runs fell from 315 to 310 (of 351). No gain plus stable regressions is enough to keep v2.
-- v2 was written from dev-set errors, so the dev scores are optimistic. The held-out test set gives the real number.
-
-Cost and speed (v2, one run of 20 contracts): 221k input / 13k output tokens; latency p50 2.2 s, p95 4.7 s. The longer v2 prompt adds ~3% input tokens.
-
 ## Test set result (held-out, 50 contracts)
 
 v2 was run 3 times on the 50 test contracts. The evaluation was frozen and committed first, and nothing was changed after the scores were seen. **This is the project's real accuracy number.**
@@ -145,100 +115,27 @@ F1, mean [min – max] over 3 runs. **Micro F1 with a 95% bootstrap CI over cont
 
 **Instability on test**, measured once as planned: 17 of 296 contract-fields are unstable, and **all 17** have an error (precision 100%, vs. 86% on dev). They cover 17 of the 51 contract-fields with any error (recall 33%, vs. 43% on dev). Wrong-run rate is 12% for stable answers and 57% for unstable ones. The finding holds: disagreement between runs is a reliable flag that catches only about a third of the errors.
 
-**Quote verification on test:** 627 of 653 quotes are verified, 22 near and 4 not found. All 4 are termination clauses that the model shortened with "..." or "[...]". The text is real but abridged, which breaks the copy-character-for-character rule; no evidence was invented.
+**Quote verification on test:** each quote is normalized (whitespace, case, quote characters) and looked up in the contract, first exactly and then fuzzily (`rapidfuzz` partial ratio ≥ 90). 627 of 653 quotes are verified, 22 near and 4 not found. All 4 are termination clauses that the model shortened with "..." or "[...]". The text is real but abridged, which breaks the copy-character-for-character rule; no evidence was invented.
 
 Known label and conversion issues found on test are logged in `notes/error_analysis.md` and **not fixed**. Fixing them now would be tuning on the test set. The test set is now used up, so no further prompt changes will be scored on it.
 
-## Run-to-run stability as an error signal
+## How the prompt was developed (dev set, 20 contracts)
 
-For each contract and field, the 3 answers are compared (after the same normalization the evaluation uses). An answer is **unstable** if the runs disagree.
+Each version was run 3 times on dev. Micro F1, mean [min – max] over runs:
 
-| Prompt | Contract-fields | Unstable | Wrong-run rate, stable | Wrong-run rate, unstable |
-| ------ | --------------- | -------- | ---------------------- | ------------------------ |
-| v1.1   | 117             | 9        | 13%                    | 48%                      |
-| v2     | 117             | 7        | 7%                     | 57%                      |
-| v3     | 117             | 7        | 10%                    | 38%                      |
+| Prompt | What changed                                              | Micro F1 (dev)         | Decision |
+| ------ | --------------------------------------------------------- | ---------------------- | -------- |
+| v1.1   | Baseline prompt, schema fix (`const` → `enum`)             | 0.89 [0.88 – 0.90]     | –        |
+| v2     | Precise field definitions written from error analysis      | **0.93 [0.92 – 0.94]** | **kept** |
+| v3     | v2 plus three rules for errors that are wrong in all 3 runs | 0.92 [0.91 – 0.92]     | rejected |
 
-- **High precision:** in v2, 6 of the 7 unstable answers were wrong in at least one run. The seventh was a party name the model spelled `SP ZO.O` in one run and `SP ZO.0` in another; both count as correct.
-- **Moderate recall:** instability catches 6 of the 14 contract-fields with any error in v2. The other 8 are wrong **consistently** (same wrong answer 3 times): the suspected label errors, the internal contradiction, and systematic misreadings. Repeated runs can't see those.
-- **v3 looks the same:** 6 of its 7 unstable answers have an error, but only 6 of the 17 contract-fields with any error are unstable.
-- **Some "fixes" were luck:** v2's rule on conditional termination fixed the INTERSECT contract in the first run, but over 3 runs it is right only 1 time in 3. The rule "England, not English" is followed in 1 of 3 runs.
+What dev taught:
+- **A single run misleads.** A 0.96 → 0.89 "regression" in `effective_date` turned out to be one contract that flips between runs.
+- **Some instructions don't stick.** "England, not English" and the definition of "perpetual" are ignored in some or all runs, however they're worded.
+- **Prompt rules have side effects.** v3's rules changed answers on fields and contracts they don't mention.
+- **Some labels are wrong.** Suspected CUAD label errors are logged and kept in the score, never fixed.
 
-In production this gives a cheap triage rule that needs no gold labels: run twice, and send disagreements to a human. Consistent errors need a different signal, such as disagreement between two models.
-
-## Quote verification
-
-Every quote is checked against the contract text: whitespace, case and quote characters are normalized, then an exact match is tried, then a fuzzy match (`rapidfuzz` partial ratio ≥ 90). Each extracted value gets a status: `verified`, `near`, `not_found` (possible fabrication) or `no_quote` (value without evidence).
-
-**Result (v2, dev):** all **90 of 90** extracted values have a quote that appears in the contract. All 8 errors where the model returned a value had verified quotes, so the model found the right passage and misread it; it did not invent text.
-
-So quote verification is a necessary safety net but **not sufficient to catch errors** on this data. Interpretation errors need other signals that also work without gold labels: run-to-run consistency, disagreement between models, and cross-field checks (e.g. expiration before effective date).
-
-## Error analysis
-
-v1 → v2 fixed errors that came from **unclear field definitions**, not from the model misreading the text:
-
-- **A perpetual _license_ is not a perpetual _agreement_.** The model marked a contract perpetual because it granted a "perpetual and irrevocable license".
-- **Conditional vs. at-will termination.** A right to terminate only after failed price negotiations is not termination for convenience.
-- **Date patterns.** "Made and entered into this 1st day of October, 2008" and "dated effective October 3, 2018" were missed as agreement dates.
-
-The **12 field-level errors in the first v2 run** fall into these groups (the repeated runs above show which of them are stable):
-
-| Group                                    | Errors | Example                                                                                                                                                                         |
-| ---------------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Suspected CUAD label error               | 4      | "Either Party shall have the right to terminate this Agreement with notice" labeled as _no_ termination for convenience; arbitration venues labeled as governing law.          |
-| Explicit instruction followed only sometimes | 2  | "English law" returned as `English` in 2 of 3 runs, although the prompt says "England, not English".                                                                          |
-| Date arithmetic                          | 2      | "Eighteen (18) months" from a start date known only to the month is left empty.                                                                                                 |
-| Ambiguous definition                     | 2      | Ending a month-to-month renewal by notice counted as termination for convenience. CUAD itself labels this pattern _no_ in one dev contract and _yes_ in another.                 |
-| Contradiction inside the contract        | 1      | Body clause says Florida law; a summary table in the same contract says "Governing Law: State of New York". The model took the table; CUAD took the clause.                    |
-| Unstable across runs                     | 1      | Signing date vs. later start date for `effective_date`: three different answers in three runs.                                                                                 |
-
-The suspected label errors are kept in the score. The contradiction case shows a design point for production use: when a document contradicts itself, the system should flag it for human review instead of picking one value. Details and evidence for every case are in [`notes/error_analysis.md`](notes/error_analysis.md).
-
-## Prompt v3
-
-v3 targets only the v2 errors that are **wrong in all 3 runs** and are **not** suspected label errors. Unstable errors are left alone: a rule written for them can't be told apart from luck. v2 has 8 contract-fields with the same wrong answer in all 3 runs. 3 of them pass both checks and each get one general rule; the other 5 are left out. TomOnline is also wrong in all 3 runs, but with different answers, so it counts as unstable and is excluded too.
-
-| Contract-field (v2: correct 0 of 3)  | Decision | Reason |
-| ------------------------------------ | -------- | ------ |
-| IntlFastFood `governing_law`         | **rule** | The operative clause in the body wins over a summary table; a venue or arbitration place is not governing law. |
-| ON2 `expiration_date`                | **rule** | A duration with no named start counts from the effective or agreement date, even when only month and year are known ("April __, 2005" + 18 months → 2006-10). |
-| Cerence `effective_date`             | **rule** | If the only statement about effectiveness is "becomes effective when the counterparts are signed and delivered", effective_date is null, even if the contract is "dated as of" a date. No other dev contract has this wording. |
-| ATMOS `termination_for_convenience`  | skipped  | CUAD is inconsistent: FTE Networks has the same "month to month after the Initial Term until terminated by 30 days' notice" clause and is labeled _yes_. A rule would move the error from one contract to the other. |
-| WPPPLC `expiration_date`             | skipped  | v2 already includes almost the exact sentence as its example of "perpetual", and the model still says null in 3 of 3 runs. More wording would only copy the dev case into the prompt. |
-| TomOnline `expiration_date`          | excluded: unstable | Different wrong answers across runs; also a suspected label error (see notes). |
-| GLOBALTECH, Usio, SouthernStar       | skipped  | Suspected label errors. |
-
-The schema (`schema.py`) is unchanged, although its `governing_law` description ("US state or country name only") conflicts with the prompt's "list all, separated by '; '". The schema is sent with every prompt, so changing it would make v2 impossible to reproduce and would mix two changes into one comparison.
-
-The success criterion, set before the run: each targeted cell should move from 0 of 3 correct, and no cell that v2 gets right in 3 of 3 runs may get worse. **v3 fails both parts.** (Numbers below use the evaluation after the freeze fix, see [Roadmap](#roadmap).)
-
-**Targeted cells (correct runs out of 3, v2 → v3):**
-
-| Contract-field                 | v2 | v3 | What happened |
-| ------------------------------ | -- | -- | ------------- |
-| ON2 `expiration_date`          | 0  | 3  | Fixed: 2006-10 from "April __, 2005" + 18 months. |
-| Cerence `effective_date`       | 0  | 0  | Rule ignored: the model still copies the "dated as of" date in all 6 runs. |
-| IntlFastFood `governing_law`   | 0  | 0  | Rule ignored: the model still takes the summary table. |
-
-**Cells that got worse:**
-
-| Contract-field                         | v2 | v3 | What happened |
-| -------------------------------------- | -- | -- | ------------- |
-| SouthernStar `agreement_date`          | 3  | 0  | Takes the EDGAR page footer "Source: … SB-2/A, 12/2/2005" as the contract date. The quote exists in the text, so quote verification cannot catch it. |
-| Cerence `termination_for_convenience`  | 3  | 0  | Same quote as v2 ("may be terminated by Nuance at any time, in its sole discretion, prior to the Distribution"), now read as false. |
-| ArcGroup `expiration_date`             | 3  | 1  | Drops the day in 2 of 3 runs. This is plausibly a side effect of the ON2 example, which ends in "day null". |
-| INTERSECT `termination_for_convenience`| 1  | 0  | The conditional-termination error, unstable in v2, is now consistent. |
-| FTE / Usio `termination_for_convenience` | 3 | 2 | One run wrong each. |
-
-Two cells moved where the label itself is in doubt, so neither counts as a gain or a loss. IGENE `expiration_date` is now "perpetual" in 3 of 3 runs, which is the reading the notes argue for. ATMOS `termination_for_convenience` went from 0 to 2 of 3 while FTE went from 3 to 2 of 3, and CUAD labels that pair inconsistently.
-
-**Lessons:**
-- The text for `agreement_date` and `termination_for_convenience` is identical in v2 and v3, yet both fields shifted. Rules added for one field changed answers on other fields and other contracts, so a prompt change has to be judged on every cell, not only on the cells it targets.
-- Two of the three rules were ignored. Like "England, not English" in v2, some instructions don't stick with this model, whatever the wording.
-- Quote verification found the project's first `not_found`: in one run the model quoted the table as "State of New **Location:** York", text that does not appear in the contract. The value matches the table, so this is a corrupted quote, not invented evidence. Over 3 runs, 268 of 273 quotes are verified, 4 are near and 1 is not found (v2: 90 of 90).
-
-Writing more dev-specific rules (a v3.1) would deepen the dev overfitting, so v2 stays the prompt for the test-set score.
+Details for every version, the per-contract v3 analysis and all error evidence: [`notes/dev_iterations.md`](notes/dev_iterations.md) and [`notes/error_analysis.md`](notes/error_analysis.md).
 
 ## Project structure
 
@@ -260,7 +157,8 @@ notebooks/
   01_explore.ipynb       data exploration, gold labels, dev/test split
   02_inspect_runs.ipynb  side-by-side inspection and error analysis
 notes/
-  error_analysis.md      every analyzed error with evidence, and candidates for the next prompt
+  dev_iterations.md      prompt versions v1 → v3 on dev: scores, stability, error analysis, v3 experiment
+  error_analysis.md      every analyzed error with evidence
   results.md             run-by-run comparison tables
 ```
 
@@ -290,13 +188,13 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 
 ## Roadmap
 
-- [x] **Quote verification:** 90/90 quotes grounded; remaining errors are interpretation errors
-- [x] Investigate the `effective_date` drop in v2: a single contract that flips between runs
-- [x] Repeated runs (3×) per version: v2's gain is real, the `effective_date` drop was noise; instability flags errors with high precision, moderate recall
-- [x] Prompt v3 from the candidates in `notes/error_analysis.md`, only for errors that are stable across runs: tested 3×, no gain over v2 (1 of 3 targets fixed; two cells that v2 got right 3 of 3 times are now wrong 3 of 3 times); v2 remains the prompt
-- [x] **Freeze before test:** long country names now match ("Federal Republic of Germany" = "Germany"; long forms taken from labels outside the test split), so one v3 answer flips to correct and v1/v1.1/v2 scores are unchanged; 26 unit tests pin the matching rules (`uv run pytest`); paired bootstrap CIs over contracts in `compare_runs.py`
-- [x] Final score on the held-out test set (v2, 3 runs, 50 contracts): **micro F1 0.83 [95% CI 0.73 – 0.92]**; drop from dev concentrated in parties (one 45-party contract) and missed "perpetual"
-- [ ] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged. Note: the test errors have now been read closely, so a flag evaluated on test would be informed by it. Either design on dev and state that caveat, or measure on a fresh set (the 130 unused contracts)
+- [x] Schema-validated extraction with a quote for every value; field-level evaluation against CUAD
+- [x] Quote verification: every quote is checked against the contract text
+- [x] Repeated runs (3×) per prompt version; run disagreement measured as an error signal
+- [x] Prompt v2 (kept) and v3 (rejected by its pre-set criterion), see [`notes/dev_iterations.md`](notes/dev_iterations.md)
+- [x] Evaluation frozen before test: unit tests for the matching rules, bootstrap CIs over contracts
+- [x] **Final score on the held-out test set: micro F1 0.83 [95% CI 0.73 – 0.92]**
+- [ ] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged. The test errors have been read closely, so either design on dev and state that caveat, or measure on a fresh set (the 130 unused contracts)
 - [ ] (Optional) PDF path on the 20 dev contracts: text vs. sending the PDF to a multimodal model
 - [ ] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
 
