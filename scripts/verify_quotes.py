@@ -64,7 +64,7 @@ def main() -> None:
         print("\neval outcome by quote status:")
         print(pd.crosstab(df.status, df.outcome, margins=True).to_string())
 
-    suspicious = df[(df.status != "verified") | (df.value_in_quote == False)]  # noqa: E712
+    suspicious = df[(df.status != "verified") | (df.value_in_quote == False)]
     print(f"\n{len(suspicious)} suspicious values:")
     for _, r in suspicious.iterrows():
         print(f"[{r.status} {r.score:.0f}] {r.field:28} {r.doc_id[:45]}")

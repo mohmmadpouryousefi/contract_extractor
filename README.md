@@ -196,7 +196,7 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 - [x] **Final score on the held-out test set: micro F1 0.83 [95% CI 0.73 – 0.92]**
 - [ ] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged. The test errors have been read closely, so either design on dev and state that caveat, or measure on a fresh set (the 130 unused contracts)
 - [ ] (Optional) PDF path on the 20 dev contracts: text vs. sending the PDF to a multimodal model
-- [ ] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
+- [x] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
 
 ## License and attribution
 

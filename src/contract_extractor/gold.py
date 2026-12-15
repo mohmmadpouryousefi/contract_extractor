@@ -1,3 +1,4 @@
+import math
 import re
 
 DATE_RE = re.compile(r"^\s*(\[\]|\d{1,2})/(\[\]|\d{1,2})/(\d{2}|\d{4})\s*$")
@@ -64,7 +65,7 @@ def parse_parties(text: str) -> list[dict]:
 
 
 def is_empty(value) -> bool:
-    return value is None or (isinstance(value, float) and value != value) or str(value).strip() in ("", "[]")
+    return value is None or (isinstance(value, float) and math.isnan(value)) or str(value).strip() in ("", "[]")
 
 
 def gold_from_row(row) -> tuple[dict, list[str]]:
