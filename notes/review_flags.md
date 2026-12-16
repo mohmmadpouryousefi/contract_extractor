@@ -57,7 +57,7 @@ Unflagged errors: GLOBALTECH, SouthernStar parties and Usio (suspected label err
 
 Sanity check on v3 (dev): `quote` catches the corrupted IntlFastFood quote, and `metadata_quote` catches the SouthernStar EDGAR footer. On dev, `governing_law_places` finds no wrong places: IntlFastFood is the only contract where it finds two.
 
-**Flag rules frozen here** (42 unit tests in `tests/test_flags.py`). Next comes the test measurement, then optionally the fresh set.
+**Flag rules frozen here** (16 unit tests in `tests/test_flags.py`; 42 across both test files at 6063834). Next comes the test measurement, then optionally the fresh set.
 
 ## Result on test (secondary: rules frozen before scoring, but test errors had been read)
 

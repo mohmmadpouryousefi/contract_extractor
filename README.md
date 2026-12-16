@@ -149,12 +149,18 @@ src/contract_extractor/
   extract.py     Gemini call for a given prompt version
   evaluate.py    matching rules and TP/FP/FN scoring
   verify.py      quote normalization and matching against the contract text
+  flags.py       label-free review flags (disagreement, quote, cross-field and text checks)
+  pricing.py     token prices per 1M, for cost estimates (no script calls it at the moment)
 scripts/
   download_data.py
   run_extraction.py
   evaluate.py
   verify_quotes.py
   compare_runs.py      score spread and answer stability across repeated runs
+  flag_review.py       review flags vs. scored errors: fields flagged, errors caught
+tests/
+  test_evaluate.py     matching and scoring rules, canonical answers, bootstrap
+  test_flags.py        the six review-flag signals
 notebooks/
   01_explore.ipynb       data exploration, gold labels, dev/test split
   02_inspect_runs.ipynb  side-by-side inspection and error analysis
@@ -162,6 +168,7 @@ notes/
   dev_iterations.md      prompt versions v1 → v3 on dev: scores, stability, error analysis, v3 experiment
   error_analysis.md      every analyzed error with evidence
   results.md             run-by-run comparison tables
+  review_flags.md        review-flag protocol and results on dev, test and the fresh set
 ```
 
 ## How to run
@@ -170,7 +177,7 @@ The gold labels (`data/processed/gold.jsonl`) and every run's results (`data/run
 
 ```bash
 uv sync
-uv run pytest                       # unit tests for the matching and scoring rules
+uv run pytest                       # unit tests for the matching/scoring rules and the review flags
 uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
 uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-3.5-flash-lite__v2 --split dev
 ```
@@ -180,6 +187,7 @@ Quote verification and new extractions need the raw contract text:
 ```bash
 uv run python scripts/download_data.py   # raw CUAD text, not committed
 uv run python scripts/verify_quotes.py --run gemini-3.5-flash-lite__v2 --split dev
+uv run python scripts/flag_review.py --base gemini-3.5-flash-lite__v2 --split unused   # needs the __r2, __r3 repeats
 
 echo "GEMINI_API_KEY=..." > .env
 # optional: re-run notebooks/01_explore.ipynb to rebuild gold.jsonl
@@ -196,7 +204,7 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 - [x] Prompt v2 (kept) and v3 (rejected by its pre-set criterion), see [`notes/dev_iterations.md`](notes/dev_iterations.md)
 - [x] Evaluation frozen before test: unit tests for the matching rules, bootstrap CIs over contracts
 - [x] **Final score on the held-out test set: micro F1 0.83 [95% CI 0.73 – 0.92]**
-- [x] Flag fields for human review using signals that need no labels (run disagreement, quote checks, cross-field checks, metadata quotes, internal contradictions); measure errors caught vs. fields flagged. The test errors have been read closely, so either design on dev and state that caveat, or measure on a fresh set (the 130 unused contracts)
+- [x] Review flags without labels: six signals (run disagreement, quote checks, date order, metadata quotes, governing-law conflicts, missing term), frozen before scoring. On the 130 fresh contracts they flag 7% of fields and catch 15% of errors (precision 0.37), about 2× random; test, whose errors had already been read, suggested 30%. See [`notes/review_flags.md`](notes/review_flags.md)
 - [ ] (Optional) PDF path on the 20 dev contracts: text vs. sending the PDF to a multimodal model
 - [x] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
 
