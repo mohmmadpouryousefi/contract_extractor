@@ -58,3 +58,26 @@ Unflagged errors: GLOBALTECH, SouthernStar parties and Usio (suspected label err
 Sanity check on v3 (dev): `quote` catches the corrupted IntlFastFood quote, and `metadata_quote` catches the SouthernStar EDGAR footer. On dev, `governing_law_places` finds no wrong places: IntlFastFood is the only contract where it finds two.
 
 **Flag rules frozen here** (42 unit tests in `tests/test_flags.py`). Next comes the test measurement, then optionally the fresh set.
+
+## Result on test (secondary: rules frozen before scoring, but test errors had been read)
+
+v2, 50 contracts, 296 contract-fields, 46 errors in run 1. Rules as committed in 6063834, unchanged.
+
+| Signal (alone)                 | Flagged | Errors caught | Precision |
+| ------------------------------ | ------- | ------------- | --------- |
+| disagreement (runs 1–3)        | 17      | 12            | 0.71      |
+| disagreement (runs 1–2 only)   | 12      | 10            | 0.83      |
+| quote                          | 8       | 2             | 0.25      |
+| date_order                     | 0       | 0             | –         |
+| metadata_quote                 | 0       | 0             | –         |
+| law_conflict                   | 4       | 0             | 0.00      |
+| null_term                      | 1       | 1             | 1.00      |
+| **all signals**                | **28 (9% of fields)** | **14 of 46 (30%)** | **0.50** |
+
+Random flags at a 9% rate would catch about 9% of errors, so the flags are about 3× better than random. Still, 70% of errors pass unflagged.
+
+- **Disagreement carries the result.** 12 of the 14 caught errors are flagged by it alone. With only 2 runs it is cheaper and more precise (0.83) and still catches 10.
+- **`null_term` generalized poorly:** 1 catch, while 8 test errors are missed "perpetual". Those contracts' wording doesn't match the dev-derived patterns.
+- **`law_conflict` produced 4 false alarms and no catches.** These are parser gaps, not conflicts: "People's Republic of China" is cut to "people s republic", "laws of this Agreement" is read as a place, and "laws of Canada" next to "Province of Ontario" is counted as a separate place. Known detector bugs, left unfixed so the fresh set measures the committed rules.
+- **`quote`:** 8 flags, 2 errors. Most flags are "near" quotes on correct answers (abridged or slightly reformatted text).
+- **Unflagged errors are mostly consistent misreadings:** missed "perpetual" (8), termination for convenience (6: five predicted true where CUAD says no, one missed), short names or extra and missing parties, plus the known label issues (two-digit years, parsing artifacts).
