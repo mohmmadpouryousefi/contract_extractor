@@ -133,6 +133,40 @@ Random flags at a 7% rate would catch about 7% of errors, so the flags are about
 
 (flagged / errors caught / precision). Recall (15% for all signals, 23 of 140 error cells for instability) doesn't change.
 
-**A second, different mismatch, not fixed:** in parties, `canonical()` compares exact normalized names, while scoring accepts a match at similarity ≥ 0.9 to the gold name. Runs that spell a party slightly differently therefore count as disagreeing even when every run scores the same. This happens in 3 cells, all correct in every run: IntlFastFood on dev ("sp zo o" vs. "sp zo 0", also in v1.1 and v3) and XLI ("RMF Empire" vs. "RMF Empire dba West Coast Customs") and Ritter ("Qualigen" vs. "Qualigen and its Affiliates") on the fresh set. Unlike the false/null case, these are genuinely different strings that the matcher only equates by comparing each to gold, so `canonical()` can't reproduce it without gold. Without these two fresh-set cells as well, instability would be 23 of 23 wrong in ≥ 1 run, the same 100% as test.
+**A second, different mismatch** (fixed afterwards in ce3df35; see the correction below): in parties, `canonical()` compares exact normalized names, while scoring accepts a match at similarity ≥ 0.9 to the gold name. Runs that spell a party slightly differently therefore count as disagreeing even when every run scores the same. This happens in 3 cells, all correct in every run: IntlFastFood on dev ("sp zo o" vs. "sp zo 0", also in v1.1 and v3) and XLI ("RMF Empire" vs. "RMF Empire dba West Coast Customs") and Ritter ("Qualigen" vs. "Qualigen and its Affiliates") on the fresh set. Unlike the false/null case, these are genuinely different strings that the matcher only equates by comparing each to gold, so `canonical()` can't reproduce it without gold. Without these two fresh-set cells as well, instability would be 23 of 23 wrong in ≥ 1 run, the same 100% as test.
 
 **What changes in the reading:** the claim that disagreement is "less precise on the fresh set" in the sense of *any run wrong* was an artifact; changed answers are still almost always wrong somewhere. What holds is lower precision on the *shipped* answer (0.38–0.40 vs. 0.71 on test, because a single other run often strays while run 1 is right) and lower recall (16% vs. 33%).
+
+## Correction: pairwise run-to-run comparison (ce3df35)
+
+**What changed.** Stability and the `disagreement` flag now compare every pair of runs with `same_answer()`, which reuses the scorer's own matching: `score_parties` (similarity ≥ 0.9) for parties, false = null for termination for convenience, `canonical()` for the rest. Every pair, because the party match isn't transitive: "FTE Networks Inc" ~ "FRE Networks Inc" (0.917) and "FRE Networks Inc" ~ "FRE Network Corp" (0.95), but the first and last reach only 0.870. Placeholder names ("[●]", "[ * * * ]") normalize to nothing and match nothing in `score_parties`, not even themselves, so `same_answer` compares their count; a first draft without this called ABILITYINC (test) and NUVEEN (fresh) unstable although all three runs were identical. This supersedes the false/null-only sensitivity check above.
+
+**Scoring is untouched, so every F1 score is unchanged.** The frozen numbers stay the record (`stability_<split>.csv`, `review_flags_<split>.csv`); the corrected ones are in `stability_<split>_fixed.csv` and `review_flags_<split>_fixed.csv`.
+
+| Stability: unstable cells, with an error in ≥ 1 run, wrong-run rate stable / unstable | Frozen | Corrected |
+| ---------------------------------- | ------ | --------- |
+| v1.1 dev                           | 9, 8 of 9, 13% / 48% | 8, 8 of 8, 13% / 54% |
+| v2 dev                             | 7, 6 of 7, 7% / 57%  | 6, 6 of 6, 7% / 67%  |
+| v3 dev                             | 7, 6 of 7, 10% / 38% | 6, 6 of 6, 10% / 44% |
+| v2 test                            | 17, 17 of 17, 12% / 57% | unchanged |
+| v2 fresh                           | 26, 23 of 26, 16% / 46% | 23, 23 of 23, 16% / 52% |
+
+Recall of instability (unstable error cells / error cells) doesn't change: dev v2 6 of 14, test 17 of 51, fresh 23 of 140.
+
+| Review flags, v2 (flagged / errors caught / precision) | Frozen | Corrected |
+| ------------------------------------------------------ | ------ | --------- |
+| dev: disagreement (runs 1–3)                           | 7 / 4 / 0.57  | 6 / 4 / 0.67 |
+| dev: disagreement (runs 1–2)                           | 4 / 2 / 0.50  | 3 / 2 / 0.67 |
+| dev: all signals                                       | 10 / 7 / 0.70 | 9 / 7 / 0.78 |
+| test: all rows                                         | as reported   | unchanged    |
+| fresh: disagreement (runs 1–3)                         | 26 / 10 / 0.38 | 23 / 10 / 0.43 |
+| fresh: disagreement (runs 1–2)                         | 18 / 7 / 0.39  | 16 / 6 / 0.38  |
+| fresh: all signals                                     | 52 / 19 / 0.37 | 49 / 19 / 0.39 |
+
+**Cells that changed** (all were stable under one rule and unstable under the other; none changed its score):
+
+- IntlFastFood parties, dev, in v1.1, v2 and v3: "sp zo o" vs. "sp zo 0". Correct in every run; no longer unstable.
+- Fresh set: XLI and Ritter parties ("RMF Empire" vs. "… dba West Coast Customs", "Qualigen" vs. "… and its Affiliates") and Cardlytics termination ([null, false, false]). Correct in every run; no longer unstable.
+- Freecook parties, fresh set, runs 1–2 only: the two spellings match, so the two-run flag no longer fires there. Run 3 differs, so the three-run flag still does. This costs the two-run flag one caught error (7 → 6).
+
+**Reading.** Changed answers are wrong in at least one run in every case, on dev, test and the fresh set (100%). The fresh-set "88%" came from the comparison, not the model. On the shipped answer, the fresh set stays clearly weaker than test (precision 0.43 vs. 0.71, recall 16% vs. 33%), and the flags overall still catch 15% of errors at a 6% review rate.
