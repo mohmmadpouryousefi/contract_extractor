@@ -3,6 +3,7 @@
 import json
 import re
 from difflib import SequenceMatcher
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -220,10 +221,9 @@ def bootstrap_micro_f1(versions: list[pd.DataFrame], n: int = 2000, seed: int = 
 
 
 def canonical(field: str, value) -> str:
-    """A comparable form of a predicted value, to check whether two runs gave the same answer.
-    Must agree with the matching rules: False and None are the same answer for termination_for_convenience,
-    because score_field maps both to "not present". (Until the fix after the fresh-set result, False and
-    None were kept apart here; see notes/review_flags.md.)"""
+    """A normalized, printable form of a predicted value. For run-to-run comparison use same_answer()/stable():
+    party names match by similarity >= 0.9, which no canonical string can express.
+    False and None are the same answer for termination_for_convenience, as in score_field."""
     if value in (None, [], False):
         return "null"
     if field == "parties":
@@ -231,3 +231,27 @@ def canonical(field: str, value) -> str:
     if field == "governing_law":
         return json.dumps(sorted(law_places(value)))
     return json.dumps(value, sort_keys=True)
+
+
+def same_answer(field: str, a, b) -> bool:
+    """True if the scorer's matching rules treat two predicted answers as the same.
+    Parties reuse score_parties itself, so the two rules can't drift apart."""
+    if field == "parties":
+        # Names that normalize to nothing ("[●]", "[ * * * ]") never match anything in score_parties, not even
+        # themselves; the scorer counts each as one unmatched party. So compare how many there are, and match
+        # the rest with score_parties.
+        a, b = a or [], b or []
+        named_a = [p for p in a if norm_name(p["name"])]
+        named_b = [p for p in b if norm_name(p["name"])]
+        if len(a) - len(named_a) != len(b) - len(named_b):
+            return False
+        return score_parties(named_a, named_b)["tp"] == len(named_a) == len(named_b)
+    if field == "termination_for_convenience":
+        return bool(a) == bool(b)  # scoring treats null and false alike
+    return canonical(field, a) == canonical(field, b)
+
+
+def stable(field: str, values: list) -> bool:
+    """True if every pair of runs gives the same answer. Every pair, not "each run vs. run 1": the party match
+    is not transitive (A~B and A~C don't imply B~C)."""
+    return all(same_answer(field, a, b) for a, b in combinations(values, 2))

@@ -16,6 +16,7 @@ from contract_extractor.evaluate import (
     canonical,
     evaluate_run,
     load_gold,
+    stable,
     summarize,
 )
 
@@ -56,14 +57,16 @@ def analyse(base: str, records: list[dict], split: str) -> dict:
     all_rows = pd.concat(per_run)
     all_rows["answer"] = [canonical(f, json.loads(p)) for f, p in zip(all_rows.field, all_rows.pred)]
     all_rows["correct"] = all_rows.outcome == "correct"
+    all_rows["value"] = [json.loads(p) for p in all_rows.pred]
     cells = all_rows.groupby(["doc_id", "field"]).agg(
-        n_answers=("answer", "nunique"),
         n_correct=("correct", "sum"),
         answers=("answer", list),
+        values=("value", list),
         gold=("gold", "first"),
     ).reset_index()
     n = len(dirs)
-    cells["stable"] = cells.n_answers == 1
+    # pairwise with the scorer's own matching, not "number of distinct strings" (party matching isn't transitive)
+    cells["stable"] = [stable(f, v) for f, v in zip(cells.field, cells["values"])]
     cells["pattern"] = cells.n_correct.map(
         lambda k: "always correct" if k == n else ("always wrong" if k == 0 else "sometimes wrong"))
 
@@ -83,8 +86,9 @@ def analyse(base: str, records: list[dict], split: str) -> dict:
         for i, a in enumerate(c.answers, 1):
             print(f"      run {i}   = {a[:100]}")
 
-    out = RUNS / base / f"stability_{split}.csv"
-    cells.drop(columns=["answers"]).to_csv(out, index=False)
+    # "_fixed": pairwise stability (after 6063834). The committed stability_<split>.csv files are the frozen record.
+    out = RUNS / base / f"stability_{split}_fixed.csv"
+    cells.drop(columns=["answers", "values"]).to_csv(out, index=False)
     print(f"\nstability per contract-field -> {out}")
     result["cells"] = cells
     return result

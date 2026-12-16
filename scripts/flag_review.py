@@ -97,7 +97,8 @@ def main() -> None:
 
     cells["any_flag"] = any_flag
     cells["error"] = error
-    out = RUNS / args.base / f"review_flags_{args.split}.csv"
+    # "_fixed": pairwise disagreement (after 6063834). The committed review_flags_<split>.csv are the frozen record.
+    out = RUNS / args.base / f"review_flags_{args.split}_fixed.csv"
     cells.to_csv(out, index=False)
     print(f"\nper contract-field flags -> {out}")
 

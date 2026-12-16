@@ -9,8 +9,10 @@ from contract_extractor.evaluate import (
     dates_match,
     law_places,
     norm_name,
+    same_answer,
     score_field,
     score_parties,
+    stable,
     values_match,
 )
 
@@ -114,6 +116,45 @@ def test_canonical_termination_false_is_null():
             score_field("termination_for_convenience", gold, None)
     assert canonical("termination_for_convenience", False) == canonical("termination_for_convenience", None)
     assert canonical("termination_for_convenience", True) != canonical("termination_for_convenience", None)
+
+
+
+# ---------- run-to-run comparison: same_answer / stable must follow the scoring rules ----------
+
+def test_party_typo_is_the_same_answer():
+    a, b = [{"name": "FTE Networks"}], [{"name": "FRE Networks"}]
+    assert score_parties(a, b)["tp"] == 1  # the scorer matches them ...
+    assert same_answer("parties", a, b)  # ... so they are one answer
+    assert stable("parties", [a, b, a])
+
+
+def test_termination_false_and_null_are_the_same_answer():
+    assert stable("termination_for_convenience", [False, None])
+    assert not stable("termination_for_convenience", [True, None])
+
+
+def test_non_transitive_party_matches_are_unstable():
+    # 0.917 and 0.95 match, but the first and last only reach 0.870
+    runs = [[{"name": "FTE Networks Inc"}], [{"name": "FRE Networks Inc"}], [{"name": "FRE Network Corp"}]]
+    assert same_answer("parties", runs[0], runs[1])
+    assert same_answer("parties", runs[1], runs[2])
+    assert not same_answer("parties", runs[0], runs[2])
+    assert not stable("parties", runs)
+
+
+def test_placeholder_party_names_are_the_same_answer():
+    # "[●]" normalizes to "" and matches nothing in score_parties, not even itself; identical answers must still agree
+    a = [{"name": "Nuveen Fund Advisors, LLC"}, {"name": "[●]"}]
+    assert same_answer("parties", a, a)
+    assert same_answer("parties", a, [{"name": "Nuveen Fund Advisors"}, {"name": "[ * * * ]"}])  # both unmatched
+    assert not same_answer("parties", a, [{"name": "Nuveen Fund Advisors, LLC"}])
+
+
+def test_stable_compares_every_pair_not_just_run_1():
+    # runs 2 and 3 each match run 1 but not each other
+    runs = [[{"name": "FRE Networks Inc"}], [{"name": "FTE Networks Inc"}], [{"name": "FRE Network Corp"}]]
+    assert same_answer("parties", runs[0], runs[1]) and same_answer("parties", runs[0], runs[2])
+    assert not stable("parties", runs)
 
 
 # ---------- bootstrap ----------

@@ -6,7 +6,7 @@ Each signal and the dev case that motivated it are documented in notes/review_fl
 
 import re
 
-from contract_extractor.evaluate import canonical, law_places
+from contract_extractor.evaluate import law_places, stable
 from contract_extractor.verify import check_quote, value_in_quote
 
 SIGNALS = ["disagreement", "quote", "date_order", "metadata_quote", "law_conflict", "null_term"]
@@ -20,8 +20,8 @@ def claimed(value) -> bool:
 # ---------- 1. disagreement between runs ----------
 
 def disagreement(field: str, values: list) -> bool:
-    """True if the runs give different answers after the scoring normalization."""
-    return len({canonical(field, v) for v in values}) > 1
+    """True if some pair of runs gives answers the scoring rules tell apart."""
+    return not stable(field, values)
 
 
 # ---------- 2. quote does not support the value ----------
