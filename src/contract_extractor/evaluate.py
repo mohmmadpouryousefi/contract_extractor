@@ -220,8 +220,11 @@ def bootstrap_micro_f1(versions: list[pd.DataFrame], n: int = 2000, seed: int = 
 
 
 def canonical(field: str, value) -> str:
-    """A comparable form of a predicted value, to check whether two runs gave the same answer."""
-    if value in (None, [], False) and field != "termination_for_convenience":
+    """A comparable form of a predicted value, to check whether two runs gave the same answer.
+    Must agree with the matching rules: False and None are the same answer for termination_for_convenience,
+    because score_field maps both to "not present". (Until the fix after the fresh-set result, False and
+    None were kept apart here; see notes/review_flags.md.)"""
+    if value in (None, [], False):
         return "null"
     if field == "parties":
         return json.dumps(sorted(norm_name(p["name"]) for p in value))

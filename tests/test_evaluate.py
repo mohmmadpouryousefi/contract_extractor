@@ -107,6 +107,15 @@ def test_canonical_agrees_with_matching(a, b):
     assert canonical("governing_law", a) == canonical("governing_law", b)
 
 
+def test_canonical_termination_false_is_null():
+    # score_field treats False and None as the same answer for every gold value, so canonical() must too
+    for gold in (True, False, None):
+        assert score_field("termination_for_convenience", gold, False) == \
+            score_field("termination_for_convenience", gold, None)
+    assert canonical("termination_for_convenience", False) == canonical("termination_for_convenience", None)
+    assert canonical("termination_for_convenience", True) != canonical("termination_for_convenience", None)
+
+
 # ---------- bootstrap ----------
 
 def rows_for(outcomes: dict[str, tuple[int, int, int]]) -> pd.DataFrame:

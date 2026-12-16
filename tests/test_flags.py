@@ -28,6 +28,8 @@ def test_disagreement_uses_scoring_normalization():
     assert not disagreement("governing_law", ["England and Wales", "England, United Kingdom; Wales, United Kingdom"])
     assert disagreement("governing_law", ["England", "English", "England"])
     assert not disagreement("termination_for_convenience", [True, True, True])
+    assert not disagreement("termination_for_convenience", [False, None, False])  # same score every run
+    assert disagreement("termination_for_convenience", [True, None, True])
 
 
 # ---------- quote ----------
