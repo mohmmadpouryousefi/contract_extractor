@@ -1,8 +1,53 @@
 # Contract Extractor
 
-Extracts structured fields from commercial contracts with an LLM, validates the output against a typed schema, and measures accuracy field by field against expert labels (CUAD, 50 held-out contracts).
+[![CI](https://github.com/mohmmadpouryousefi/contract_extractor/actions/workflows/ci.yml/badge.svg)](https://github.com/mohmmadpouryousefi/contract_extractor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## Results at a glance
+Turns a commercial contract into validated JSON (parties, key dates, governing law, termination rights), backs every value with a quote from the contract (96% verbatim on the test set), and measures accuracy against expert legal labels.
+
+| Held-out accuracy | Cost | Speed |
+| :---: | :---: | :---: |
+| **F1 0.83** on 50 unseen contracts | **≈ $0.005** per contract | **1.9 s** per contract |
+
+<sub>`gemini-3.5-flash-lite`, final prompt (v2); evaluation frozen before the test run; 95% CI 0.73 – 0.92. Cost at list prices checked 2026-12-11; speed is the median latency.</sub>
+
+**Example output** (a real test-set contract, all six fields correct against the expert labels; abridged to four fields, one quote shortened):
+
+```json
+{
+  "parties": {
+    "value": [
+      {"name": "JingWei HengTong Technology (ShenZhen) Co., Ltd.", "alias": null},
+      {"name": "ShenZhen JingWei Communication Co., Ltd.", "alias": null}
+    ],
+    "quote": "This Intellectual Property Agreement ... between the following two parties: Party A: JingWei HengTong Technology (ShenZhen) Co., Ltd. ..."
+  },
+  "expiration_date": {
+    "value": {"year": 2012, "month": 2, "day": 8},
+    "quote": "The term of this Agreement is five (5) years unless the early termination in accordance with this Agreement."
+  },
+  "governing_law": {
+    "value": "PRC",
+    "quote": "The validity, implementation and interpretation of this Agreement shall be governed by the laws of PRC."
+  },
+  "termination_for_convenience": {
+    "value": true,
+    "quote": "During the term of this Agreement, Party A may terminate this Agreement at any time with a written notice to Party B 30 days before such termination."
+  }
+}
+```
+
+The expiration date isn't written in the contract: the model computed it from the agreement date (February 8, 2007) and the five-year term, and the quote shows where the term comes from.
+
+**Try it on one contract** (needs a [Gemini API key](https://aistudio.google.com/apikey)):
+
+```bash
+uv sync
+echo "GEMINI_API_KEY=..." > .env
+uv run python scripts/extract_one.py path/to/contract.txt > result.json
+```
+
+## Results in detail
 
 - **Held-out test: micro F1 0.83 (95% CI 0.73 – 0.92)** on 50 contracts, 3 runs, with `gemini-3.5-flash-lite` and the final prompt (v2). The evaluation was frozen and committed before the run. Cost is about $0.23 per 50 contracts, at 1.9 s per contract (median).
 - **Dev → test drop (0.93 → 0.83) has two specific causes.** In one 45-party contract the model gave short names instead of legal names (parties 0.98 → 0.76), and contracts with no end date were returned as null instead of "perpetual" (expiration 0.81 → 0.64). The other four fields stayed within a few points or improved.
@@ -155,6 +200,7 @@ src/contract_extractor/
   pricing.py     token prices per 1M, for cost estimates (no script calls it at the moment)
 scripts/
   download_data.py
+  extract_one.py       one contract -> JSON on stdout
   run_extraction.py
   evaluate.py
   verify_quotes.py
@@ -184,7 +230,7 @@ uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
 uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-3.5-flash-lite__v2 --split dev
 ```
 
-Quote verification and new extractions need the raw contract text:
+Quote verification, the review flags and new extractions need the raw contract text:
 
 ```bash
 uv run python scripts/download_data.py   # raw CUAD text, not committed
@@ -192,6 +238,7 @@ uv run python scripts/verify_quotes.py --run gemini-3.5-flash-lite__v2 --split d
 uv run python scripts/flag_review.py --base gemini-3.5-flash-lite__v2 --split unused   # needs the __r2, __r3 repeats
 
 echo "GEMINI_API_KEY=..." > .env
+uv run python scripts/extract_one.py "data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/<file>.txt"   # one contract
 # optional: re-run notebooks/01_explore.ipynb to rebuild gold.jsonl
 uv run python scripts/run_extraction.py --model gemini-3.5-flash-lite --prompt v2 --split dev --repeat 3
 uv run python scripts/evaluate.py --run gemini-3.5-flash-lite__v2 --split dev
@@ -212,4 +259,4 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 
 ## License and attribution
 
-CUAD is © The Atticus Project, licensed under CC BY 4.0. Hendrycks et al., _CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review_, NeurIPS 2021.
+The code is MIT-licensed ([LICENSE](LICENSE)). The data is not covered by it: CUAD is © The Atticus Project, licensed under CC BY 4.0. Hendrycks et al., _CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review_, NeurIPS 2021.
