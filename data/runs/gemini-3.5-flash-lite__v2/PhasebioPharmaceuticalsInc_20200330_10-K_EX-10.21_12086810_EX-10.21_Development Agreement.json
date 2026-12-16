@@ -1,0 +1,55 @@
+{
+  "doc_id": "PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "PhaseBio Pharmaceuticals Inc.",
+          "alias": "PB"
+        },
+        {
+          "name": "SFJ Pharmaceuticals X, Ltd.",
+          "alias": "SFJ"
+        }
+      ],
+      "quote": "This Co-Development Agreement (\"Agreement\"), made effective as of January 9, 2020 (the \"Effective Date\"), is by and between PhaseBio Pharmaceuticals Inc., a Delaware corporation, with a principal place of business at 1 Great Valley Parkway, Suite 30, Malvern, Pennsylvania 19355, USA (\"PB\"), and SFJ Pharmaceuticals X, Ltd. (\"SFJ\"), an SFJ Pharmaceuticals Group company and corporation organized and existing under the laws of the Cayman Islands, having its principal place of business at SIX, 2nd Floor, Cricket Square PO Box 2681, Grand Cayman, KY1-1111 Cayman Islands (each, a \"Party\" and collectively, the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 9
+      },
+      "quote": "This Co-Development Agreement (\"Agreement\"), made effective as of January 9, 2020 (the \"Effective Date\"), is by and between PhaseBio Pharmaceuticals Inc., a Delaware corporation, with a principal place of business at 1 Great Valley Parkway, Suite 30, Malvern, Pennsylvania 19355, USA (\"PB\"), and SFJ Pharmaceuticals X, Ltd. (\"SFJ\"), an SFJ Pharmaceuticals Group company and corporation organized and existing under the laws of the Cayman Islands, having its principal place of business at SIX, 2nd Floor, Cricket Square PO Box 2681, Grand Cayman, KY1-1111 Cayman Islands (each, a \"Party\" and collectively, the \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 9
+      },
+      "quote": "This Co-Development Agreement (\"Agreement\"), made effective as of January 9, 2020 (the \"Effective Date\"), is by and between PhaseBio Pharmaceuticals Inc., a Delaware corporation, with a principal place of business at 1 Great Valley Parkway, Suite 30, Malvern, Pennsylvania 19355, USA (\"PB\"), and SFJ Pharmaceuticals X, Ltd. (\"SFJ\"), an SFJ Pharmaceuticals Group company and corporation organized and existing under the laws of the Cayman Islands, having its principal place of business at SIX, 2nd Floor, Cricket Square PO Box 2681, Grand Cayman, KY1-1111 Cayman Islands (each, a \"Party\" and collectively, the \"Parties\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "The construction and validity of this Agreement and the provisions hereof, and the rights and obligations of the Parties hereunder, will be governed by the internal laws of the State of Delaware, USA, and, to the extent applicable to Patents and Trademarks, the applicable federal laws of the USA, in each instance without regard to conflict of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.18,
+    "input_tokens": 64557,
+    "output_tokens": 813,
+    "thinking_tokens": 0
+  }
+}

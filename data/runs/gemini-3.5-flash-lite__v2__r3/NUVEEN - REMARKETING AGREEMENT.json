@@ -1,0 +1,51 @@
+{
+  "doc_id": "NUVEEN - REMARKETING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Nuveen AMT-Free Municipal Credit Income Fund",
+          "alias": "the Fund"
+        },
+        {
+          "name": "Nuveen Fund Advisors, LLC",
+          "alias": "the Investment Adviser"
+        },
+        {
+          "name": "[●]",
+          "alias": "the Remarketing Agent"
+        }
+      ],
+      "quote": "This REMARKETING AGREEMENT, dated as of [●] (this \"Agreement\"), by and among Nuveen AMT-Free Municipal Credit Income Fund, a closed-end investment company organized as a Massachusetts business trust (the \"Fund\"), Nuveen Fund Advisors, LLC, a registered investment adviser and wholly-owned subsidiary of Nuveen Investments, Inc. (the \"Investment Adviser\"), and [●] (the \"Remarketing Agent\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York; Massachusetts",
+      "quote": "This Agreement shall be construed in accordance with and governed by the laws of the State of New York, except Section 25 below, which shall be construed in accordance with and governed by the laws of the Commonwealth of Massachusetts, in each case without regard to conflict of laws principles that would require the application of the laws of another jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The Remarketing Agent may resign and be discharged from its duties and obligations hereunder with respect to the VRRM-MFP Shares by giving 90 days' prior written notice to the Fund and the Calculation and Paying Agent."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.88,
+    "input_tokens": 15753,
+    "output_tokens": 447,
+    "thinking_tokens": 0
+  }
+}

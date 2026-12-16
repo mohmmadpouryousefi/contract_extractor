@@ -1,0 +1,59 @@
+{
+  "doc_id": "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Yaskawa Electric Corporation",
+          "alias": "YEC"
+        },
+        {
+          "name": "Argo Medical Technologies Ltd.",
+          "alias": "ARGO"
+        }
+      ],
+      "quote": "This Strategic Alliance Agreement is entered into as of September 24, 2013 (the \"Effective Date\") by and between Yaskawa Electric Corporation, a limited company duly organized and existing under the law of Japan, having its address at 2-1 Kurosakishiroishi, Yahatanishi-ku, Kitakyushu, Fukuoka, 806-0004, Japan. (Business Identity Code 2908-01-010767, hereinafter referred to as \"YEC\") and Argo Medical Technologies Ltd., a private company duly organized and existing under the law of Israel, having its address at Kokhav Yokneam Building, P.O. Box 161, Yokneam Ilit 20692, Israel (Business Identity Code 51-312137-6, hereinafter referred to as \"ARGO\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2013,
+        "month": 9,
+        "day": 24
+      },
+      "quote": "This Strategic Alliance Agreement is entered into as of September 24, 2013 (the \"Effective Date\") by and between Yaskawa Electric Corporation, a limited company duly organized and existing under the law of Japan, having its address at 2-1 Kurosakishiroishi, Yahatanishi-ku, Kitakyushu, Fukuoka, 806-0004, Japan."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2013,
+        "month": 9,
+        "day": 24
+      },
+      "quote": "This Strategic Alliance Agreement is entered into as of September 24, 2013 (the \"Effective Date\") by and between Yaskawa Electric Corporation, a limited company duly organized and existing under the law of Japan, having its address at 2-1 Kurosakishiroishi, Yahatanishi-ku, Kitakyushu, Fukuoka, 806-0004, Japan."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2023,
+        "month": 9,
+        "day": 24
+      },
+      "quote": "Unless sooner terminated in accordance with the provisions hereof, the initial term of this Agreement (\"Initial Term\") will be ten (10) years from the Effective Date, provided that at any time following the 7th anniversary of such date, either party may terminate such strategic alliance upon not less than 60 days' prior written notice to the other party."
+    },
+    "governing_law": {
+      "value": "Israel",
+      "quote": "This agreement will be governed by and must be construed in accordance with the laws of the State of Israel."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Unless sooner terminated in accordance with the provisions hereof, the initial term of this Agreement (\"Initial Term\") will be ten (10) years from the Effective Date, provided that at any time following the 7th anniversary of such date, either party may terminate such strategic alliance upon not less than 60 days' prior written notice to the other party."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.57,
+    "input_tokens": 3841,
+    "output_tokens": 824,
+    "thinking_tokens": 0
+  }
+}

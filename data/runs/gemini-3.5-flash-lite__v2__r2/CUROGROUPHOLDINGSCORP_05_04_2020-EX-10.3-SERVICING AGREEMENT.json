@@ -1,0 +1,55 @@
+{
+  "doc_id": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "CURO RECEIVABLES FINANCE II, LLC",
+          "alias": "Owner"
+        },
+        {
+          "name": "CURO MANAGEMENT, LLC",
+          "alias": "Servicer"
+        }
+      ],
+      "quote": "This SERVICING AGREEMENT (this \"Agreement\") is entered into as of April 8, 2020, by and between CURO RECEIVABLES FINANCE II, LLC, a Delaware limited liability company (the \"Owner\"), and CURO MANAGEMENT, LLC, a Delaware limited liability company, as servicer (the \"Servicer\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 4,
+        "day": 8
+      },
+      "quote": "Dated as of April 8, 2020"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 4,
+        "day": 8
+      },
+      "quote": "This SERVICING AGREEMENT (this \"Agreement\") is entered into as of April 8, 2020, by and between CURO RECEIVABLES FINANCE II, LLC, a Delaware limited liability company (the \"Owner\"), and CURO MANAGEMENT, LLC, a Delaware limited liability company, as servicer (the \"Servicer\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "THIS AGREEMENT SHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK, WITHOUT REFERENCE TO ITS CONFLICT OF LAW PROVISIONS (OTHER THAN SECTION 5-1401 OF THE GENERAL OBLIGATIONS LAW), AND THE OBLIGATIONS, RIGHTS AND REMEDIES OF THE PARTIES HEREUNDER SHALL BE DETERMINED IN ACCORDANCE WITH SUCH LAWS."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Subject to Section 7(d), the Servicer may resign its duties hereunder by providing the Owner with at least 60 days' prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.68,
+    "input_tokens": 8137,
+    "output_tokens": 548,
+    "thinking_tokens": 0
+  }
+}

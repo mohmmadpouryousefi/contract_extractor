@@ -1,0 +1,55 @@
+{
+  "doc_id": "SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "D2 Technologies, Inc.",
+          "alias": "D2"
+        },
+        {
+          "name": "Summa Four Inc.",
+          "alias": "LICENSEE"
+        }
+      ],
+      "quote": "This Software license and maintenance agreement (\"Agreement\") is entered into effective as of August 4, 1997 (the \"Effective Date\") by and between D2 Technologies, Inc., a California corporation with offices at 104 West Anapamu Street, Santa Barbara, CA 93101 (\"D2\"), and Summa Four Inc., a Delaware corporation with offices at 25 Sundial Avenue, Manchester, New Hampshire 03103-7251 (\"LICENSEE\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1997,
+        "month": 8,
+        "day": 4
+      },
+      "quote": "This Software license and maintenance agreement (\"Agreement\") is entered into effective as of August 4, 1997 (the \"Effective Date\") by and between D2 Technologies, Inc., a California corporation with offices at 104 West Anapamu Street, Santa Barbara, CA 93101 (\"D2\"), and Summa Four Inc., a Delaware corporation with offices at 25 Sundial Avenue, Manchester, New Hampshire 03103-7251 (\"LICENSEE\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1997,
+        "month": 8,
+        "day": 4
+      },
+      "quote": "This Software license and maintenance agreement (\"Agreement\") is entered into effective as of August 4, 1997 (the \"Effective Date\") by and between D2 Technologies, Inc., a California corporation with offices at 104 West Anapamu Street, Santa Barbara, CA 93101 (\"D2\"), and Summa Four Inc., a Delaware corporation with offices at 25 Sundial Avenue, Manchester, New Hampshire 03103-7251 (\"LICENSEE\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by and interpreted in accordance within the laws of the State of New York without reference to conflicts of laws provisions."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "LICENSEE may terminate this Agreement upon ninety (90) days written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.43,
+    "input_tokens": 22619,
+    "output_tokens": 635,
+    "thinking_tokens": 0
+  }
+}

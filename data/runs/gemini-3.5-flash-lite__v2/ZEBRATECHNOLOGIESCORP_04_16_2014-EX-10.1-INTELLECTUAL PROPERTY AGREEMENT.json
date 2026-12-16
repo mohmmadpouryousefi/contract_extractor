@@ -1,0 +1,55 @@
+{
+  "doc_id": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Motorola Solutions, Inc.",
+          "alias": "Seller"
+        },
+        {
+          "name": "Zebra Technologies Corporation",
+          "alias": "Purchaser"
+        }
+      ],
+      "quote": "THIS INTELLECTUAL PROPERTY AGREEMENT (this \"IP Agreement\") is entered into as of April 14, 2014 (the \"Effective Date\"), by and between Motorola Solutions, Inc., a Delaware corporation (the \"Seller\"), and Zebra Technologies Corporation, a Delaware corporation (the \"Purchaser\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 4,
+        "day": 14
+      },
+      "quote": "THIS INTELLECTUAL PROPERTY AGREEMENT (this \"IP Agreement\") is entered into as of April 14, 2014 (the \"Effective Date\"), by and between Motorola Solutions, Inc., a Delaware corporation (the \"Seller\"), and Zebra Technologies Corporation, a Delaware corporation (the \"Purchaser\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 4,
+        "day": 14
+      },
+      "quote": "THIS INTELLECTUAL PROPERTY AGREEMENT (this \"IP Agreement\") is entered into as of April 14, 2014 (the \"Effective Date\"), by and between Motorola Solutions, Inc., a Delaware corporation (the \"Seller\"), and Zebra Technologies Corporation, a Delaware corporation (the \"Purchaser\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "The Laws of the State of Delaware (without reference to its principles of conflicts of law) shall govern the construction, interpretation and other matters arising out of or in connection with this IP Agreement and its schedules (whether arising in contract, tort, equity or otherwise)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "Each of the parties acknowledges and agrees that the licenses granted hereunder (i) are irrevocable and (ii) may not be terminated for any reason (even in the event of a material breach), except that (a) with respect to Licensed IP that constitutes Third-Party Intellectual Property, solely as provided in Section 2.4(a), (b) with respect to a particular Patent licensed under this IP Agreement, the license granted to such Patent shall automatically terminate upon the expiration of the statutory term (including all extensions and renewals) of such Patent, and (c) Seller may terminate the license granted to the Purchaser Licensees pursuant to Section 2.2(c) (and no other provision of this IP Agreement), following the Initial Closing Date and upon prior written notice to Purchaser, in the event Purchaser materially breaches Section 2.2(c) and fails to cure such material breach within one hundred twenty (120) days after Purchaser's receipt of written notice from Seller (which such notice shall contain a reasonable description of such material breach and a statement of Seller's intent to terminate the license granted to the Purchaser Licensees pursuant to Section 2.2(c) if such material breach is not cured within such one hundred twenty (120) day period)."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.58,
+    "input_tokens": 27243,
+    "output_tokens": 783,
+    "thinking_tokens": 0
+  }
+}

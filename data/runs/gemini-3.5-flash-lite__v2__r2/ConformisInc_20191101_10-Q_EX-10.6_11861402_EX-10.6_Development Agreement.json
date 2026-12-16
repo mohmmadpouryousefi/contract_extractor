@@ -1,0 +1,55 @@
+{
+  "doc_id": "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Howmedica Osteonics Corp.",
+          "alias": "Stryker"
+        },
+        {
+          "name": "Conformis, Inc.",
+          "alias": "Conformis"
+        }
+      ],
+      "quote": "This Development Agreement (\"this Agreement\") is entered into and effective as of September 30, 2019 (\"Effective Date\") by and between Howmedica Osteonics Corp., a New Jersey corporation, also known as Stryker Orthopaedics (\"Stryker\"), and Conformis, Inc., a Delaware corporation having a principal place of business located at 600 Technology Park Drive, Billerica, MA 01821 (\"Conformis\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 30
+      },
+      "quote": "This Development Agreement (\"this Agreement\") is entered into and effective as of September 30, 2019 (\"Effective   Date\") by and between Howmedica Osteonics Corp., a New Jersey corporation, also known as Stryker Orthopaedics   (\"Stryker\"), and Conformis, Inc., a Delaware corporation having a principal place of business located at 600 Technology Park   Drive, Billerica, MA 01821 (\"Conformis\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 30
+      },
+      "quote": "This Development Agreement (\"this Agreement\") is entered into and effective as of September 30, 2019 (\"Effective   Date\") by and between Howmedica Osteonics Corp., a New Jersey corporation, also known as Stryker Orthopaedics   (\"Stryker\"), and Conformis, Inc., a Delaware corporation having a principal place of business located at 600 Technology Park   Drive, Billerica, MA 01821 (\"Conformis\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York State",
+      "quote": "This Agreement shall be governed and construed in accordance with the laws of New York State (without regard to the conflict of laws provisions thereof)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.72,
+    "input_tokens": 14375,
+    "output_tokens": 604,
+    "thinking_tokens": 0
+  }
+}

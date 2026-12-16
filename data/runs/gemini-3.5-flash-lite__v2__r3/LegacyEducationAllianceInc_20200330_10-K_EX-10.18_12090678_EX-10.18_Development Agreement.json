@@ -1,0 +1,59 @@
+{
+  "doc_id": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "T&B Seminars, Inc., a California corporation f/s/o Tarek El Moussa",
+          "alias": "T&B"
+        },
+        {
+          "name": "Legacy Education Alliance Holdings, Inc., a Colorado corporation",
+          "alias": "LEA"
+        }
+      ],
+      "quote": "This Real Estate Education Training Program Development Agreement (this \"Agreement\") by and between T&B Seminars, Inc., a California corporation f/s/o Tarek El Moussa (\"T&B\") and Legacy Education Alliance Holdings, Inc., a Colorado corporation (\"LEA\"), is entered into as of 12-23-2019 , 2019 (the \"Effective Date\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 12,
+        "day": 23
+      },
+      "quote": "This Real Estate Education Training Program Development Agreement (this \"Agreement\") by and between T&B Seminars, Inc., a California corporation f/s/o Tarek El Moussa (\"T&B\") and Legacy Education Alliance Holdings, Inc., a Colorado corporation (\"LEA\"), is entered into as of 12-23-2019 , 2019 (the \"Effective Date\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 12,
+        "day": 23
+      },
+      "quote": "This Real Estate Education Training Program Development Agreement (this \"Agreement\") by and between T&B Seminars, Inc., a California corporation f/s/o Tarek El Moussa (\"T&B\") and Legacy Education Alliance Holdings, Inc., a Colorado corporation (\"LEA\"), is entered into as of 12-23-2019 , 2019 (the \"Effective Date\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2024,
+        "month": 12,
+        "day": 23
+      },
+      "quote": "The Term shall commence upon the Effective Date and shall continue for an initial term of five (5) years."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement will be governed by and construed in accordance with the laws of the State of New York without regard to its provisions concerning the applicability of the laws of other jurisdictions, and specifically excluding the United Nations Convention on the International Sale of Goods."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.09,
+    "input_tokens": 10931,
+    "output_tokens": 649,
+    "thinking_tokens": 0
+  }
+}

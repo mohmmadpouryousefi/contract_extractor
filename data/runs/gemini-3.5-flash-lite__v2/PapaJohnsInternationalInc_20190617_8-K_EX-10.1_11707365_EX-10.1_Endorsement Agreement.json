@@ -1,0 +1,63 @@
+{
+  "doc_id": "PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "ABG-Shaq, LLC",
+          "alias": "ABG"
+        },
+        {
+          "name": "Papa John's Marketing Fund, Inc.",
+          "alias": "PJMF"
+        },
+        {
+          "name": "Papa John's International, Inc.",
+          "alias": "PJI"
+        }
+      ],
+      "quote": "THIS ENDORSEMENT AGREEMENT (\"Agreement\") is made and entered into effective March 15, 2019 (the \"Effective Date\") by and among, on the one hand, ABG-Shaq, LLC, a Delaware limited liability company (\"ABG\") for the personal services of Shaquille O'Neal, (\"CELEBRITY\"), and, on the other hand, Papa John's Marketing Fund, Inc., a Kentucky corporation (\"PJMF\"), and Papa John's International, Inc. (\"PJI\") (PJMF and PJI are, individually and collectively, \"PAPA JOHN'S\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 3,
+        "day": 15
+      },
+      "quote": "THIS ENDORSEMENT AGREEMENT (\"Agreement\") is made and entered into effective March 15, 2019 (the \"Effective Date\") by and among, on the one hand, ABG-Shaq, LLC, a Delaware limited liability company (\"ABG\") for the personal services of Shaquille O'Neal, (\"CELEBRITY\"), and, on the other hand, Papa John's Marketing Fund, Inc., a Kentucky corporation (\"PJMF\"), and Papa John's International, Inc. (\"PJI\") (PJMF and PJI are, individually and collectively, \"PAPA JOHN'S\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 3,
+        "day": 15
+      },
+      "quote": "THIS ENDORSEMENT AGREEMENT (\"Agreement\") is made and entered into effective March 15, 2019 (the \"Effective Date\") by and among, on the one hand, ABG-Shaq, LLC, a Delaware limited liability company (\"ABG\") for the personal services of Shaquille O'Neal, (\"CELEBRITY\"), and, on the other hand, Papa John's Marketing Fund, Inc., a Kentucky corporation (\"PJMF\"), and Papa John's International, Inc. (\"PJI\") (PJMF and PJI are, individually and collectively, \"PAPA JOHN'S\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2022,
+        "month": 3,
+        "day": 15
+      },
+      "quote": "Unless earlier terminated in accordance with the provisions hereof, the initial term of this Agreement (\"Term\") is the Effective Date through March 15, 2022."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its principles of conflicts of law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.11,
+    "input_tokens": 16190,
+    "output_tokens": 797,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement ",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "ELECTRAMECCANICA VEHICLES CORP.",
+          "alias": "EMV"
+        },
+        {
+          "name": "CHONGQING ZONGSHEN AUTOMOBILE INDUSTRY CO., LTD.",
+          "alias": "Manufacturer"
+        }
+      ],
+      "quote": "BETWEEN: ELECTRAMECCANICA VEHICLES CORP., an entity incorporated under the laws of the Province of British Columbia, Canada, with an address of Suite 102 East 1st Avenue, Vancouver, British Columbia, Canada, V5T 1A4 (\"EMV\"); AND: CHONGQING ZONGSHEN AUTOMOBILE INDUSTRY CO., LTD., a company organized and existing under the laws of China, with its head office located at: Zongshen Industry Zone Banan District, Chongqing PC: 400054(\"Manufacturer\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 2,
+        "day": null
+      },
+      "quote": "This Manufacturing Agreement (the \"Agreement\") is effective February ____, 2017 (the \"Effective Date\"),"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2017,
+        "month": 2,
+        "day": null
+      },
+      "quote": "This Manufacturing Agreement (the \"Agreement\") is effective February ____, 2017 (the \"Effective Date\"),"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2021,
+        "month": 2,
+        "day": null
+      },
+      "quote": "This Agreement shall have a term of four (4) years from the effective date first set forth above, and shall automatically renew for additional one year terms unless earlier terminated by either party."
+    },
+    "governing_law": {
+      "value": "Hong Kong",
+      "quote": "This Agreement shall be governed by and construed under the laws of Hong Kong without regard to choice of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.03,
+    "input_tokens": 9899,
+    "output_tokens": 532,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Kubient, Inc.",
+          "alias": "Kubient"
+        },
+        {
+          "name": "The Associated Press",
+          "alias": "Customer"
+        }
+      ],
+      "quote": "This Exhibit B is entered into as of the 26th day of March 2020 by and between Kubient, Inc. (\"Kubient\"), and The Associated Press (\"Customer\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 26
+      },
+      "quote": "This Exhibit B is entered into as of the 26th day of March 2020 by and between Kubient, Inc. (\"Kubient\"), and The Associated Press (\"Customer\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 2,
+        "day": 5
+      },
+      "quote": "This Exhibit is hereby incorporated into and made a part of the Master Services Agreement (the \"Agreement\") between the Parties (Effective Date: February 5, 2020)."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.2,
+    "input_tokens": 2352,
+    "output_tokens": 381,
+    "thinking_tokens": 0
+  }
+}

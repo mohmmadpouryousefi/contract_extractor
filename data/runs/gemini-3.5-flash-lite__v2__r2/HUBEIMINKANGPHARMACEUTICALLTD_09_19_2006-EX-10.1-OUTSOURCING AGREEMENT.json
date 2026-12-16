@@ -1,0 +1,51 @@
+{
+  "doc_id": "HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "DGT Corp.",
+          "alias": "DGT"
+        },
+        {
+          "name": "Dolphin Industries Limited",
+          "alias": "Dolphin"
+        }
+      ],
+      "quote": "Between: DGT Corp. Suite 207 - 1130 Austin Avenue, Coquitlam, British Columbia, Canada V3K 3P5 (hereinafter referred to as \"DGT\")\n\nAnd: Dolphin Industries Limited Room 1302 Golden Gate Commercial Bldg 136 Austin Road Tsimshatsui, Hong Kong (hereinafter referred to as \"Dolphin\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2006,
+        "month": 6,
+        "day": 1
+      },
+      "quote": "IN WITNESS WHEREOF the parties hereto have hereunto executed this Agreement on the 1st  day of JUNE , 2006 , but effective as of the Date of Commencement."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Nevada, USA",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Nevada, USA in force therein without regard to its conflict of law rules."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "DGT shall be entitled to terminate this Agreement if Dolphin fails to meet its requirements and material obligation hereunder and only after DGT have given Dolphin written notice of such failure and only after Dolphin has not rectified such failure within 10 days of the notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.58,
+    "input_tokens": 2971,
+    "output_tokens": 444,
+    "thinking_tokens": 0
+  }
+}

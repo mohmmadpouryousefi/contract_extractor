@@ -1,0 +1,59 @@
+{
+  "doc_id": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "PSiTech Corporation",
+          "alias": "Licensor"
+        },
+        {
+          "name": "Empirical Ventures, Inc.",
+          "alias": "Licensee"
+        }
+      ],
+      "quote": "This Content License Agreement (\"Agreement\"), dated as of Feb 10, 2014 (the \"Effective Date\"), is by and between PSiTech Corporation, a BVI Corporation, with offices located at 303, 3rdFl, St. Georges Bldg, 2 Ice House St, Central, Hong Kong(\"Licensor\"), and Empirical Ventures, Inc., a Nevada corporation with offices located at 100, 40 Lake Bellevue Dr, Bellevue, WA(\"Licensee\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 2,
+        "day": 10
+      },
+      "quote": "This Content License Agreement (\"Agreement\"), dated as of Feb 10, 2014 (the \"Effective Date\"), is by and between PSiTech Corporation, a BVI Corporation, with offices located at 303, 3rdFl, St. Georges Bldg, 2 Ice House St, Central, Hong Kong(\"Licensor\"), and Empirical Ventures, Inc., a Nevada corporation with offices located at 100, 40 Lake Bellevue Dr, Bellevue, WA(\"Licensee\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 2,
+        "day": 10
+      },
+      "quote": "This Content License Agreement (\"Agreement\"), dated as of Feb 10, 2014 (the \"Effective Date\"), is by and between PSiTech Corporation, a BVI Corporation, with offices located at 303, 3rdFl, St. Georges Bldg, 2 Ice House St, Central, Hong Kong(\"Licensor\"), and Empirical Ventures, Inc., a Nevada corporation with offices located at 100, 40 Lake Bellevue Dr, Bellevue, WA(\"Licensee\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 2,
+        "day": 10
+      },
+      "quote": "The initial term of this Agreement commences as of the Effective Date and, unless terminated earlier pursuant to any express provision of this Agreement, shall continue until five (5) years following the Effective Date (the \"Initial Term\")."
+    },
+    "governing_law": {
+      "value": "Nevada",
+      "quote": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of Nevada without giving effect to any choice or conflict of law provision or rule."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "Thereafter, this Agreement shall renew automatically for one (1) additional three (3) year period (the \"Renewal Term\" and collectively, together with the Initial Term, the \"Term\") unless either party provides the other with written notice of non-renewal at least ninety (90) days before the expiration of the Initial Term."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.02,
+    "input_tokens": 9196,
+    "output_tokens": 777,
+    "thinking_tokens": 0
+  }
+}

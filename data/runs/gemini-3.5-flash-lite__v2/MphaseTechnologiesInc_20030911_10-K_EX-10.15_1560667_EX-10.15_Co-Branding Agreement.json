@@ -1,0 +1,59 @@
+{
+  "doc_id": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Lucent Technologies Inc.",
+          "alias": "Lucent"
+        },
+        {
+          "name": "mPhase Technologies Inc.",
+          "alias": "mPhase"
+        }
+      ],
+      "quote": "This Agreement is made this 21st day of January 2003 by and between Lucent Technologies Inc., a Delaware corporation having a principal place of business at 600 Mountain Avenue, Murray Hill, New Jersey 07974 (\"Lucent\") and mPhase Technologies Inc., a New Jersey corporation located at 587 Connecticut Avenue, Norwalk, Connecticut 068545 (\"mPhase\") (each individually, \"a Party\" and, collectively, \"the Parties\"}."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2003,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "This Agreement is made this 21st day of January 2003 by and between Lucent Technologies Inc., a Delaware corporation having a principal place of business at 600 Mountain Avenue, Murray Hill, New Jersey 07974 (\"Lucent\") and mPhase Technologies Inc., a New Jersey corporation located at 587 Connecticut Avenue, Norwalk, Connecticut 068545 (\"mPhase\") (each individually, \"a Party\" and, collectively, \"the Parties\"}."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2003,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "This Agreement is made this 21st day of January 2003 by and between Lucent Technologies Inc., a Delaware corporation having a principal place of business at 600 Mountain Avenue, Murray Hill, New Jersey 07974 (\"Lucent\") and mPhase Technologies Inc., a New Jersey corporation located at 587 Connecticut Avenue, Norwalk, Connecticut 068545 (\"mPhase\") (each individually, \"a Party\" and, collectively, \"the Parties\"}."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2004,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "The Term of this Agreement will commence on the date above, and shall continue for a term of one (1) year."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "The validity, construction and performance of this Agreement shall be governed by the laws of the State of New York."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either party wishing to terminate the Agreement must give written notice to the other party at least thirty (30) days prior to the desired date of termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.18,
+    "input_tokens": 2459,
+    "output_tokens": 694,
+    "thinking_tokens": 0
+  }
+}

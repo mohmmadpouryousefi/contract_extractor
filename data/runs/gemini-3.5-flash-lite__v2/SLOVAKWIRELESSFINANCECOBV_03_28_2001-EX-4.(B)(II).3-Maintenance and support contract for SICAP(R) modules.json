@@ -1,0 +1,59 @@
+{
+  "doc_id": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "EuroTel Bratislava a.s.",
+          "alias": "EuroTel"
+        },
+        {
+          "name": "Sicap Ltd",
+          "alias": null
+        }
+      ],
+      "quote": "Bratislava a.s., Stefanikova 17, PO Box 54, 838 01 Bratislava 38, Slovakia and Sicap Ltd, Bernstrasse 34, 3072 Ostermundigen, Switzerland."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 10,
+        "day": 10
+      },
+      "quote": "dated 10 October 2000"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2000,
+        "month": 10,
+        "day": 6
+      },
+      "quote": "It shall be effective on 06 October 2000 and shall have a duration of two years."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2002,
+        "month": 10,
+        "day": 6
+      },
+      "quote": "It shall be effective on 06 October 2000 and shall have a duration of two years."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "After the initial period of two years, the maintenance and support contract shall be automatically renewed for a period of one year on each renewal date, unless one of the parties terminates the maintenance and support contract through written notification to the other party in the form of a registered letter with proof of receipt, at least six (6) weeks prior to the renewal date."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.62,
+    "input_tokens": 6533,
+    "output_tokens": 473,
+    "thinking_tokens": 0
+  }
+}

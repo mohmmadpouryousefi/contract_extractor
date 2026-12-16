@@ -1,0 +1,55 @@
+{
+  "doc_id": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Commnet Wireless, LLC",
+          "alias": "Vendor"
+        },
+        {
+          "name": "AT&T Mobility LLC",
+          "alias": "AT&T"
+        }
+      ],
+      "quote": "This Network Build and Maintenance Agreement is entered into as of the 31 day of July, 2019 (the \"Effective Date\") by and between Commnet Wireless, LLC, a Delaware limited liability company (hereinafter referred to as \"Vendor\"), and AT&T Mobility LLC, a Delaware limited liability company on behalf of itself and its Affiliates (as such term is defined herein) (collectively and hereinafter referred to as \"AT&T\"), each of which may be referred to in the singular as a \"Party\" or in the plural as the \"Parties.\""
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Network Build and Maintenance Agreement is entered into as of the 31  day of July, 2019 (the \"Effective Date\") by and between Commnet Wireless, LLC, a Delaware limited liability company (hereinafter referred to as \"Vendor\"), and AT&T Mobility LLC, a Delaware limited liability company on behalf of itself and its Affiliates (as such term is defined herein) (collectively and hereinafter referred to as \"AT&T\"), each of which may be referred to in the singular as a \"Party\" or in the plural as the \"Parties.\""
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Network Build and Maintenance Agreement is entered into as of the 31  day of July, 2019 (the \"Effective Date\") by and between Commnet Wireless, LLC, a Delaware limited liability company (hereinafter referred to as \"Vendor\"), and AT&T Mobility LLC, a Delaware limited liability company on behalf of itself and its Affiliates (as such term is defined herein) (collectively and hereinafter referred to as \"AT&T\"), each of which may be referred to in the singular as a \"Party\" or in the plural as the \"Parties.\""
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "The laws of the State of New York (excluding any laws that direct the application of another jurisdiction's law) govern all matters arising out of or relating to this Agreement and all of the transactions it contemplates, including its validity, interpretation, construction, performance, and enforcement."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "This Agreement, the Build Addendum and the Maintenance Addendum may not be terminated by either Party at any time for its own convenience."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.56,
+    "input_tokens": 49204,
+    "output_tokens": 715,
+    "thinking_tokens": 0
+  }
+}

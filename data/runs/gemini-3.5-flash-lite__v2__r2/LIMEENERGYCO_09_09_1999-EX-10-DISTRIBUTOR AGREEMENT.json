@@ -1,0 +1,51 @@
+{
+  "doc_id": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Electric City Corp.",
+          "alias": "Company"
+        },
+        {
+          "name": "Electric City of Illinois LLC",
+          "alias": "Distributor"
+        }
+      ],
+      "quote": "THIS DISTRIBUTOR AGREEMENT (the \"Agreement\") is made by and between Electric City Corp., a Delaware corporation (\"Company\") and Electric City of Illinois LLC (\"Distributor\") this 7th day of September, 1999."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1999,
+        "month": 9,
+        "day": 7
+      },
+      "quote": "THIS DISTRIBUTOR AGREEMENT (the \"Agreement\") is made by and between Electric City Corp., a Delaware corporation (\"Company\") and Electric City of Illinois LLC (\"Distributor\") this 7th day of September, 1999."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Illinois",
+      "quote": "This Agreement is to be construed according to the laws of the State of Illinois."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.78,
+    "input_tokens": 11308,
+    "output_tokens": 347,
+    "thinking_tokens": 0
+  }
+}

@@ -71,7 +71,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", required=True)
     parser.add_argument("--prompt", default=LATEST, choices=sorted(PROMPTS), help="prompt version")
-    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--split", default="dev", choices=["dev", "test", "unused"])
     parser.add_argument("--repeat", type=int, default=1, help="number of independent runs")
     parser.add_argument("--limit", type=int, default=None, help="only the first N contracts")
     parser.add_argument("--sleep", type=float, default=6.0, help="seconds between requests (free-tier rate limit)")

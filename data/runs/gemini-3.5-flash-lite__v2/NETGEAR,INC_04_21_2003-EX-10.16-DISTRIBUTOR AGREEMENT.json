@@ -1,0 +1,55 @@
+{
+  "doc_id": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Ingram Micro",
+          "alias": "Distributor"
+        },
+        {
+          "name": "NETGEAR, Inc.",
+          "alias": "NETGEAR"
+        }
+      ],
+      "quote": "Ingram Micro, a corporation organized under the laws of the State of California, having a place of business located at 1600 E. St. Andrew Place, Santa Ana, California, USA, (\"Distributor\") and NETGEAR, Inc. (\"NETGEAR\"), a wholly owned subsidiary of Bay Networks, Inc., organized under the laws of the State of Delaware, having a place of business at 4401 Great America Parkway, Santa Clara, California, USA, agree that the following terms govern the purchase, sale, and licensing of Products (as defined below) between the parties."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": {
+        "year": 1996,
+        "month": 3,
+        "day": 1
+      },
+      "quote": "NETGEAR Agreement Number: N115                     Effective Date: March 1, 1996                                                    Term: 1 Year"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 1997,
+        "month": 3,
+        "day": 1
+      },
+      "quote": "NETGEAR Agreement Number: N115                     Effective Date: March 1, 1996                                                    Term: 1 Year"
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement, including its attachment and order acknowledgments under the Agreement, constitutes the entire agreement between Distributor and NETGEAR with respect to the purchase, resale and distribution of the Products and is governed by the laws of the State of California except that body of law dealing with conflicts of law."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be canceled at any time without cause, by either party upon ninety (90) days written notice to the other party."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.6,
+    "input_tokens": 8894,
+    "output_tokens": 534,
+    "thinking_tokens": 0
+  }
+}

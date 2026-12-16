@@ -1,0 +1,59 @@
+{
+  "doc_id": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Signature Orthopaedics Pty Ltd",
+          "alias": null
+        },
+        {
+          "name": "CPM Medical Consultants, LLC",
+          "alias": null
+        }
+      ],
+      "quote": "(1) Signature Orthopaedics Pty Ltd (ACN 106 702 416) , 7 Sirius Road, Lane Cove, NSW\n(2) CPM Medical Consultants, LLC of 1565N. Central Expressway, Suite 200, Dallas, TX 75080."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 3,
+        "day": 29
+      },
+      "quote": "EXHIBIT 10.43 Dated 29/3/18"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 3,
+        "day": 29
+      },
+      "quote": "Commencement Date: means the date of this agreement."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 3,
+        "day": 29
+      },
+      "quote": "This agreement begins on the Commencement Date and, subject to clause 11.2, shall continue for an initial term of one (1) years (Initial Term) and indefinitely after that until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date of the initial term."
+    },
+    "governing_law": {
+      "value": "Ohio",
+      "quote": "This agreement and any dispute or claim arising out of or in connection with it or its subject matter or formation (including non-contractual disputes or claims) shall be governed by and construed in accordance with Ohio law."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This agreement begins on the Commencement Date and, subject to clause 11.2, shall continue for an initial term of one (1) years (Initial Term) and indefinitely after that until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date of the initial term."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.98,
+    "input_tokens": 7822,
+    "output_tokens": 570,
+    "thinking_tokens": 0
+  }
+}

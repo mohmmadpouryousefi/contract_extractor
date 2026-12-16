@@ -1,0 +1,59 @@
+{
+  "doc_id": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Sekisui Diagnostics, LLC",
+          "alias": "Sekisui"
+        },
+        {
+          "name": "Qualigen, Inc.",
+          "alias": "Qualigen"
+        }
+      ],
+      "quote": "This Distribution and Development Agreement (this \"Agreement\") is made and entered into as of May 1, 2016 by and between Sekisui Diagnostics, LLC and its Affiliates, a Delaware limited liability company with principal offices at 4 Hartwell Place, Lexington, Massachusetts 02421 (\"Sekisui\"), and Qualigen, Inc. and its Affiliates, a Delaware corporation with principal offices at 2042 Corte Del Nogal, Carlsbad, California 92011 (\"Qualigen\" and together with Sekisui, each a \"Party\" and together the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 5,
+        "day": 1
+      },
+      "quote": "This Distribution and Development Agreement (this \"Agreement\") is made and entered into as of May 1, 2016 by and between Sekisui Diagnostics, LLC and its Affiliates, a Delaware limited liability company with principal offices at 4 Hartwell Place, Lexington, Massachusetts 02421 (\"Sekisui\"), and Qualigen, Inc. and its Affiliates, a Delaware corporation with principal offices at 2042 Corte Del Nogal, Carlsbad, California 92011 (\"Qualigen\" and together with Sekisui, each a \"Party\" and together the \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 5,
+        "day": 1
+      },
+      "quote": "Effective Date shall mean May 1, 2016."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2021,
+        "month": 4,
+        "day": 30
+      },
+      "quote": "The initial term of this Agreement shall commence on the Effective Date and shall continue for a period of five (5) years unless earlier terminated pursuant to Section 14 hereof (the \"Term\")."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by, and construed and interpreted in accordance with, the laws of the State of Delaware, without reference to its conflicts of laws principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Sekisui may terminate this Agreement upon prior written notice (i) in the event of any failure of Qualigen to meet a milestone set forth in the Development Plan (as it may be amended by the Parties from time to time), or (ii) at any other time upon ninety (90) days' prior written notice of impending termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.53,
+    "input_tokens": 27885,
+    "output_tokens": 718,
+    "thinking_tokens": 0
+  }
+}

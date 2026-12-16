@@ -1,0 +1,59 @@
+{
+  "doc_id": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "RMF Empire, Inc.",
+          "alias": "WCC"
+        },
+        {
+          "name": "Bosch International, LLC / XLI Technologies, Inc.",
+          "alias": "XLI"
+        }
+      ],
+      "quote": "This Agreement is effective as of December 1st, 2015 by and between RMF Empire, Inc. DBA West Coast Customs, located at 2101 West Empire Avenue, Burbank, CA 91504 (hereinafter \"WCC\"), and Bosch International, LLC / XLI Technologies, Inc. located at 3753 Howard Hughes Parkway, Suite 200 Las Vegas, NV 89169 (hereinafter \"XLI\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 12,
+        "day": 1
+      },
+      "quote": "This Agreement is effective as of December 1st, 2015 by and between RMF Empire, Inc. DBA West Coast Customs, located at 2101 West Empire Avenue, Burbank, CA 91504 (hereinafter \"WCC\"), and Bosch International, LLC / XLI Technologies, Inc. located at 3753 Howard Hughes Parkway, Suite 200 Las Vegas, NV 89169 (hereinafter \"XLI\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2015,
+        "month": 12,
+        "day": 1
+      },
+      "quote": "This Agreement is effective as of December 1st, 2015 by and between RMF Empire, Inc. DBA West Coast Customs, located at 2101 West Empire Avenue, Burbank, CA 91504 (hereinafter \"WCC\"), and Bosch International, LLC / XLI Technologies, Inc. located at 3753 Howard Hughes Parkway, Suite 200 Las Vegas, NV 89169 (hereinafter \"XLI\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2016,
+        "month": 11,
+        "day": 30
+      },
+      "quote": "Unless earlier terminated, this Agreement shall take effect on December 1st, 2015 and shall expire on November 30, 2016."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.02,
+    "input_tokens": 4458,
+    "output_tokens": 643,
+    "thinking_tokens": 0
+  }
+}

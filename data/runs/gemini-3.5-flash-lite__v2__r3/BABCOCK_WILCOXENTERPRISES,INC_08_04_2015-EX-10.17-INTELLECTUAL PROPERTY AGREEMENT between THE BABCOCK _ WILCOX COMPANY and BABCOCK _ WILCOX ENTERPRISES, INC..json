@@ -1,0 +1,55 @@
+{
+  "doc_id": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "THE BABCOCK & WILCOX COMPANY",
+          "alias": "RemainCo"
+        },
+        {
+          "name": "BABCOCK & WILCOX ENTERPRISES, INC.",
+          "alias": "SpinCo"
+        }
+      ],
+      "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\") is entered into as of June 26, 2015 (the \"Effective Date\"), between The Babcock & Wilcox Company, a Delaware corporation, (\"RemainCo\") and Babcock & Wilcox Enterprises, Inc., a Delaware corporation (\"SpinCo\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 6,
+        "day": 26
+      },
+      "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\") is entered into as of June 26, 2015 (the \"Effective Date\"), between The Babcock & Wilcox Company, a Delaware corporation, (\"RemainCo\") and Babcock & Wilcox Enterprises, Inc., a Delaware corporation (\"SpinCo\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2015,
+        "month": 6,
+        "day": 26
+      },
+      "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\") is entered into as of June 26, 2015 (the \"Effective Date\"), between The Babcock & Wilcox Company, a Delaware corporation, (\"RemainCo\") and Babcock & Wilcox Enterprises, Inc., a Delaware corporation (\"SpinCo\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by, and construed and enforced in accordance with, the substantive laws of the State of Delaware, without regard to any conflicts of law provisions thereof that would result in the application of the laws of any other jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.17,
+    "input_tokens": 23154,
+    "output_tokens": 522,
+    "thinking_tokens": 0
+  }
+}

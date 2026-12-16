@@ -1,0 +1,55 @@
+{
+  "doc_id": "Antares Pharma, Inc. - Manufacturing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Antares Pharma, Inc.",
+          "alias": "Antares"
+        },
+        {
+          "name": "AMAG Pharmaceuticals, Inc.",
+          "alias": "AMAG"
+        }
+      ],
+      "quote": "This Manufacturing Agreement (\"Agreement\") is made and entered into as of the 20th day of March, 2018 (the \"Effective Date\") by and between Antares Pharma, Inc., a Delaware corporation, with offices located at 100 Princeton South, Suite 300, Ewing, NJ 08628 (\"Antares\"), and AMAG Pharmaceuticals, Inc., a Delaware corporation, with a corporate address at 1100 Winter Street, Waltham, MA 02451 (\"AMAG\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 3,
+        "day": 20
+      },
+      "quote": "This Manufacturing Agreement (\"Agreement\") is made and entered into as of the 20th day of March, 2018 (the \"Effective Date\") by and between Antares Pharma, Inc., a Delaware corporation, with offices located at 100 Princeton South, Suite 300, Ewing, NJ 08628 (\"Antares\"), and AMAG Pharmaceuticals, Inc., a Delaware corporation, with a corporate address at 1100 Winter Street, Waltham, MA 02451 (\"AMAG\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 3,
+        "day": 20
+      },
+      "quote": "This Manufacturing Agreement (\"Agreement\") is made and entered into as of the 20th day of March, 2018 (the \"Effective Date\") by and between Antares Pharma, Inc., a Delaware corporation, with offices located at 100 Princeton South, Suite 300, Ewing, NJ 08628 (\"Antares\"), and AMAG Pharmaceuticals, Inc., a Delaware corporation, with a corporate address at 1100 Winter Street, Waltham, MA 02451 (\"AMAG\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to its conflict of law provisions."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be terminated in its entirety by AMAG, upon AMAG's prior written notice to Antares: [...] Upon [***] written notice to Antares in the event that AMAG permanently ceases commercializing the Product for efficacy or safety reasons, as evidenced by the placement of the Product on the Discontinued Drug Product List of the FDA Orange Book publication (\"Approved Drug Products with Therapeutic Equivalence Evaluations\")."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.64,
+    "input_tokens": 23970,
+    "output_tokens": 728,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Airspan Networks Incorporated",
+          "alias": "Airspan"
+        },
+        {
+          "name": "GLS LLC",
+          "alias": "Distributor"
+        }
+      ],
+      "quote": "This Distributor Agreement (the \"Agreement\") is made effective as of the 31st day of March, 2000 (the \"Effective Date\"), by and between Airspan Networks Incorporated, a company incorporated under the laws of the State of Washington having its principal office at 777 108th Avenue NE, Suite 1895, Bellevue, Washington 98004 (\"Airspan\") and GLS LLC, (\"Distributor\") a limited liability company incorporated under the laws of the State of South Dakota having its principal office at 501 Fourth Street, Sergeant Bluff, IA 51054."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "This Distributor Agreement (the \"Agreement\") is made effective as of the 31st day of March, 2000 (the \"Effective Date\"), by and between Airspan Networks Incorporated, a company incorporated under the laws of the State of Washington having its principal office at 777 108th Avenue NE, Suite 1895, Bellevue, Washington 98004 (\"Airspan\") and GLS LLC, (\"Distributor\") a limited liability company incorporated under the laws of the State of South Dakota having its principal office at 501 Fourth Street, Sergeant Bluff, IA 51054."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2000,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "This Distributor Agreement (the \"Agreement\") is made effective as of the 31st day of March, 2000 (the \"Effective Date\"), by and between Airspan Networks Incorporated, a company incorporated under the laws of the State of Washington having its principal office at 777 108th Avenue NE, Suite 1895, Bellevue, Washington 98004 (\"Airspan\") and GLS LLC, (\"Distributor\") a limited liability company incorporated under the laws of the State of South Dakota having its principal office at 501 Fourth Street, Sergeant Bluff, IA 51054."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2005,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "This Agreement shall remain in effect for sixty (60) months from the Effective Date (the \"Initial Term\")."
+    },
+    "governing_law": {
+      "value": "South Dakota",
+      "quote": "This Agreement shall be construed in accordance with and governed by the laws of the State of South Dakota."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.29,
+    "input_tokens": 14502,
+    "output_tokens": 741,
+    "thinking_tokens": 0
+  }
+}

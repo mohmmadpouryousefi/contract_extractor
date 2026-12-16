@@ -1,0 +1,59 @@
+{
+  "doc_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Newegg Inc.",
+          "alias": "Newegg"
+        },
+        {
+          "name": "Allied Esports International, Inc.",
+          "alias": "Allied"
+        }
+      ],
+      "quote": "This Event Sponsorship Agreement (\"Agreement\") is made and effective as of February 1, 2019 (the \"Effective Date\"), by and between Newegg Inc. (\"Newegg\"), a Delaware corporation, and Allied Esports International, Inc., a Nevada corporation (\"Allied\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 2,
+        "day": 1
+      },
+      "quote": "This Event Sponsorship Agreement (\"Agreement\") is made and effective as of February 1, 2019 (the \"Effective Date\"), by and between Newegg Inc. (\"Newegg\"), a Delaware corporation, and Allied Esports International, Inc., a Nevada corporation (\"Allied\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 2,
+        "day": 1
+      },
+      "quote": "This Event Sponsorship Agreement (\"Agreement\") is made and effective as of February 1, 2019 (the \"Effective Date\"), by and between Newegg Inc. (\"Newegg\"), a Delaware corporation, and Allied Esports International, Inc., a Nevada corporation (\"Allied\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2024,
+        "month": 1,
+        "day": 31
+      },
+      "quote": "This Agreement shall be valid for five (5) years from February 1, 2019 through January 31, 2024 unless this Agreement is terminated earlier pursuant to Section 14 (the \"Term\")."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "Without reference to choice or conflict of law principles, this Agreement shall be governed by and construed in accordance with the laws of the State of California, USA."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Each Party may also terminate the Agreement for convenience after Contract Year 2 (as defined in Section 14.4) by providing written notice to the other Party at least sixty (60) calendar days prior to the effective date of such termination"
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 10.28,
+    "input_tokens": 8496,
+    "output_tokens": 606,
+    "thinking_tokens": 0
+  }
+}

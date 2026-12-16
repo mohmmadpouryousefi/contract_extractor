@@ -1,0 +1,55 @@
+{
+  "doc_id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Bank of America, N.A.",
+          "alias": "Bank of America"
+        },
+        {
+          "name": "Cardlytics, Inc.",
+          "alias": "Supplier"
+        }
+      ],
+      "quote": "This SOFTWARE LICENSE, CUSTOMIZATION AND MAINTENANCE AGREEMENT (\"Agreement\") is entered into as of the Effective Date by and between Bank of America, N.A. (\"Bank of America\"), a national banking association, and the above-named Supplier, a corporation, and consists of this signature page and the attached Terms and Conditions, Schedules, and all other documents attached hereto, which are incorporated in full by this reference."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2010,
+        "month": 11,
+        "day": 4
+      },
+      "quote": "Effective Date:  11/4/10"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2010,
+        "month": 11,
+        "day": 4
+      },
+      "quote": "Effective Date:  11/4/10"
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "This Agreement shall apply and remain in effect from the Effective Date and perpetually thereafter unless terminated pursuant to the Section entitled \"Termination.\""
+    },
+    "governing_law": {
+      "value": "North Carolina",
+      "quote": "This Agreement shall be governed by the internal laws, and not by the laws regarding conflicts of laws, of the State of North Carolina."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Bank of America may terminate this Agreement, an Order and/or any Customization Schedule(s) for its convenience, without cause, at any time without further charge or expense upon at least forty-five (45) calendar days prior written notice to Supplier."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.03,
+    "input_tokens": 33689,
+    "output_tokens": 484,
+    "thinking_tokens": 0
+  }
+}

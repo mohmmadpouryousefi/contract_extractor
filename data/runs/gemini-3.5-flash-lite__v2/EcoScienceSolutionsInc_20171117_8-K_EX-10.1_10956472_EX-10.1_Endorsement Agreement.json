@@ -1,0 +1,59 @@
+{
+  "doc_id": "EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Eco Science Solutions, Inc.",
+          "alias": "ESSI"
+        },
+        {
+          "name": "Stephen Marley",
+          "alias": "Talent"
+        }
+      ],
+      "quote": "THIS ENDORSEMENT AGREEMENT (the \"Agreement\") is dated as of this 14th day of November 2017 (\"Effective Date\"), by and between Eco Science Solutions, Inc. (\"ESSI\"), a Nevada corporation, and Stephen Marley (\"Talent\"), an individual."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 11,
+        "day": 14
+      },
+      "quote": "THIS ENDORSEMENT AGREEMENT (the \"Agreement\") is dated as of this 14th day of November 2017 (\"Effective Date\"), by and between Eco Science Solutions, Inc. (\"ESSI\"), a Nevada corporation, and Stephen Marley (\"Talent\"), an individual."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2017,
+        "month": 11,
+        "day": 14
+      },
+      "quote": "THIS ENDORSEMENT AGREEMENT (the \"Agreement\") is dated as of this 14th day of November 2017 (\"Effective Date\"), by and between Eco Science Solutions, Inc. (\"ESSI\"), a Nevada corporation, and Stephen Marley (\"Talent\"), an individual."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2018,
+        "month": 11,
+        "day": 14
+      },
+      "quote": "The term of this Agreement shall be for one (1) year commencing on the Effective Date and automatically renewing annually thereafter, unless either party provides a thirty-day notice of written termination one to the other (\"Term\")."
+    },
+    "governing_law": {
+      "value": "Michigan",
+      "quote": "Regardless of the place of execution hereof, this Agreement, all amendments hereto, and any and all issues or controversies arising here from or related hereto, shall be governed by and construed exclusively in accordance with the laws and decisions of the State of Michigan."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The term of this Agreement shall be for one (1) year commencing on the Effective Date and automatically renewing annually thereafter, unless either party provides a thirty-day notice of written termination one to the other (\"Term\")."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.05,
+    "input_tokens": 4519,
+    "output_tokens": 621,
+    "thinking_tokens": 0
+  }
+}

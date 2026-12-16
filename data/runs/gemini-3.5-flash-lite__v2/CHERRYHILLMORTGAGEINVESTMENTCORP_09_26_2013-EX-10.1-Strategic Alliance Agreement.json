@@ -1,0 +1,55 @@
+{
+  "doc_id": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Freedom Mortgage Corporation",
+          "alias": "Freedom Mortgage"
+        },
+        {
+          "name": "Cherry Hill Mortgage Investment Corp.",
+          "alias": "Cherry Hill"
+        }
+      ],
+      "quote": "AGREEMENT made as of  , 2013, between Freedom Mortgage Corporation, a New Jersey corporation (\"Freedom Mortgage\"), and Cherry Hill Mortgage Investment Corp., a Maryland corporation (\"Cherry Hill\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2013,
+        "month": null,
+        "day": null
+      },
+      "quote": "AGREEMENT made as of  , 2013, between Freedom Mortgage Corporation, a New Jersey corporation (\"Freedom Mortgage\"), and Cherry Hill Mortgage Investment Corp., a Maryland corporation (\"Cherry Hill\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2013,
+        "month": null,
+        "day": null
+      },
+      "quote": "AGREEMENT made as of  , 2013, between Freedom Mortgage Corporation, a New Jersey corporation (\"Freedom Mortgage\"), and Cherry Hill Mortgage Investment Corp., a Maryland corporation (\"Cherry Hill\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by the laws of the State of New York, without giving effect to its principles of conflicts of laws, other than Section 5-1401 of the New York General Obligations Law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "In the event that a party materially breaches any representation or covenant herein, the other party may give written notice of the breach requiring the same to be remedied within 30 days of receipt of such notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.68,
+    "input_tokens": 6067,
+    "output_tokens": 474,
+    "thinking_tokens": 0
+  }
+}

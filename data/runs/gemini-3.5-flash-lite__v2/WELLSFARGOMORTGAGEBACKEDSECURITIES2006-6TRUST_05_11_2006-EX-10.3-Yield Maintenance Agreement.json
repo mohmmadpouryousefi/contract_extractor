@@ -1,0 +1,59 @@
+{
+  "doc_id": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Wells Fargo Bank, N.A., not individually, but solely as Master Servicer on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust",
+          "alias": "Counterparty"
+        },
+        {
+          "name": "UBS AG, London Branch",
+          "alias": "UBS AG"
+        }
+      ],
+      "quote": "To: Wells Fargo Bank, N.A., not individually, but solely as Master Servicer on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust (\"Counterparty\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2006,
+        "month": 4,
+        "day": 27
+      },
+      "quote": "Date:               27 April 2006"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2006,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "Effective Date                    01 April 2006"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2009,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "Termination Date:                  1 April 2009"
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "The parties to this Agreement hereby agree that the law of the State of New York shall govern their rights and duties in whole without regard to the conflict of law provisions thereof (other than New York General Obligations Law Sections 5-1401 and 5-1402)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.66,
+    "input_tokens": 8214,
+    "output_tokens": 456,
+    "thinking_tokens": 0
+  }
+}

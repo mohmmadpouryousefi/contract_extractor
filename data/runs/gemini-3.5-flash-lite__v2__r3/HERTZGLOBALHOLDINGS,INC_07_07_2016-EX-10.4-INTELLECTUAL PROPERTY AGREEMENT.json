@@ -1,0 +1,59 @@
+{
+  "doc_id": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "THE HERTZ CORPORATION",
+          "alias": "THC"
+        },
+        {
+          "name": "HERTZ SYSTEM, INC.",
+          "alias": "HSI"
+        },
+        {
+          "name": "HERC RENTALS INC.",
+          "alias": "HERC"
+        }
+      ],
+      "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30 day of June 2016 (the \"Effective Date\") among THE HERTZ CORPORATION, a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928 (hereinafter \"THC\"); HERTZ SYSTEM, INC., a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928, United States of America (hereinafter \"HSI\") and HERC RENTALS INC., a Delaware corporation, with an address of 27500 Riverview Center Blvd., Bonita Springs, Florida 34134, United States of America (hereinafter \"HERC\") (hereinafter referred to collectively as the \"Parties\" and individually as a \"Party\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 6,
+        "day": 30
+      },
+      "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30  day of June 2016 (the \"Effective Date\") among THE HERTZ CORPORATION, a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928 (hereinafter \"THC\"); HERTZ SYSTEM, INC., a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928, United States of America (hereinafter \"HSI\") and HERC RENTALS INC., a Delaware corporation, with an address of 27500 Riverview Center Blvd., Bonita Springs, Florida 34134, United States of America (hereinafter \"HERC\") (hereinafter referred to collectively as the \"Parties\" and individually as a \"Party\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 6,
+        "day": 30
+      },
+      "quote": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30  day of June 2016 (the \"Effective Date\") among THE HERTZ CORPORATION, a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928 (hereinafter \"THC\"); HERTZ SYSTEM, INC., a Delaware corporation, with an address of 8501 Williams Road, Estero, Florida 33928, United States of America (hereinafter \"HSI\") and HERC RENTALS INC., a Delaware corporation, with an address of 27500 Riverview Center Blvd., Bonita Springs, Florida 34134, United States of America (hereinafter \"HERC\") (hereinafter referred to collectively as the \"Parties\" and individually as a \"Party\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement and all disputes or controversies arising out of or relating to this Agreement or the transactions contemplated hereby shall be governed by, and construed in accordance with, the internal laws of the State of New York, without regard to the laws of any other jurisdiction that might be applied because of the conflicts of laws principles of the State of New York."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.39,
+    "input_tokens": 7412,
+    "output_tokens": 935,
+    "thinking_tokens": 0
+  }
+}

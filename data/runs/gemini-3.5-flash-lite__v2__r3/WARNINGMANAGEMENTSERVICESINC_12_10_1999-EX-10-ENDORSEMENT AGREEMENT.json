@@ -1,0 +1,59 @@
+{
+  "doc_id": "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "FAMOUS FIXINS, INC.",
+          "alias": "Company"
+        },
+        {
+          "name": "PEY DIRT, INC.",
+          "alias": "Pey Dirt"
+        }
+      ],
+      "quote": "THIS ENDORSEMENT AGREEMENT (this \"Agreement\"), made and entered into as of May 31, 1999, by and between FAMOUS FIXINS, INC., 250 West 57th Street, Suite 2501, New York, New York 10107 (\"Company\") and PEY DIRT, INC. (\"Pey Dirt\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1999,
+        "month": 5,
+        "day": 31
+      },
+      "quote": "THIS ENDORSEMENT AGREEMENT (this \"Agreement\"), made and entered into as of May 31, 1999, by and between FAMOUS FIXINS, INC., 250 West 57th Street, Suite 2501, New York, New York 10107 (\"Company\") and PEY DIRT, INC. (\"Pey Dirt\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1999,
+        "month": 5,
+        "day": 31
+      },
+      "quote": "THIS ENDORSEMENT AGREEMENT (this \"Agreement\"), made and entered into as of May 31, 1999, by and between FAMOUS FIXINS, INC., 250 West 57th Street, Suite 2501, New York, New York 10107 (\"Company\") and PEY DIRT, INC. (\"Pey Dirt\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2000,
+        "month": 5,
+        "day": 31
+      },
+      "quote": "\"Contract Period\" shall mean that period of time commencing as of May 31, 1999 and concluding May 31, 2000."
+    },
+    "governing_law": {
+      "value": "Tennessee",
+      "quote": "This Agreement shall be governed and construed according to the law of Tennessee."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.09,
+    "input_tokens": 6574,
+    "output_tokens": 605,
+    "thinking_tokens": 0
+  }
+}

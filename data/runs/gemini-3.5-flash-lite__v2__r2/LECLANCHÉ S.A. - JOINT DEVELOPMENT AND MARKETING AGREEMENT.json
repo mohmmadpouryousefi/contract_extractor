@@ -1,0 +1,59 @@
+{
+  "doc_id": "LECLANCHÉ S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "LECLANCHÉ S.A.",
+          "alias": "Leclanché"
+        },
+        {
+          "name": "OAK RIDGE ENERGY TECHNOLOGIES INC",
+          "alias": "Oak Ridge"
+        }
+      ],
+      "quote": "LECLANCHÉ S.A., being a company organized and existing under the laws of Switzerland, having its registered office at Avenue des Sports 42, 1400 Yverdon-les-Bains, Switzerland (\"Leclanché\"), and OAK RIDGE ENERGY TECHNOLOGIES INC, being a company organized and existing under the laws of United States of America, having its registered office at 751 North Drive, Suite 9, Melbourne, FL 32934, United States (\"Oak Ridge\"), each a \"Party\" and together \"Parties\"."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 4,
+        "day": 6
+      },
+      "quote": "This AGREEMENT is made on April 6, 2014, (\"Effective Date\" between:"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 4,
+        "day": 6
+      },
+      "quote": "This AGREEMENT is made on April 6, 2014, (\"Effective Date\" between:"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2015,
+        "month": 4,
+        "day": 6
+      },
+      "quote": "Subject to Article 22.2, this Agreement shall remain in force for an Initial Period of 1 year, which may be renewed by mutual consent for such period as the Parties may agree (\"Term\"), unless it is terminated earlier in accordance with this Agreement or for any of the following reasons:"
+    },
+    "governing_law": {
+      "value": "Switzerland",
+      "quote": "This Agreement shall be governed by and construed in accordance with Swiss law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.88,
+    "input_tokens": 4855,
+    "output_tokens": 542,
+    "thinking_tokens": 0
+  }
+}

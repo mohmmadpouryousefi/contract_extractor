@@ -1,0 +1,67 @@
+{
+  "doc_id": "SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Spôk Holdings, Inc.",
+          "alias": "the Company"
+        },
+        {
+          "name": "White Hat Strategic Partners LP",
+          "alias": "the White Hat Parties"
+        },
+        {
+          "name": "White Hat SP GP LLC",
+          "alias": "the White Hat Parties"
+        },
+        {
+          "name": "White Hat Capital Partners LP",
+          "alias": "the White Hat Parties"
+        },
+        {
+          "name": "White Hat Capital Partners GP LLC",
+          "alias": "the White Hat Parties"
+        }
+      ],
+      "quote": "This Cooperation Agreement (\"Agreement\") is entered into as of June 18, 2020, by and between Spôk Holdings, Inc., a Delaware corporation (the \"Company\"), and White Hat Strategic Partners LP, a Delaware limited partnership, White Hat SP GP LLC, a Delaware limited liability company, White Hat Capital Partners LP, a Delaware limited partnership, and White Hat Capital Partners GP LLC, a Delaware limited liability company (collectively, the \"White Hat Parties\") (each of the Company and the White Hat Parties, a \"Party\" to this Agreement, and collectively, the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 6,
+        "day": 18
+      },
+      "quote": "This Cooperation Agreement (\"Agreement\") is entered into as of June 18, 2020, by and between Spôk Holdings, Inc., a Delaware corporation (the \"Company\"), and White Hat Strategic Partners LP, a Delaware limited partnership, White Hat SP GP LLC, a Delaware limited liability company, White Hat Capital Partners LP, a Delaware limited partnership, and White Hat Capital Partners GP LLC, a Delaware limited liability company (collectively, the \"White Hat Parties\") (each of the Company and the White Hat Parties, a \"Party\" to this Agreement, and collectively, the \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 6,
+        "day": 18
+      },
+      "quote": "This Cooperation Agreement (\"Agreement\") is entered into as of June 18, 2020, by and between Spôk Holdings, Inc., a Delaware corporation (the \"Company\"), and White Hat Strategic Partners LP, a Delaware limited partnership, White Hat SP GP LLC, a Delaware limited liability company, White Hat Capital Partners LP, a Delaware limited partnership, and White Hat Capital Partners GP LLC, a Delaware limited liability company (collectively, the \"White Hat Parties\") (each of the Company and the White Hat Parties, a \"Party\" to this Agreement, and collectively, the \"Parties\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of Delaware applicable to agreements made and to be performed within that state."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.08,
+    "input_tokens": 4256,
+    "output_tokens": 771,
+    "thinking_tokens": 0
+  }
+}

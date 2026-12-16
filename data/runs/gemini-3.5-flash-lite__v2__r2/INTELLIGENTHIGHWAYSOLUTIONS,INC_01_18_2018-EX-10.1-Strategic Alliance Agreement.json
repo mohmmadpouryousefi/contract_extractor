@@ -1,0 +1,59 @@
+{
+  "doc_id": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Bravatek Solutions, Inc.",
+          "alias": "Bravatek"
+        },
+        {
+          "name": "Fazync LLC",
+          "alias": "Fazync"
+        },
+        {
+          "name": "Intelligent Highway Solutions, Inc.",
+          "alias": "IHSI"
+        }
+      ],
+      "quote": "This agreement is made and entered into this 10th day of January, 2018 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (\"Bravatek\"), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas 78741 and Fazync LLC, a limited liability company organized under the laws of the State of Colorado with an address at 2376 Gold River Drive, Rancho Cordova, CA 95670 (\"Fazync\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 1,
+        "day": 10
+      },
+      "quote": "This agreement is made and entered into this 10th day of January, 2018 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (\"Bravatek\"), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas 78741 and Fazync LLC, a limited liability company organized under the laws of the State of Colorado with an address at 2376 Gold River Drive, Rancho Cordova, CA 95670 (\"Fazync\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 1,
+        "day": 10
+      },
+      "quote": "The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew."
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may also be terminated by either party upon ninety (90) days written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.01,
+    "input_tokens": 2295,
+    "output_tokens": 643,
+    "thinking_tokens": 0
+  }
+}

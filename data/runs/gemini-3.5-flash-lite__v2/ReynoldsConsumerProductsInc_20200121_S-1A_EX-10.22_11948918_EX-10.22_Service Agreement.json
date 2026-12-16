@@ -1,0 +1,51 @@
+{
+  "doc_id": "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Reynolds Group Holdings Inc.",
+          "alias": "RGHI"
+        },
+        {
+          "name": "Reynolds Consumer Products Inc.",
+          "alias": "RCP"
+        }
+      ],
+      "quote": "TRANSITION SERVICES AGREEMENT (the \"Agreement\") dated as of [•], 2020, between Reynolds Group Holdings Inc., a Delaware corporation (\"RGHI\"), and Reynolds Consumer Products Inc., a Delaware corporation, (the \"Company\" or \"RCP\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 2,
+        "day": 4
+      },
+      "quote": "Effective February 4, 2020 (the \"Commencement Date\"), RCP is undertaking an initial public offering of shares of common stock and thereafter the Company will no longer be a subsidiary of RGHL."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Illinois",
+      "quote": "This Agreement shall be governed in all respects, including as to validity, interpretation and effect, by the Laws of the State of Illinois, without giving effect to its principles or rules of conflict of laws, to the extent such principles or rules are not mandatorily applicable by statute and would permit or require the application of the Laws of another jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Except as agreed by the Parties in writing or as otherwise stated in the Exhibits, Company may terminate for convenience any Transition Service, and RGHI may terminate for convenience any Reverse Transition Service, upon 30 days' prior written notice of such termination..."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.15,
+    "input_tokens": 25476,
+    "output_tokens": 455,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Oaktree Capital Management, L.P.",
+          "alias": "Oaktree US"
+        },
+        {
+          "name": "Oaktree Capital Management (International) Limited",
+          "alias": "the Sub-Advisor"
+        }
+      ],
+      "quote": "BETWEEN:\n\n(1) Oaktree Capital Management, L.P. a Delaware limited partnership of 333 South Grand Avenue, 28th Floor, Los Angeles, CA 90071 (\"Oaktree US\"); and\n\n(2) Oaktree Capital Management (International) Limited, a private limited company (registered number 11311066) registered in England and Wales of Verde, 10 Bressenden Place, London, SW1E 5DH (the \"Sub-Advisor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 9,
+        "day": 25
+      },
+      "quote": "THIS SERVICES AGREEMENT (this \"Agreement\") is made on 25 September 2018"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 9,
+        "day": 25
+      },
+      "quote": "The parties hereby agree that the Terminated Agreement shall terminate and cease to have effect for all purposes, and shall simultaneously be replaced by this Agreement, with effect from 25 September 2018 (the \"Effective Date\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "England and Wales",
+      "quote": "This Agreement is governed by the laws of England and Wales."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may be terminated, either in respect of a Fund or in its entirety, by either Oaktree US or the Sub-Advisor for any reason upon 30 days' written notice to the other."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.7,
+    "input_tokens": 5069,
+    "output_tokens": 527,
+    "thinking_tokens": 0
+  }
+}

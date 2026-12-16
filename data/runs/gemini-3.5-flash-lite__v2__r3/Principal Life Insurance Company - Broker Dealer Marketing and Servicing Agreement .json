@@ -1,0 +1,51 @@
+{
+  "doc_id": "Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement ",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Principal Life Insurance Company",
+          "alias": "Issuer"
+        },
+        {
+          "name": "Princor Financial Services Corporation",
+          "alias": "Distributor"
+        },
+        {
+          "name": "_______________________ and its duly licensed insurance affiliates indicated on the signature page of this Agreement, if any",
+          "alias": "Broker Dealer"
+        }
+      ],
+      "quote": "This Broker Dealer Marketing and Servicing Agreement for Variable Annuity Contracts (the \"Agreement\") is effective this ______ day of ________________, 2013, by and among Principal Life Insurance Company (\"Issuer\") and Princor Financial Services Corporation (\"Distributor\"), on the one hand, and _______________________ and its duly licensed insurance affiliates indicated on the signature page of this Agreement, if any, (collectively \"Broker Dealer\"), on the other hand."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Iowa",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Iowa."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Any Party hereto may terminate this Agreement at any time upon prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.4,
+    "input_tokens": 6165,
+    "output_tokens": 373,
+    "thinking_tokens": 0
+  }
+}

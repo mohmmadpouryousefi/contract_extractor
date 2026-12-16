@@ -1,0 +1,55 @@
+{
+  "doc_id": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Twin Cities Power Holdings, LLC",
+          "alias": "Company"
+        },
+        {
+          "name": "Redwater LLC",
+          "alias": "Contractor"
+        }
+      ],
+      "quote": "This OUTSOURCING AGREEMENT is entered into as of this  day of , 2012 by and between Twin Cities Power Holdings, LLC, a  Minnesota limited liability company (the \"Company\"), and Redwater LLC, a Minnesota limited liability company (the \"Contractor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2012,
+        "month": null,
+        "day": null
+      },
+      "quote": "This OUTSOURCING AGREEMENT is entered into as of this  day of , 2012 by and between Twin Cities Power Holdings, LLC, a  Minnesota limited liability company (the \"Company\"), and Redwater LLC, a Minnesota limited liability company (the \"Contractor\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2012,
+        "month": null,
+        "day": null
+      },
+      "quote": "This Agreement shall become effective as of the date first set forth above, and shall continue in full force and effect until terminated as provided below."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Minnesota",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Minnesota, without regard to conflict of law principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The Company will have the ability to terminate this Agreement by giving 60 days' prior written notice to the Contractor."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.88,
+    "input_tokens": 13877,
+    "output_tokens": 459,
+    "thinking_tokens": 0
+  }
+}

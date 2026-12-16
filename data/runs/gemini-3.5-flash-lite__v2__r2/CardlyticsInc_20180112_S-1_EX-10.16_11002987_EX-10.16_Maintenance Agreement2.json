@@ -1,0 +1,47 @@
+{
+  "doc_id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Bank of America, N.A.",
+          "alias": "Bank of America"
+        },
+        {
+          "name": "<<enter Company Name>>",
+          "alias": "Supplier"
+        }
+      ],
+      "quote": "This Customization Schedule is attached to the Software License, Customization and Maintenance Agreement (the \"Agreement\") executed by and between Bank of America, N.A. (\"Bank of America\") and <<enter Company Name>> (\"Supplier\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.58,
+    "input_tokens": 1201,
+    "output_tokens": 255,
+    "thinking_tokens": 0
+  }
+}

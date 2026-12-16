@@ -1,0 +1,51 @@
+{
+  "doc_id": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MediWound Ltd.",
+          "alias": "MediWound"
+        },
+        {
+          "name": "Challenge Bioproducts Corporation Ltd.",
+          "alias": "CBC"
+        }
+      ],
+      "quote": "This Supply Agreement (\"Agreement\") was made and entered into as of the 11 day of January, 2001 by and between MediWound Ltd., a corporation organized and existing under the laws of Israel (hereinafter referred to as \"MediWound\") and Challenge Bioproducts Corporation Ltd., a corporation organized and existing under the laws of the Republic of China (hereinafter referred to as \"CBC\") and amended by the parties on February 28, 2010 (\"Amendment Effective Date\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2001,
+        "month": 1,
+        "day": 11
+      },
+      "quote": "This Supply Agreement (\"Agreement\") was made and entered into as of the 11 day of January, 2001 by and between MediWound Ltd., a corporation organized and existing under the laws of Israel (hereinafter referred to as \"MediWound\") and Challenge Bioproducts Corporation Ltd., a corporation organized and existing under the laws of the Republic of China (hereinafter referred to as \"CBC\") and amended by the parties on February 28, 2010 (\"Amendment Effective Date\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement is made under and subject to the provision of the substantive laws of the State of New York, without giving effect to its conflict of law rules."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "MediWound may terminate this Agreement at any time, by 6 (six) months prior notice in writing."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.08,
+    "input_tokens": 11007,
+    "output_tokens": 505,
+    "thinking_tokens": 0
+  }
+}

@@ -19,7 +19,7 @@ GOLD_PATH = Path("data/processed/gold.jsonl")
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--run", required=True)
-    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--split", default="dev", choices=["dev", "test", "unused"])
     args = parser.parse_args()
 
     run_dir = Path("data/runs") / args.run

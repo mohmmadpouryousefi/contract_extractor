@@ -1,0 +1,55 @@
+{
+  "doc_id": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "TOM WATSON",
+          "alias": "CONSULTANT"
+        },
+        {
+          "name": "ADAMS GOLF, LTD.",
+          "alias": "ADAMS GOLF"
+        }
+      ],
+      "quote": "This Agreement is entered into on January 13, 2005 between professional golfer, TOM WATSON, (hereinafter referred to as \"CONSULTANT\") and ADAMS GOLF, LTD. (hereinafter referred to as \"ADAMS GOLF\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 1,
+        "day": 13
+      },
+      "quote": "This Agreement is entered into on January 13, 2005 between professional golfer, TOM WATSON, (hereinafter referred to as \"CONSULTANT\") and ADAMS GOLF, LTD. (hereinafter referred to as \"ADAMS GOLF\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 1,
+        "day": 13
+      },
+      "quote": "IN WITNESS WHEREOF, the parties hereto have caused this Agreement to be executed as of the date first set forth above."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Kansas",
+      "quote": "This Agreement shall be governed and construed according to the laws of the State of Kansas."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.76,
+    "input_tokens": 6064,
+    "output_tokens": 419,
+    "thinking_tokens": 0
+  }
+}

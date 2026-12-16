@@ -1,0 +1,51 @@
+{
+  "doc_id": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "GARMAN ROUTING SYSTEMS, INC.",
+          "alias": "GARMAN"
+        },
+        {
+          "name": "SPARKLING SPRING WATER GROUP LIMITED",
+          "alias": "SPARKLING"
+        }
+      ],
+      "quote": "BETWEEN  GARMAN ROUTING SYSTEMS, INC. (\"GARMAN\")  AND  SPARKLING SPRING WATER GROUP LIMITED (\"SPARKLING\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 5,
+        "day": null
+      },
+      "quote": "Dated the ____ day of May, 2000."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "This Agreement and the license granted under this Agreement shall remain in effect perpetually as long as fees are paid by Sparkling in accordance with the Fee Schedule and the Agreement is not otherwise terminated in accordance with this Section."
+    },
+    "governing_law": {
+      "value": "Nova Scotia",
+      "quote": "This Agreement shall be governed by the laws of Nova Scotia and the laws of Canada applicable in Nova Scotia."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Sparkling may terminate this Agreement at any time upon ninety (90) calendar days written notice to Garman."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.47,
+    "input_tokens": 5879,
+    "output_tokens": 375,
+    "thinking_tokens": 0
+  }
+}

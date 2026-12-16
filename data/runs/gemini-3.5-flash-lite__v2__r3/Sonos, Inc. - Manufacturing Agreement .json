@@ -1,0 +1,59 @@
+{
+  "doc_id": "Sonos, Inc. - Manufacturing Agreement ",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Sonos, Inc.",
+          "alias": "Sonos"
+        },
+        {
+          "name": "Inventec Appliances Corporation",
+          "alias": "IAC"
+        }
+      ],
+      "quote": "This Manufacturing Agreement, including the Exhibits (\"Agreement\"), effective as of September 4, 2014 (\"Effective Date\"), is by and between Sonos, Inc., a Delaware corporation, having its principal offices at 223 E. De La Guerra Street, Santa Barbara, CA, 93101, USA (\"Sonos\"), and Inventec Appliances Corporation, having principal offices at 37, Wugong 5t h Road, Wugu District, New Taipei City, 24890, Taiwan, R.O.C. (\"IAC\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 9,
+        "day": 4
+      },
+      "quote": "This Manufacturing Agreement, including the Exhibits (\"Agreement\"), effective as of September 4, 2014 (\"Effective Date\"), is by and between Sonos, Inc., a Delaware corporation, having its principal offices at 223 E. De La Guerra Street, Santa Barbara, CA, 93101, USA (\"Sonos\"), and Inventec Appliances Corporation, having principal offices at 37, Wugong 5t h Road, Wugu District, New Taipei City, 24890, Taiwan, R.O.C. (\"IAC\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 9,
+        "day": 4
+      },
+      "quote": "This Manufacturing Agreement, including the Exhibits (\"Agreement\"), effective as of September 4, 2014 (\"Effective Date\"), is by and between Sonos, Inc., a Delaware corporation, having its principal offices at 223 E. De La Guerra Street, Santa Barbara, CA, 93101, USA (\"Sonos\"), and Inventec Appliances Corporation, having principal offices at 37, Wugong 5t h Road, Wugu District, New Taipei City, 24890, Taiwan, R.O.C. (\"IAC\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2017,
+        "month": 9,
+        "day": 4
+      },
+      "quote": "Unless terminated earlier as provided herein, this Agreement shall terminate on the date three (3) years from the Effective Date."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement shall be governed by the law of California, U.S.A. and the arbitrators shall apply California law to the merits of any dispute or claim, without reference to conflict of law principles."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either Party may terminate this Agreement hereunder for any reason at its convenience upon one hundred eighty (180) days prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.9,
+    "input_tokens": 22937,
+    "output_tokens": 755,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Miltenyi Biotec GmbH",
+          "alias": "Miltenyi"
+        },
+        {
+          "name": "Bellicum Pharmaceuticals, Inc.",
+          "alias": "Bellicum"
+        }
+      ],
+      "quote": "This Supply Agreement (this \"Agreement\") is made and entered into, effective as of March 27, 2019 (the \"Effective Date\"), by and between Miltenyi Biotec GmbH, a German corporation having an address at Friedrich-Ebert-Str. 68, 51429 Bergisch Gladbach, Germany (hereinafter referred to as \"Miltenyi\"), and Bellicum Pharmaceuticals, Inc., a US corporation, having a registered office at 2130 West Holcombe Boulevard, Suite 800, Houston, TX 77030 (on behalf of itself and its Affiliates, individually and collectively referred to as \"Bellicum\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 3,
+        "day": 27
+      },
+      "quote": "This Supply Agreement (this \"Agreement\") is made and entered into, effective as of March 27, 2019 (the \"Effective Date\"), by and between Miltenyi Biotec GmbH, a German corporation having an address at Friedrich-Ebert-Str. 68, 51429 Bergisch Gladbach, Germany (hereinafter referred to as \"Miltenyi\"), and Bellicum Pharmaceuticals, Inc., a US corporation, having a registered office at 2130 West Holcombe Boulevard, Suite 800, Houston, TX 77030 (on behalf of itself and its Affiliates, individually and collectively referred to as \"Bellicum\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 3,
+        "day": 27
+      },
+      "quote": "This Supply Agreement (this \"Agreement\") is made and entered into, effective as of March 27, 2019 (the \"Effective Date\"), by and between Miltenyi Biotec GmbH, a German corporation having an address at Friedrich-Ebert-Str. 68, 51429 Bergisch Gladbach, Germany (hereinafter referred to as \"Miltenyi\"), and Bellicum Pharmaceuticals, Inc., a US corporation, having a registered office at 2130 West Holcombe Boulevard, Suite 800, Houston, TX 77030 (on behalf of itself and its Affiliates, individually and collectively referred to as \"Bellicum\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2029,
+        "month": 3,
+        "day": 27
+      },
+      "quote": "The Agreement shall have an initial term of ten (10) years commencing from the Effective Date and ending on the tenth (10th) anniversary thereof (the \"Initial Term\"), unless earlier terminated by either Party in accordance with the provisions of Section 15.2 or Section 15.3."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed in all respects by, and construed and enforced in accordance with, the laws of the State of New York, USA, without regard to the conflict of law provisions thereof or the United Nations Convention on Contracts for the International Sale of Goods; provided, however, that any dispute relating to the scope, validity, enforceability or infringement of any Intellectual Property Right will be governed by, and construed and enforced in accordance with, the substantive laws of the jurisdiction in which such Intellectual Property Right applies."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Bellicum may terminate this Agreement or a particular Module upon ninety (90) days written notice to Miltenyi: 1) if Bellicum, in its sole and absolute discretion, discontinues or indefinitely suspends the development and/or commercialization of the Bellicum Product(s) or 2) without cause for any reason or no reason."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 4.03,
+    "input_tokens": 39352,
+    "output_tokens": 982,
+    "thinking_tokens": 0
+  }
+}

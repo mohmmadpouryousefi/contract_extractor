@@ -1,0 +1,55 @@
+{
+  "doc_id": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "DOT COM LLC, OBA Seattle Software Developers",
+          "alias": "Developer"
+        },
+        {
+          "name": "Pelican Delivers Inc.",
+          "alias": "Client"
+        }
+      ],
+      "quote": "THIS SOFTWARE DEVELOPMENT AGREEMENT (Agreement ) is made December 3rd, 2018 (the Effective Date) by and between DOT COM LLC, OBA Seattle Software Developers, a Delaware limited liability company (Developer ), and (Client) Pelican Delivers Inc. for the performance of software design services and software development as detailed herein (Developer and Client are individually referred to herein as a Party, and collectively as the Parties)."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 3
+      },
+      "quote": "THIS SOFTWARE DEVELOPMENT AGREEMENT (Agreement ) is made December 3rd, 2018 (the Effective Date) by and between DOT COM LLC, OBA Seattle Software Developers, a Delaware limited liability company (Developer ), and (Client) Pelican Delivers Inc. for the performance of software design services and software development as detailed herein (Developer and Client are individually referred to herein as a Party, and collectively as the Parties)."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 3
+      },
+      "quote": "THIS SOFTWARE DEVELOPMENT AGREEMENT (Agreement ) is made December 3rd, 2018 (the Effective Date) by and between DOT COM LLC, OBA Seattle Software Developers, a Delaware limited liability company (Developer ), and (Client) Pelican Delivers Inc. for the performance of software design services and software development as detailed herein (Developer and Client are individually referred to herein as a Party, and collectively as the Parties)."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Washington",
+      "quote": "This Agreement will be governed by the laws of the State of Washington without regards for its conflict of laws principle."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either Party may terminate this Agreement at any time during the term of this Agreement for any reason upon two weeks written notice to the other Party."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.73,
+    "input_tokens": 7159,
+    "output_tokens": 577,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "VERIZON OWNER TRUST 2020-A",
+          "alias": "Issuer"
+        },
+        {
+          "name": "VERIZON ABS LLC",
+          "alias": "Depositor"
+        },
+        {
+          "name": "CELLCO PARTNERSHIP d/b/a VERIZON WIRELESS",
+          "alias": "Servicer"
+        }
+      ],
+      "quote": "TRANSFER AND SERVICING AGREEMENT, dated as of January 29, 2020 (this \"Agreement\"), among VERIZON OWNER TRUST 2020-A, a Delaware statutory trust, as issuer (the \"Issuer\"), VERIZON ABS LLC, a Delaware limited liability company, as depositor (the \"Depositor\"), and Cellco Partnership d/b/a Verizon Wireless, a Delaware general partnership (\"Cellco\"), as servicer (in such capacity, the \"Servicer\"), as marketing agent (in such capacity, the \"Marketing Agent\") and as custodian (in such capacity, the \"Custodian\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 29
+      },
+      "quote": "TRANSFER AND SERVICING AGREEMENT, dated as of January 29, 2020 (this \"Agreement\"), among VERIZON OWNER TRUST 2020-A, a Delaware statutory trust, as issuer (the \"Issuer\"), VERIZON ABS LLC, a Delaware limited liability company, as depositor (the \"Depositor\"), and Cellco Partnership d/b/a Verizon Wireless, a Delaware general partnership (\"Cellco\"), as servicer (in such capacity, the \"Servicer\"), as marketing agent (in such capacity, the \"Marketing Agent\") and as custodian (in such capacity, the \"Custodian\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 29
+      },
+      "quote": "TRANSFER AND SERVICING AGREEMENT, dated as of January 29, 2020 (this \"Agreement\"), among VERIZON OWNER TRUST 2020-A, a Delaware statutory trust, as issuer (the \"Issuer\"), VERIZON ABS LLC, a Delaware limited liability company, as depositor (the \"Depositor\"), and Cellco Partnership d/b/a Verizon Wireless, a Delaware general partnership (\"Cellco\"), as servicer (in such capacity, the \"Servicer\"), as marketing agent (in such capacity, the \"Marketing Agent\") and as custodian (in such capacity, the \"Custodian\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "THIS AGREEMENT, INCLUDING THE RIGHTS AND DUTIES OF THE PARTIES HERETO, SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE INTERNAL LAWS OF THE STATE OF NEW YORK (INCLUDING SECTIONS 5-1401 AND 5-1402 OF THE GENERAL OBLIGATIONS LAW OF THE STATE OF NEW YORK, BUT WITHOUT REGARD TO ANY OTHERWISE APPLICABLE CONFLICTS OF LAW PRINCIPLES)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.37,
+    "input_tokens": 63247,
+    "output_tokens": 819,
+    "thinking_tokens": 0
+  }
+}

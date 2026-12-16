@@ -1,0 +1,55 @@
+{
+  "doc_id": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "HEMISPHERX BIOPHARMA, INC",
+          "alias": "HEMISPHERX"
+        },
+        {
+          "name": "Scientific Products Pharmaceutical Co. LTD",
+          "alias": "SCIEN"
+        }
+      ],
+      "quote": "WHEREAS HEMISPHERX is a biopharmaceutical company with headquarters at One Penn Center, 1617 JFK Boulevard, Suite 500, Philadelphia, PA 19103, U.S. (\"HEMISPHERX\") and Scientific Products Pharmaceutical Co. LTD is a pharmaceutical company with its primary offices located at Tahlia Street, P.O Box 10485, Riyadh 11433 Saudi Arabia (\" SCIEN\"), each a \"Party\" together, \"Parties\", and"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "IN WITNESS WHEREOF, the parties have executed this Agreement as of the last date below and in so doing acknowledge that they have a corporate authority to bind their respective organizations to this Agreement."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "A. The Term will be 3 years from Effective Date with an automatic 2 year term extensions unless otherwise advised by one of the Parties."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement and the transactions contemplated herein shall be governed by, and construed in accordance with, the laws of the State of Delaware, USA and disputes, if not resolved by the Parties, will be settled by binding arbitration in and under the rules of arbitration in London, England."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.18,
+    "input_tokens": 16299,
+    "output_tokens": 509,
+    "thinking_tokens": 0
+  }
+}

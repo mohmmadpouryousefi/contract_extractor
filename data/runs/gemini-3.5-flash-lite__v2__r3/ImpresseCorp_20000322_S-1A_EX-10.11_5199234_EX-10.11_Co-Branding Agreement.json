@@ -1,0 +1,59 @@
+{
+  "doc_id": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "VerticalNet, Inc.",
+          "alias": "VerticalNet"
+        },
+        {
+          "name": "Impresse Corporation",
+          "alias": "Impresse"
+        }
+      ],
+      "quote": "This Co-Branding Agreement (this \"Agreement\") dated March 3, 2000 (the \"Effective Date\") is entered into between VerticalNet, Inc., a Pennsylvania corporation having a principal place of business at 700 Dresher Road, Suite 100, Horsham, Pennsylvania, 19044 (\"VerticalNet\"), and Impresse Corporation, a California Corporation, having a principal place of business at 1309 South Mary Avenue, Sunnyvale, California, 94087 (\"Impresse\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 3,
+        "day": 3
+      },
+      "quote": "This Co-Branding Agreement (this \"Agreement\") dated March 3, 2000 (the \"Effective Date\") is entered into between VerticalNet, Inc., a Pennsylvania corporation having a principal place of business at 700 Dresher Road, Suite 100, Horsham, Pennsylvania, 19044 (\"VerticalNet\"), and Impresse Corporation, a California Corporation, having a principal place of business at 1309 South Mary Avenue, Sunnyvale, California, 94087 (\"Impresse\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2000,
+        "month": 3,
+        "day": 3
+      },
+      "quote": "This Co-Branding Agreement (this \"Agreement\") dated March 3, 2000 (the \"Effective Date\") is entered into between VerticalNet, Inc., a Pennsylvania corporation having a principal place of business at 700 Dresher Road, Suite 100, Horsham, Pennsylvania, 19044 (\"VerticalNet\"), and Impresse Corporation, a California Corporation, having a principal place of business at 1309 South Mary Avenue, Sunnyvale, California, 94087 (\"Impresse\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2001,
+        "month": 6,
+        "day": 3
+      },
+      "quote": "The Term of this Agreement shall begin on the Effective Date and shall end fifteen months therefrom."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by and interpreted under the laws of the State of Delaware without regard to its conflicts of law provisions."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.08,
+    "input_tokens": 10933,
+    "output_tokens": 690,
+    "thinking_tokens": 0
+  }
+}

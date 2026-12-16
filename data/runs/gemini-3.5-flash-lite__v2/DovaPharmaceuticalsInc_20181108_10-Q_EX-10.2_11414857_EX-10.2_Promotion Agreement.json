@@ -1,0 +1,59 @@
+{
+  "doc_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Dova Pharmaceuticals, Inc.",
+          "alias": "Dova"
+        },
+        {
+          "name": "Valeant Pharmaceuticals North America LLC",
+          "alias": "Valeant"
+        }
+      ],
+      "quote": "This Co-Promotion Agreement (this \"Agreement\") is entered into and dated as of September 26, 2018 (the \"Effective Date\") by and between Dova Pharmaceuticals, Inc., a Delaware corporation (\"Dova\"), and Valeant Pharmaceuticals North America LLC, a Delaware limited liability company (\"Valeant\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 9,
+        "day": 26
+      },
+      "quote": "This Co-Promotion Agreement (this \"Agreement\") is entered into and dated as of September 26, 2018 (the \"Effective Date\") by and between Dova Pharmaceuticals, Inc., a Delaware corporation (\"Dova\"), and Valeant Pharmaceuticals North America LLC, a Delaware limited liability company (\"Valeant\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 9,
+        "day": 26
+      },
+      "quote": "This Co-Promotion Agreement (this \"Agreement\") is entered into and dated as of September 26, 2018 (the \"Effective Date\") by and between Dova Pharmaceuticals, Inc., a Delaware corporation (\"Dova\"), and Valeant Pharmaceuticals North America LLC, a Delaware limited liability company (\"Valeant\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2022,
+        "month": 9,
+        "day": 26
+      },
+      "quote": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\")."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either Party shall have the right to terminate this Agreement before the end of the Term for its convenience upon [***] written notice to the other Party (and any such termination shall become effective at the end of such [***]); [***]."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.46,
+    "input_tokens": 38200,
+    "output_tokens": 593,
+    "thinking_tokens": 0
+  }
+}

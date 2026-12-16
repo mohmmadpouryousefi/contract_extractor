@@ -1,0 +1,59 @@
+{
+  "doc_id": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "TOUCHSTAR SOFTWARE CORPORATION",
+          "alias": "TouchStar"
+        },
+        {
+          "name": "WORLDWIDE STRATEGIES",
+          "alias": "Reseller"
+        }
+      ],
+      "quote": "This Reseller Agreement is made and entered into as of this 14 day of SEPTEMBER, 200_ (the \"Effective Date\"), by and between TOUCHSTAR SOFTWARE CORPORATION, a Delaware corporation with its principal place of business at 3025 South Parker Road, Suite 925, Aurora, Colorado 80014, United States (\"TouchStar\"), and WORLDWIDE STRATEGIES, a NEVADA corporation, with its principal place of business at 3801-E FLORIDA AVE STE 400 DENVER, CO 80210 (\"Reseller\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "quote": "TOUCHSTAR SOFTWARE CORPORATION RESELLER AGREEMENT DATED SEPTEMBER 14, 2005"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 9,
+        "day": 14
+      },
+      "quote": "This Reseller Agreement is made and entered into as of this 14 day of SEPTEMBER, 200_ (the \"Effective Date\"), by and between TOUCHSTAR SOFTWARE CORPORATION, a Delaware corporation with its principal place of business at 3025 South Parker Road, Suite 925, Aurora, Colorado 80014, United States (\"TouchStar\"), and WORLDWIDE STRATEGIES, a NEVADA corporation, with its principal place of business at 3801-E FLORIDA AVE STE 400 DENVER, CO 80210 (\"Reseller\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2006,
+        "month": 9,
+        "day": 14
+      },
+      "quote": "This Agreement shall continue in force for a term of twelve (12) months from the Effective Date, unless terminated earlier under the provisions of this Article 8 (the \"Term\"); PROVIDED that TouchStar shall have the right to terminate this Agreement at any time after the Effective Date upon not less than fifteen (15) days' prior written notice to Reseller."
+    },
+    "governing_law": {
+      "value": "Colorado",
+      "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAWS OF THE STATE OF COLORADO, UNITED STATES, WITHOUT REGARD TO ITS PRINCIPLES REGARDING CONFLICT OF LAWS."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "PROVIDED that TouchStar shall have the right to terminate this Agreement at any time after the Effective Date upon not less than fifteen (15) days' prior written notice to Reseller."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.24,
+    "input_tokens": 16340,
+    "output_tokens": 738,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Bank of South Pacific Ltd",
+          "alias": "BSP"
+        },
+        {
+          "name": "Datec (PNG) LTD",
+          "alias": "Datec"
+        }
+      ],
+      "quote": "This Network Management Outsourcing Agreement incorporates the terms and conditions for the provision of Network Outsourcing Services and Deliverables by Datec (PNG) LTD (Datec) to the Bank of South Pacific Limited (BSP)."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2004,
+        "month": 5,
+        "day": null
+      },
+      "quote": "Datec Contact Details [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] Commercial in Confidence Page 2 May 2004"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2004,
+        "month": 6,
+        "day": 16
+      },
+      "quote": "The commencement date for this contract will be 16th June 2004."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2009,
+        "month": 6,
+        "day": 16
+      },
+      "quote": "The initial term of the contracted agreement is 5 years from the commencement date."
+    },
+    "governing_law": {
+      "value": "Papua New Guinea",
+      "quote": "This agreement will be constructed in accordance with the laws of Papua New Guinea and the parties submit to the non-exclusive jurisdiction of the National Court of Justice of Papua New Guinea."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The BSP may terminate the whole or any part of this agreement for convenience at any time by giving Datec at least 6 months prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.74,
+    "input_tokens": 19606,
+    "output_tokens": 484,
+    "thinking_tokens": 0
+  }
+}

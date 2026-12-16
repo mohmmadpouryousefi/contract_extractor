@@ -1,0 +1,63 @@
+{
+  "doc_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "WPT Enterprises, Inc.",
+          "alias": "WPT"
+        },
+        {
+          "name": "ZYNGA INC.",
+          "alias": "Zynga US"
+        },
+        {
+          "name": "ZYNGA GAME IRELAND LIMITED",
+          "alias": "Zynga Ireland"
+        }
+      ],
+      "quote": "This JOINT CONTENT LICENSE AGREEMENT (the \"Agreement\"), dated February 1, 2018 (the \"Effective Date\"), is made by and between WPT Enterprises, Inc., a Delaware corporation, with offices located at 1920 Main Street, Suite 1150, Irvine, CA 92614 (\"WPT\"), and ZYNGA INC., a Delaware corporation with offices located at 699 8th Street, San Francisco CA, 94103 (\"Zynga US\") and ZYNGA GAME IRELAND LIMITED, a limited company organized under the laws of Ireland, resident in Ireland and having its registered office located at The Oval, Building One, Third Floor 160 Shelbourne Road Ballsbridge 4 Co. Dublin Ireland (\"Zynga Ireland,\" and together with Zynga US and their respective Affiliates, \"Zynga\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 2,
+        "day": 1
+      },
+      "quote": "This JOINT CONTENT LICENSE AGREEMENT (the \"Agreement\"), dated February 1, 2018 (the \"Effective Date\"), is made by and between WPT Enterprises, Inc., a Delaware corporation, with offices located at 1920 Main Street, Suite 1150, Irvine, CA 92614 (\"WPT\"), and ZYNGA INC., a Delaware corporation with offices located at 699 8th Street, San Francisco CA, 94103 (\"Zynga US\") and ZYNGA GAME IRELAND LIMITED, a limited company organized under the laws of Ireland, resident in Ireland and having its registered office located at The Oval, Building One, Third Floor 160 Shelbourne Road Ballsbridge 4 Co. Dublin Ireland (\"Zynga Ireland,\" and together with Zynga US and their respective Affiliates, \"Zynga\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 2,
+        "day": 1
+      },
+      "quote": "This JOINT CONTENT LICENSE AGREEMENT (the \"Agreement\"), dated February 1, 2018 (the \"Effective Date\"), is made by and between WPT Enterprises, Inc., a Delaware corporation, with offices located at 1920 Main Street, Suite 1150, Irvine, CA 92614 (\"WPT\"), and ZYNGA INC., a Delaware corporation with offices located at 699 8th Street, San Francisco CA, 94103 (\"Zynga US\") and ZYNGA GAME IRELAND LIMITED, a limited company organized under the laws of Ireland, resident in Ireland and having its registered office located at The Oval, Building One, Third Floor 160 Shelbourne Road Ballsbridge 4 Co. Dublin Ireland (\"Zynga Ireland,\" and together with Zynga US and their respective Affiliates, \"Zynga\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2021,
+        "month": 2,
+        "day": 1
+      },
+      "quote": "This Agreement will be in effect for three (3) years from the Effective Date (\"Initial Term\") unless terminated earlier in accordance with this Agreement."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement will for all purposes be governed by and interpreted in accordance with the laws of the State of California without giving effect to any conflict of laws principles that require the application of the laws of a different state."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.84,
+    "input_tokens": 8169,
+    "output_tokens": 964,
+    "thinking_tokens": 0
+  }
+}

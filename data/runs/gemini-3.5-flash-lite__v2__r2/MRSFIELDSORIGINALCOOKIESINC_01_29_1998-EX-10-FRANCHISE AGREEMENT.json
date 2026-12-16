@@ -1,0 +1,47 @@
+{
+  "doc_id": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Pretzel Time, Inc.",
+          "alias": "Pretzel Time"
+        }
+      ],
+      "quote": "This agreement is made and entered into this day of , 19 (hereinafter referred to as \"Effective Date\") by and between Pretzel Time, Inc., a Pennsylvania corporation with its principal place of business at 4800 Linglestown Road, Suite 202, Harrisburg, Pennsylvania 17112 trading and doing business as Pretzel Time (hereinafter referred to as Pretzel Time) and Franchisee (as defined below) who hereby agrees to the following:"
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2016,
+        "month": null,
+        "day": null
+      },
+      "quote": "The term of this Agreement shall commence on the Effective Date of this Agreement and shall expire twenty (20) years from the effective date of this Agreement."
+    },
+    "governing_law": {
+      "value": "Pennsylvania",
+      "quote": "Except to the extent governed by the U.S. Trademark Act of 1946 (Lanham Act, 15 U.S.C. \"1051 et seq.), this Agreement, the other agreements referred herein, and the offer and the sale of the franchise shall be governed in all respects and aspects by the laws of the Commonwealth of Pennsylvania and expressly excluding the laws pertaining to the choice of law and conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.11,
+    "input_tokens": 58047,
+    "output_tokens": 416,
+    "thinking_tokens": 0
+  }
+}

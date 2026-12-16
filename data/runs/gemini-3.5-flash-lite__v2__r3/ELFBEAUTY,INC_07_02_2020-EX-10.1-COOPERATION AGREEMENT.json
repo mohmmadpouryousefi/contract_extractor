@@ -1,0 +1,75 @@
+{
+  "doc_id": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "e.l.f. Beauty, Inc.",
+          "alias": "the Company"
+        },
+        {
+          "name": "Marathon Partners Equity Management, LLC",
+          "alias": "Marathon Partners"
+        },
+        {
+          "name": "Marathon Partners L.P.",
+          "alias": "the Marathon Parties"
+        },
+        {
+          "name": "Marathon Focus Fund L.P.",
+          "alias": "the Marathon Parties"
+        },
+        {
+          "name": "Marathon Partners LUX Fund, L.P.",
+          "alias": "the Marathon Parties"
+        },
+        {
+          "name": "Cibelli Research & Management, LLC",
+          "alias": "the Marathon Parties"
+        },
+        {
+          "name": "Mario Cibelli",
+          "alias": "the Marathon Parties"
+        }
+      ],
+      "quote": "This Cooperation Agreement (\"Agreement\") is entered into as of July 1, 2020, by and between e.l.f. Beauty, Inc., a Delaware corporation (the \"Company\"), and Marathon Partners Equity Management, LLC (\"Marathon Partners\"), Marathon Partners L.P., Marathon Focus Fund L.P., Marathon Partners LUX Fund, L.P., Cibelli Research & Management, LLC and Mario Cibelli (collectively, the \"Marathon Parties\") (each of the Company, on the one hand, and the Marathon Parties, on the other hand, a \"Party\" to this Agreement, and collectively, the \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 7,
+        "day": 1
+      },
+      "quote": "This Cooperation Agreement (\"Agreement\") is entered into as of July 1, 2020, by and between e.l.f. Beauty, Inc., a Delaware corporation (the \"Company\"), and Marathon Partners Equity Management, LLC (\"Marathon Partners\"), Marathon Partners L.P., Marathon Focus Fund L.P., Marathon Partners LUX Fund, L.P., Cibelli Research & Management, LLC and Mario Cibelli (collectively, the \"Marathon Parties\") (each of the Company, on the one hand, and the Marathon Parties, on the other hand, a \"Party\" to this Agreement, and collectively, the \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 7,
+        "day": 1
+      },
+      "quote": "This Cooperation Agreement (\"Agreement\") is entered into as of July 1, 2020, by and between e.l.f. Beauty, Inc., a Delaware corporation (the \"Company\"), and Marathon Partners Equity Management, LLC (\"Marathon Partners\"), Marathon Partners L.P., Marathon Focus Fund L.P., Marathon Partners LUX Fund, L.P., Cibelli Research & Management, LLC and Mario Cibelli (collectively, the \"Marathon Parties\") (each of the Company, on the one hand, and the Marathon Parties, on the other hand, a \"Party\" to this Agreement, and collectively, the \"Parties\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of Delaware applicable to agreements made and to be performed within that state, without giving effect to any law or principals of law that would result in the application of the laws of any other jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.44,
+    "input_tokens": 9856,
+    "output_tokens": 887,
+    "thinking_tokens": 0
+  }
+}

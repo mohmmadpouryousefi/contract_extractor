@@ -1,0 +1,55 @@
+{
+  "doc_id": "TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Todos Medical Ltd.",
+          "alias": "Todos"
+        },
+        {
+          "name": "Care G. B. Plus Ltd.",
+          "alias": "Reseller"
+        }
+      ],
+      "quote": "THIS AGREEMENT is made and entered into this 20t h day of December 2018 (the \"Effective Date\"), by and between Todos Medical Ltd., a corporation organized and existing under the laws of the State of Israel, with an address at 1 Hamada St., Rehovot, Israel (\"Todos\") and Care G. B. Plus Ltd., a corporation organized and existing under the laws of the State of Israel, with an address at Rechov HaYasmin 50, Carmei Yosef, Israel (the \"Reseller\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 20
+      },
+      "quote": "THIS AGREEMENT is made and entered into this 20t h day of December 2018 (the \"Effective Date\"), by and between Todos Medical Ltd., a corporation organized and existing under the laws of the State of Israel, with an address at 1 Hamada St., Rehovot, Israel (\"Todos\") and Care G. B. Plus Ltd., a corporation organized and existing under the laws of the State of Israel, with an address at Rechov HaYasmin 50, Carmei Yosef, Israel (the \"Reseller\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 20
+      },
+      "quote": "THIS AGREEMENT is made and entered into this 20t h day of December 2018 (the \"Effective Date\"), by and between Todos Medical Ltd., a corporation organized and existing under the laws of the State of Israel, with an address at 1 Hamada St., Rehovot, Israel (\"Todos\") and Care G. B. Plus Ltd., a corporation organized and existing under the laws of the State of Israel, with an address at Rechov HaYasmin 50, Carmei Yosef, Israel (the \"Reseller\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Israel",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Israel, and the courts of Tel-Aviv, Israel"
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.88,
+    "input_tokens": 7415,
+    "output_tokens": 649,
+    "thinking_tokens": 0
+  }
+}

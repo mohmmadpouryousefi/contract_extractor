@@ -1,0 +1,47 @@
+{
+  "doc_id": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Franchisee",
+          "alias": "Franchisee"
+        },
+        {
+          "name": "Member",
+          "alias": "Member"
+        }
+      ],
+      "quote": "THIS SAMPLE OF NON-DISCLOSURE AND NON-COMPETITION AGREEMENT ( \"Agreement\")  is  made this  _____ day of _________, 20___, by and between ___________________________ (the \"Franchisee\"), and ___________________________, who is an officer, director, or employee of Franchisee (the \"Member\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.47,
+    "input_tokens": 2021,
+    "output_tokens": 273,
+    "thinking_tokens": 0
+  }
+}

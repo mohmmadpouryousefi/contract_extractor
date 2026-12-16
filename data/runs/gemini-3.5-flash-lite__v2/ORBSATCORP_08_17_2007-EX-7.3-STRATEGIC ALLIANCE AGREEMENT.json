@@ -1,0 +1,59 @@
+{
+  "doc_id": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "UTEK Corporation",
+          "alias": "UTK"
+        },
+        {
+          "name": "World Energy Solutions",
+          "alias": "AVDU"
+        }
+      ],
+      "quote": "This Strategic Alliance Agreement is made and entered into this 9th day of September 2005, by and between UTEK Corporation (\"UTK\"), 202 South Wheeler Street, Plant City, Florida 33566 a Delaware corporation, and World Energy Solutions, (\"AVDU\"), 3900A 31st Street North, St. Petersburg, Florida, a Florida corporation."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 9,
+        "day": 9
+      },
+      "quote": "This Strategic Alliance Agreement is made and entered into this 9th day of September 2005, by and between UTEK Corporation (\"UTK\"), 202 South Wheeler Street, Plant City, Florida 33566 a Delaware corporation, and World Energy Solutions, (\"AVDU\"), 3900A 31st Street North, St. Petersburg, Florida, a Florida corporation."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 9,
+        "day": 9
+      },
+      "quote": "This Strategic Alliance Agreement is made and entered into this 9th day of September 2005, by and between UTEK Corporation (\"UTK\"), 202 South Wheeler Street, Plant City, Florida 33566 a Delaware corporation, and World Energy Solutions, (\"AVDU\"), 3900A 31st Street North, St. Petersburg, Florida, a Florida corporation."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2006,
+        "month": 9,
+        "day": 9
+      },
+      "quote": "The term of the Agreement will be for 12 months unless terminated sooner."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either party may terminate this Agreement at any time with 30 days written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.78,
+    "input_tokens": 4436,
+    "output_tokens": 585,
+    "thinking_tokens": 0
+  }
+}

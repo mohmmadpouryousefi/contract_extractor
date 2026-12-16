@@ -1,0 +1,59 @@
+{
+  "doc_id": "WESTERN COPPER - NON-COMPETITION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "GLAMIS GOLD LTD.",
+          "alias": "Glamis"
+        },
+        {
+          "name": "WESTERN COPPER CORPORATION",
+          "alias": "Western Copper"
+        }
+      ],
+      "quote": "BETWEEN: GLAMIS GOLD LTD., a company incorporated under the laws of the Province of British Columbia, having an office at 310-5190 Neil Road, Reno, Nevada 89502 (\"Glam is\") AND: WESTERN COPPER CORPORATION, a company incorporated under the laws of the Province of British Columbia, having an office at 2050-1111 West Georgia Street, Vancouver. B.C. V6E 4M3 (\"Western Copper\")"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2006,
+        "month": 5,
+        "day": 3
+      },
+      "quote": "THIS AGREEMENT is dated May 3,2006."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2006,
+        "month": 5,
+        "day": 3
+      },
+      "quote": "(f) Effective Date means May 3, 200ri or such later date as determined under the Arrangement Agreement,"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2008,
+        "month": 5,
+        "day": 3
+      },
+      "quote": "2.1 Western Copper covenants and agrees with Glamis that, for a period of 2 years after the Effective Date, it will not, directly or indirectly, either individually or in partnership or jointly or in conjunction with any Person, which will include being a principal, agent, shareholder, or advisor of such Person or in any other manner whatsoever,"
+    },
+    "governing_law": {
+      "value": "British Columbia",
+      "quote": "This Agreement will be governed exclusively by and construed in accordance with the laws of the Province of British Columbia, and the parties attorn to the exclusive jurisdiction of the Courts of British Columbia."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.73,
+    "input_tokens": 4190,
+    "output_tokens": 545,
+    "thinking_tokens": 0
+  }
+}

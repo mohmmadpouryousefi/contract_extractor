@@ -1,0 +1,63 @@
+{
+  "doc_id": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "VerticalNet, Inc.",
+          "alias": "VNI"
+        },
+        {
+          "name": "VerticalNet Enterprises LLC",
+          "alias": "VNE"
+        },
+        {
+          "name": "Converge, Inc.",
+          "alias": "Converge"
+        }
+      ],
+      "quote": "This Maintenance and Support Agreement (this \"Agreement\") is entered on this 9th day of October, 2001 and is deemed effective as of October 1, 2001 (the \"Effective Date\"), by and between VerticalNet, Inc. (\"VNI\") and VerticalNet Enterprises LLC, formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions (\"VNE\"; collectively with VNI, \"Vert\"), on the one hand, and Converge, Inc. (\"Converge\") on the other hand."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2001,
+        "month": 10,
+        "day": 9
+      },
+      "quote": "This Maintenance and Support Agreement (this \"Agreement\") is entered on this 9th day of October, 2001 and is deemed effective as of October 1, 2001 (the \"Effective Date\"), by and between VerticalNet, Inc. (\"VNI\") and VerticalNet Enterprises LLC, formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions (\"VNE\"; collectively with VNI, \"Vert\"), on the one hand, and Converge, Inc. (\"Converge\") on the other hand."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2001,
+        "month": 10,
+        "day": 1
+      },
+      "quote": "This Maintenance and Support Agreement (this \"Agreement\") is entered on this 9th day of October, 2001 and is deemed effective as of October 1, 2001 (the \"Effective Date\"), by and between VerticalNet, Inc. (\"VNI\") and VerticalNet Enterprises LLC, formerly known as Tradeum, Inc. which d/b/a VerticalNet Solutions (\"VNE\"; collectively with VNI, \"Vert\"), on the one hand, and Converge, Inc. (\"Converge\") on the other hand."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2003,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "The initial period of this Agreement (the \"Initial Term\") shall commence upon the Effective Date and continue until March 31, 2003."
+    },
+    "governing_law": {
+      "value": "Pennsylvania",
+      "quote": "This Agreement and performance under this Agreement shall be governed by the laws of the United States of America and of the Commonwealth of Pennsylvania as applied to agreements entered into and to be performed entirely within Pennsylvania between Pennsylvania residents, excluding its conflicts of law provisions."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.37,
+    "input_tokens": 15202,
+    "output_tokens": 747,
+    "thinking_tokens": 0
+  }
+}

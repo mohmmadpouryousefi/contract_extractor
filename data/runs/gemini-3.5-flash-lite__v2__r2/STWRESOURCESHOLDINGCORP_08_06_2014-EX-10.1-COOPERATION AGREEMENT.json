@@ -1,0 +1,51 @@
+{
+  "doc_id": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "City of Fort Stockton, Texas",
+          "alias": "COFS"
+        },
+        {
+          "name": "STW Resources Holding Corp.",
+          "alias": "STW"
+        }
+      ],
+      "quote": "This AGREEMENT regarding development of water well(s) in the Capitan Reef Aquifer Formation (the \"AGREEMENT\") is entered into by the City of Fort Stockton, Texas, a Texas Type A-General Law city (\"COFS\") and STW Resources Holding Corp., a Nevada corporation (\"STW\"), effective as of the last date of signature on the signature pages below."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2044,
+        "month": null,
+        "day": null
+      },
+      "quote": "3. Term. Subject to the other provisions contained herein, this AGREEMENT shall be for a term of thirty (30) years from the Effective Date, which shall automatically renew from year-to-year thereafter unless terminated by a Party upon sixty (60) days' written notice after the end of the term."
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "18. Venue. This AGREEMENT is controlled by the laws of the State of Texas, and venue for any actions brought to enforce this AGREEMENT shall be brought exclusively in a court of competent jurisdiction in Pecos County, Texas."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "11. STW Termination Rights. STW shall have the right to unilaterally terminate the provisions of this AGREEMENT related only to the Property, and not proceed further after the completion of any phase of the project and not incur any additional costs."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.58,
+    "input_tokens": 6569,
+    "output_tokens": 459,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "INVASIX LTD.",
+          "alias": "Customer"
+        },
+        {
+          "name": "FLEXTRONICS ISRAEL LTD.",
+          "alias": "Contractor"
+        }
+      ],
+      "quote": "This Turn - Key Manufacturing Agreement (the \"Agreement\") is effective as of the 1.4.2011 (the \"Effective Date\") by and between: INVASIX LTD., with a principal place of business at Tavor Building, Shaar Yokneam, POB 533, Yokneam 20692, Israel. Hereinafter referred to as \"Customer\" And FLEXTRONICS ISRAEL LTD. with a principal place of business at Industrial Zone Migdal Haemek 23108 P.O.B. 867, Israel. Hereinafter referred to as \"Contractor.\""
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2011,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "This Turn - Key Manufacturing Agreement (the \"Agreement\") is effective as of the 1.4.2011 (the \"Effective Date\") by and between: INVASIX LTD., with a principal place of business at Tavor Building, Shaar Yokneam, POB 533, Yokneam 20692, Israel."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2011,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "This Turn - Key Manufacturing Agreement (the \"Agreement\") is effective as of the 1.4.2011 (the \"Effective Date\") by and between: INVASIX LTD., with a principal place of business at Tavor Building, Shaar Yokneam, POB 533, Yokneam 20692, Israel."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Israel",
+      "quote": "The construction, interpretation and performance of this Agreement and all transactions under it shall be governed by the law of the State of Israel, without giving effect to choice of law rules, and both Parties consent to jurisdiction by the courts of the City of Haifa."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Notwithstanding anything to the contrary stated in this Agreement, either party may terminate this Agreement at any time without cause by giving to the other party, not less than four (4) months written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.88,
+    "input_tokens": 8850,
+    "output_tokens": 639,
+    "thinking_tokens": 0
+  }
+}

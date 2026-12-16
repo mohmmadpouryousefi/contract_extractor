@@ -1,0 +1,59 @@
+{
+  "doc_id": "MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Martin Operating Partnership L.P.",
+          "alias": "Owner"
+        },
+        {
+          "name": "Midstream Fuel Service LLC",
+          "alias": "Charterer"
+        }
+      ],
+      "quote": "THIS MARINE TRANSPORTATION AGREEMENT (this \"Agreement\") is executed this 23rd day of December, 2003, by and between Martin Operating Partnership L.P., a Delaware limited partnership (\"Owner\"), and Midstream Fuel Service LLC, an Alabama limited liability company (\"Charterer\"), in order to evidence the agreement of such parties with respect to Owner's provision of marine transportation services with respect to #2 fuel oil and high sulfur diesel on board its marine vessels under the following terms and conditions."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2003,
+        "month": 12,
+        "day": 23
+      },
+      "quote": "THIS MARINE TRANSPORTATION AGREEMENT (this \"Agreement\") is executed this 23rd day of December, 2003, by and between Martin Operating Partnership L.P., a Delaware limited partnership (\"Owner\"), and Midstream Fuel Service LLC, an Alabama limited liability company (\"Charterer\"), in order to evidence the agreement of such parties with respect to Owner's provision of marine transportation services with respect to #2 fuel oil and high sulfur diesel on board its marine vessels under the following terms and conditions."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2003,
+        "month": 12,
+        "day": 23
+      },
+      "quote": "The initial term of this Agreement shall be for 3 years (the \"Initial Term\") commencing on the date first set forth above (the \"Commencement Date\") and ending on the 3rd anniversary of the Commencement Date."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2006,
+        "month": 12,
+        "day": 23
+      },
+      "quote": "The initial term of this Agreement shall be for 3 years (the \"Initial Term\") commencing on the date first set forth above (the \"Commencement Date\") and ending on the 3rd anniversary of the Commencement Date."
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Texas."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.39,
+    "input_tokens": 3403,
+    "output_tokens": 619,
+    "thinking_tokens": 0
+  }
+}

@@ -93,7 +93,7 @@ def analyse(base: str, records: list[dict], split: str) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--runs", nargs="+", required=True, help="base run names inside data/runs/")
-    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--split", default="dev", choices=["dev", "test", "unused"])
     parser.add_argument("--bootstrap", type=int, default=2000, help="bootstrap resamples for the CIs")
     args = parser.parse_args()
 

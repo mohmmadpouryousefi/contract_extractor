@@ -1,0 +1,55 @@
+{
+  "doc_id": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "HARPOON THERAPEUTICS, INC.",
+          "alias": "Harpoon"
+        },
+        {
+          "name": "ABBVIE BIOTECHNOLOGY LTD",
+          "alias": "AbbVie"
+        }
+      ],
+      "quote": "This Development and Option Agreement (the \"Agreement\") is made and entered into effective as of November 20, 2019 (the \"Effective Date\") by and between Harpoon Therapeutics, Inc., a Delaware corporation (\"Harpoon\"), and AbbVie Biotechnology Ltd, a Bermuda corporation (\"AbbVie\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 11,
+        "day": 20
+      },
+      "quote": "Dated as of November 20, 2019"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 11,
+        "day": 20
+      },
+      "quote": "This Development and Option Agreement (the \"Agreement\") is made and entered into effective as of November 20, 2019 (the \"Effective Date\") by and between Harpoon Therapeutics, Inc., a Delaware corporation (\"Harpoon\"), and AbbVie Biotechnology Ltd, a Bermuda corporation (\"AbbVie\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement or the performance, enforcement, breach or termination hereof shall be interpreted, governed by and construed in accordance with the laws of the State of Delaware, United States, excluding any conflicts or choice of law rule or principle that might otherwise refer construction or interpretation of this Agreement to the substantive law of another jurisdiction; provided that all questions concerning (a) inventorship of Patents under this Agreement shall be determined in accordance with Section 7.1.3 and (b) the construction or effect of Patents shall be determined in accordance with the laws of the country or other jurisdiction in which the particular Patent has been filed or granted, as the case may be."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "AbbVie may terminate this Agreement in its entirety, or on a country or other jurisdiction -by-country or other jurisdiction basis, for any or no reason, upon ninety (90) days' prior written notice to Harpoon."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.5,
+    "input_tokens": 55405,
+    "output_tokens": 597,
+    "thinking_tokens": 0
+  }
+}

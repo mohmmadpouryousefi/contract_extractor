@@ -1,0 +1,47 @@
+{
+  "doc_id": "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "EWSD 1, LLC",
+          "alias": "Shi Farms"
+        },
+        {
+          "name": "Gridiron BioNutrients, Inc",
+          "alias": "Gridiron"
+        }
+      ],
+      "quote": "This Agreement (\"the Agreement\"), is made by and between EWSD 1, LLC, d/b/a/ SHI FARMS (\"Shi Farms\"), a Delaware limited liability company and Gridiron BioNutrients, Inc, a Nevada Corporation (\"Gridiron\") , each individually \"a Party,\" and collectively, \"the Parties.\""
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Colorado",
+      "quote": "This Agreement and any amendments thereto shall be construed according to the laws of the State of Colorado without regard to conflicts of law principles and any disputes hereunder shall be litigated in a state court in Colorado."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Either Party may terminate this Agreement at any time prior to delivery of the Product."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.37,
+    "input_tokens": 1821,
+    "output_tokens": 335,
+    "thinking_tokens": 0
+  }
+}

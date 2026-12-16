@@ -57,7 +57,7 @@ def line(name: str, flagged: pd.Series, error: pd.Series) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", required=True, help="run 1 of the prompt version, e.g. gemini-3.5-flash-lite__v2")
-    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--split", default="dev", choices=["dev", "test", "unused"])
     args = parser.parse_args()
 
     records = load_gold(args.split)

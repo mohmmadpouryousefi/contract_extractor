@@ -1,0 +1,59 @@
+{
+  "doc_id": "PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Co-Diagnostics, Inc.",
+          "alias": "Principal"
+        },
+        {
+          "name": "PreCheck Health Services, Inc.",
+          "alias": "Distributor"
+        }
+      ],
+      "quote": "Agreement made this 19t h day of March, 2020 Between: Co-Diagnostics, Inc. (herein referred to as \"Principal\") And PreCheck Health Services, Inc. (herein referred to as \"Distributor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 19
+      },
+      "quote": "Agreement made this 19t h day of March, 2020 Between: Co-Diagnostics, Inc. (herein referred to as \"Principal\") And PreCheck Health Services, Inc. (herein referred to as \"Distributor\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 19
+      },
+      "quote": "Intending to be legally bound, the parties hereto have caused this Agreement to be executed as of the date first above written."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2021,
+        "month": 3,
+        "day": 18
+      },
+      "quote": "10. This Agreement shall be in effect until March 18. 2021, unless sooner terminated by either party upon (30) days written notice, without cause."
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "17. This Agreement shall be construed in accordance with and governed by the laws of the State of Texas without regard to principles of conflicts of laws."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "10. This Agreement shall be in effect until March 18. 2021, unless sooner terminated by either party upon (30) days written notice, without cause."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.57,
+    "input_tokens": 1901,
+    "output_tokens": 534,
+    "thinking_tokens": 0
+  }
+}

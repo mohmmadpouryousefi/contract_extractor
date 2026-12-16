@@ -1,0 +1,59 @@
+{
+  "doc_id": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "SHBV (HONG KONG) LTD",
+          "alias": "SHBV"
+        },
+        {
+          "name": "WASTE2ENERGY GROUP HOLDINGS PLC",
+          "alias": "W2E"
+        }
+      ],
+      "quote": "THIS AGREEMENT IS MADE ON THE 19 DAY OF MAY, 2010 PARTIES (1) SHBV (HONG KONG) LTD, a company incorporated in Hong Kong whose registered office is at Unit 3208, 32/F Office Tower (\"SHBV\"); and Convention Plaza, 1 Harbour Rd, Hong Kong (2) WASTE2ENERGY GROUP HOLDINGS PLC a company incorporated in Isle of Man whose registered office is at Stanley House, Lord Street, Douglas, Isle of Man 1M1 2BF (\"W2E\"), each a \"Party\" and together the \"Parties\"."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2010,
+        "month": 5,
+        "day": 19
+      },
+      "quote": "THIS AGREEMENT IS MADE ON THE 19 DAY OF MAY , 2010"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2010,
+        "month": 5,
+        "day": 19
+      },
+      "quote": "This Agreement shall come into force on the date given at the beginning of this Agreement."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2020,
+        "month": 5,
+        "day": 19
+      },
+      "quote": "This Agreement shall commence on the Commencement Date and shall continue for a term of ten (10) years, unless previously terminated in accordance with Clause 15 (Termination)."
+    },
+    "governing_law": {
+      "value": "England",
+      "quote": "This Agreement is governed by English law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.85,
+    "input_tokens": 9149,
+    "output_tokens": 515,
+    "thinking_tokens": 0
+  }
+}

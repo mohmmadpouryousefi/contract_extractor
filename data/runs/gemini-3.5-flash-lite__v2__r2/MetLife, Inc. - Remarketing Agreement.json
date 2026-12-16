@@ -1,0 +1,59 @@
+{
+  "doc_id": "MetLife, Inc. - Remarketing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MetLife, Inc.",
+          "alias": "the Company"
+        },
+        {
+          "name": "Deutsche Bank Securities Inc.",
+          "alias": "Deutsche Bank"
+        },
+        {
+          "name": "Deutsche Bank Trust Company Americas",
+          "alias": null
+        }
+      ],
+      "quote": "This Remarketing Agreement is dated as of August 26, 2014 (this \"Remarketing Agreement\"), among MetLife, Inc., a Delaware corporation (the \"Company\"), and Deutsche Bank Securities Inc. (\"Deutsche Bank\") (the \"Remarketing Agents,\" which expression shall include any institution appointed as a Remarketing Agent in accordance with Section 8 hereof), and Deutsche Bank Trust Company Americas, not individually but solely as Stock Purchase Contract Agent (as defined below) and as attorney-in-fact of the holders of Stock Purchase Contracts (as defined below)."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 8,
+        "day": 26
+      },
+      "quote": "This Remarketing Agreement is dated as of August 26, 2014 (this \"Remarketing Agreement\"), among MetLife, Inc., a Delaware corporation (the \"Company\"), and Deutsche Bank Securities Inc. (\"Deutsche Bank\") (the \"Remarketing Agents,\" which expression shall include any institution appointed as a Remarketing Agent in accordance with Section 8 hereof), and Deutsche Bank Trust Company Americas, not individually but solely as Stock Purchase Contract Agent (as defined below) and as attorney-in-fact of the holders of Stock Purchase Contracts (as defined below)."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 8,
+        "day": 26
+      },
+      "quote": "This Remarketing Agreement is dated as of August 26, 2014 (this \"Remarketing Agreement\"), among MetLife, Inc., a Delaware corporation (the \"Company\"), and Deutsche Bank Securities Inc. (\"Deutsche Bank\") (the \"Remarketing Agents,\" which expression shall include any institution appointed as a Remarketing Agent in accordance with Section 8 hereof), and Deutsche Bank Trust Company Americas, not individually but solely as Stock Purchase Contract Agent (as defined below) and as attorney-in-fact of the holders of Stock Purchase Contracts (as defined below)."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "THIS REMARKETING AGREEMENT AND THE PRICING AGREEMENT SHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK, WITHOUT REGARD TO PRINCIPLES OF CONFLICTS OF LAW TO THE EXTENT THAT SUCH PRINCIPLES WOULD REQUIRE OR PERMIT THE APPLICATION OF LAWS OF ANOTHER JURISDICTION."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "A Remarketing Agent may resign and be discharged from its duties and obligations hereunder, and the Company may remove any or all of the Remarketing Agents, by giving five (5) Business Days' prior written notice to the Stock Purchase Contract Agent and, in the case of a removal, to the Remarketing Agents; provided that no such resignation nor any removal of all the Remarketing Agents shall become effective until the Company shall have appointed at least one nationally recognized broker-dealer as successor to the Remarketing Agents, and such successor Remarketing Agent shall have entered into a letter substantially in the form of Annex III hereof with the Company and the Stock Purchase Contract Agent in which it shall have agreed to conduct the Remarketing in accordance with the Remarketing Procedures."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.9,
+    "input_tokens": 22869,
+    "output_tokens": 867,
+    "thinking_tokens": 0
+  }
+}

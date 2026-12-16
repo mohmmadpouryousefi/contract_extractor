@@ -1,0 +1,55 @@
+{
+  "doc_id": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Motorola Solutions, Inc.",
+          "alias": "Seller"
+        },
+        {
+          "name": "Zebra Technologies Corporation",
+          "alias": "Purchaser"
+        }
+      ],
+      "quote": "THIS INTELLECTUAL PROPERTY AGREEMENT (this \"IP Agreement\") is entered into as of April 14, 2014 (the \"Effective Date\"), by and between Motorola Solutions, Inc., a Delaware corporation (the \"Seller\"), and Zebra Technologies Corporation, a Delaware corporation (the \"Purchaser\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 4,
+        "day": 14
+      },
+      "quote": "THIS INTELLECTUAL PROPERTY AGREEMENT (this \"IP Agreement\") is entered into as of April 14, 2014 (the \"Effective Date\"), by and between Motorola Solutions, Inc., a Delaware corporation (the \"Seller\"), and Zebra Technologies Corporation, a Delaware corporation (the \"Purchaser\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2014,
+        "month": 4,
+        "day": 14
+      },
+      "quote": "THIS INTELLECTUAL PROPERTY AGREEMENT (this \"IP Agreement\") is entered into as of April 14, 2014 (the \"Effective Date\"), by and between Motorola Solutions, Inc., a Delaware corporation (the \"Seller\"), and Zebra Technologies Corporation, a Delaware corporation (the \"Purchaser\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "The Laws of the State of Delaware (without reference to its principles of conflicts of law) shall govern the construction, interpretation and other matters arising out of or in connection with this IP Agreement and its schedules (whether arising in contract, tort, equity or otherwise)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "This IP Agreement shall not expire or terminate for any other reason (even in the event of a material breach)."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.08,
+    "input_tokens": 27243,
+    "output_tokens": 544,
+    "thinking_tokens": 0
+  }
+}

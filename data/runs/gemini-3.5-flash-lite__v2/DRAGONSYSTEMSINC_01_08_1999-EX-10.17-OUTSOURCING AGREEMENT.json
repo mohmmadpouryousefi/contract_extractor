@@ -1,0 +1,47 @@
+{
+  "doc_id": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MODUS MEDIA INTERNATIONAL",
+          "alias": "MMI"
+        },
+        {
+          "name": "DRAGON SYSTEMS, INC.",
+          "alias": "DRAGON SYSTEMS"
+        }
+      ],
+      "quote": "OUTSOURCING AGREEMENT BETWEEN: MODUS MEDIA INTERNATIONAL LANDDROSTLAAN 51 7327 GM APELDOORN THE NETHERLANDS (HEREINAFTER \"MMI\") AND DRAGON SYSTEMS, INC. 320 NEVADA STREET NEWTON, MA 02160 U.S.A. (HEREAFTER \"DRAGON SYSTEMS\")"
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "This Agreement shall be valid for an indefinite period."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Dragon may terminate this agreement without cause by giving sixty (60) days written notice to MMI."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.47,
+    "input_tokens": 2262,
+    "output_tokens": 322,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Bravatek Solutions, Inc.",
+          "alias": "Bravatek"
+        },
+        {
+          "name": "Sibannac, Inc.",
+          "alias": "COMPANY"
+        }
+      ],
+      "quote": "This agreement is made and entered into this 30th day of November, 2017 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (\"Bravatek\"), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas, 78741, and Sibannac, Inc. (\"COMPANY\"), a corporation organized under the laws of Nevada, with an address at 2122 E Highland Avenue, Suite 425, Phoenix, Arizona 85016."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 11,
+        "day": 30
+      },
+      "quote": "This agreement is made and entered into this 30th day of November, 2017 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (\"Bravatek\"), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas, 78741, and Sibannac, Inc. (\"COMPANY\"), a corporation organized under the laws of Nevada, with an address at 2122 E Highland Avenue, Suite 425, Phoenix, Arizona 85016."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2017,
+        "month": 11,
+        "day": 30
+      },
+      "quote": "This agreement is made and entered into this 30th day of November, 2017 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (\"Bravatek\"), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas, 78741, and Sibannac, Inc. (\"COMPANY\"), a corporation organized under the laws of Nevada, with an address at 2122 E Highland Avenue, Suite 425, Phoenix, Arizona 85016."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2018,
+        "month": 11,
+        "day": 30
+      },
+      "quote": "The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew."
+    },
+    "governing_law": {
+      "value": "Texas",
+      "quote": "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement may also be terminated by either party upon ninety (90) days written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.5,
+    "input_tokens": 2331,
+    "output_tokens": 789,
+    "thinking_tokens": 0
+  }
+}

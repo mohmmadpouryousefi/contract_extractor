@@ -1,0 +1,59 @@
+{
+  "doc_id": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "SOLANA PETROLEUM EXPLORATION COLOMBIA LIMITED",
+          "alias": "SENDER"
+        },
+        {
+          "name": "ECOPETROL S.A.",
+          "alias": "ECOPETROL"
+        }
+      ],
+      "quote": "SENDER SOLANA PETROLEUM EXPLORATION COLOMBIA LIMITED TAX ID 830.051.027-8 SHIPPER ECOPETROL S.A. TAX ID 899.999.068-1"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2012,
+        "month": 1,
+        "day": 30
+      },
+      "quote": "Date Bogota D.C. January 30, 2012"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2012,
+        "month": 1,
+        "day": 30
+      },
+      "quote": "TERM OF EXECUTION From January 30, 2012 until July 29, 2012"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2012,
+        "month": 7,
+        "day": 29
+      },
+      "quote": "TERM OF EXECUTION From January 30, 2012 until July 29, 2012"
+    },
+    "governing_law": {
+      "value": "Colombia",
+      "quote": "This relation established in the Contract hereof is of commercial nature and therefore is governed by the regulations of Colombian private law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.06,
+    "input_tokens": 50070,
+    "output_tokens": 453,
+    "thinking_tokens": 0
+  }
+}

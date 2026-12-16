@@ -1,0 +1,59 @@
+{
+  "doc_id": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Vayyar Imaging Ltd.",
+          "alias": "Supplier"
+        },
+        {
+          "name": "Inde Living Holdings, Inc.",
+          "alias": "Reseller"
+        }
+      ],
+      "quote": "This Walabot-HOME Reseller Agreement (\"Agreement\") is made and entered into as of this 31 day of July 2019 (\"Effective Date\") by and between Vayyar Imaging Ltd., having its principal place of business at 3 Avraham Giron St., POB. 325, Yehud 5621717, Israel (\"Supplier\"), and Inde Living Holdings, Inc., having its principal place of business at 1462 Rudder Lane, Knoxville, TN 37919 (\"Reseller\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Walabot-HOME Reseller Agreement (\"Agreement\") is made and entered into as of this 31 day of July 2019 (\"Effective Date\") by and between Vayyar Imaging Ltd., having its principal place of business at 3 Avraham Giron St., POB. 325, Yehud 5621717, Israel (\"Supplier\"), and Inde Living Holdings, Inc., having its principal place of business at 1462 Rudder Lane, Knoxville, TN 37919 (\"Reseller\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Walabot-HOME Reseller Agreement (\"Agreement\") is made and entered into as of this 31 day of July 2019 (\"Effective Date\") by and between Vayyar Imaging Ltd., having its principal place of business at 3 Avraham Giron St., POB. 325, Yehud 5621717, Israel (\"Supplier\"), and Inde Living Holdings, Inc., having its principal place of business at 1462 Rudder Lane, Knoxville, TN 37919 (\"Reseller\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2020,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Agreement shall become effective on the Effective Date and shall remain in effect for an initial period of 1 year (\"Initial Term\")."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by the laws of the State of New York and all disputes and controversies arising out of or in connection with the Agreement shall be brought exclusively before the competent courts in New York County, New York; provided however that judgment shall be enforceable in any country and that nothing in this Section shall prevent or restrict either Party from seeking interim relief in any competent jurisdiction as it may deem fit."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Following the Initial Term, either Party may terminate this Agreement without cause upon written notice to the other Party of at least 3 months."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.29,
+    "input_tokens": 5408,
+    "output_tokens": 785,
+    "thinking_tokens": 0
+  }
+}

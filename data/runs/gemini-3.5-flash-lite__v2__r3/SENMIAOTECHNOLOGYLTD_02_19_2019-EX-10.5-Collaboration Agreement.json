@@ -1,0 +1,55 @@
+{
+  "doc_id": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Didi Chuxing Technology Co., Ltd.",
+          "alias": "Party A"
+        },
+        {
+          "name": "Hunan Ruixi Financial Leasing Co., Ltd",
+          "alias": "Party B"
+        }
+      ],
+      "quote": "This Collaboration Agreement (hereinafter referred to as this \"Agreement\") is made and entered into by and between the following parties in Haidian District, Beijing."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 17
+      },
+      "quote": "Party B: Hunan Ruixi Financial Leasing Co., Ltd. /s/ Hunan Ruixi Financial Leasing Co., Ltd. [signature authenticated by third party document depository on December 17, 2018]"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 12,
+        "day": 17
+      },
+      "quote": "Unless this Agreement is early terminated in accordance with this Agreement or other agreements signed by the Parties hereof, the term of the validity of this Agreement shall be one year from the effective date."
+    },
+    "governing_law": {
+      "value": "China",
+      "quote": "The execution, validation, interpretation, performance, modification and termination of this Agreement and the settlement of disputes under this Agreement shall be governed by the Laws of China."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "In the case of a written notice 15 days in advance from either party to the other Party And a payment of the liquidated damages of RMB10,000 (RMB TEN THOUSAND), this Agreement shall terminate as of the date of termination stated in the notice of termination."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 4.31,
+    "input_tokens": 16307,
+    "output_tokens": 478,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "BICYCLETX LIMITED",
+          "alias": "Company"
+        },
+        {
+          "name": "NIGEL CROCKETT",
+          "alias": "Employee"
+        }
+      ],
+      "quote": "(1) BICYCLETX LIMITED a company incorporated under the laws of England and Wales (Company Number 11036101) whose registered office is at Building 900 Babraham Research Campus, Babraham, Cambridgeshire, CB22 3AT, United Kingdom (the \"Company\"); and (2) NIGEL CROCKETT of (the ''Employee\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 26
+      },
+      "quote": "THIS AGREEMENT is made on 26 September 2019"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 9,
+        "day": 26
+      },
+      "quote": "This Agreement shall take effect 26 September 2019 (the \"Effective Date\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "England and Wales",
+      "quote": "This Agreement shall be governed by and interpreted in accordance with the laws of England and Wales and the parties to this Agreement submit to the exclusive jurisdiction of the Courts of England and Wales in relation to any claim, dispute or matter arising out of or relating to this Agreement."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "either you or the Company may terminate your employment by giving to the other not less than six months' notice in writing."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.42,
+    "input_tokens": 12297,
+    "output_tokens": 466,
+    "thinking_tokens": 0
+  }
+}

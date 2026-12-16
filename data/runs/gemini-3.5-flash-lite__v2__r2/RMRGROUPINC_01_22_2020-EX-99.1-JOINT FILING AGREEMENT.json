@@ -1,0 +1,51 @@
+{
+  "doc_id": "RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "ABP TRUST",
+          "alias": null
+        },
+        {
+          "name": "ADAM D. PORTNOY",
+          "alias": null
+        }
+      ],
+      "quote": "January 22, 2020 (Date) ABP TRUST /s/ Adam D. Portnoy (Signature) Adam D. Portnoy, President (Name/Title) ADAM D. PORTNOY /s/ Adam D. Portnoy (Signature)"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 22
+      },
+      "quote": "January 22, 2020 (Date) ABP TRUST /s/ Adam D. Portnoy (Signature) Adam D. Portnoy, President (Name/Title) ADAM D. PORTNOY /s/ Adam D. Portnoy (Signature)"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.19,
+    "input_tokens": 795,
+    "output_tokens": 337,
+    "thinking_tokens": 0
+  }
+}

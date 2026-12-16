@@ -1,0 +1,51 @@
+{
+  "doc_id": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Pizza Fusion Holding, Inc.",
+          "alias": "we"
+        },
+        {
+          "name": "Franchisee",
+          "alias": "you"
+        }
+      ],
+      "quote": "This Franchise Agreement (the \"Agreement\") is entered into as of the Agreement Date shown on the cover page between Pizza Fusion Holding, Inc., a Florida corporation, and the individual or legal entity identified on the cover page (\"Franchisee\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 1900,
+        "month": null,
+        "day": null
+      },
+      "quote": "This Agreement expires ten (10) years from the Agreement Date (the \"Term\"), unless it is terminated sooner as provided in other sections of this Agreement."
+    },
+    "governing_law": {
+      "value": "Florida",
+      "quote": "This Agreement and the relationship between the parties is governed by and will be construed exclusively in accordance with the laws of the State of Florida (without regard to, and without applying, Florida conflict-of-law rules)."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.34,
+    "input_tokens": 32890,
+    "output_tokens": 354,
+    "thinking_tokens": 0
+  }
+}

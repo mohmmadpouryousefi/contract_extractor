@@ -1,0 +1,59 @@
+{
+  "doc_id": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "American Express Incentive Services, L.L.C.",
+          "alias": "AEIS"
+        },
+        {
+          "name": "Schoolpop, Inc.",
+          "alias": "Schoolpop"
+        }
+      ],
+      "quote": "This Distribution Agreement (the \"Agreement\") is entered into by and between American Express Incentive Services, L.L.C., a Missouri limited liability company (\"AEIS\"), and its Reseller, Schoolpop, Inc., a Delaware corporation (\"Schoolpop\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2004,
+        "month": 8,
+        "day": 1
+      },
+      "quote": "This Agreement is effective as of August 1, 2004, (the \"Effective Date\") and shall terminate on July 31, 2009, (the \"Termination Date\") unless earlier terminated or extended as provided for herein."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2004,
+        "month": 8,
+        "day": 1
+      },
+      "quote": "This Agreement is effective as of August 1, 2004, (the \"Effective Date\") and shall terminate on July 31, 2009, (the \"Termination Date\") unless earlier terminated or extended as provided for herein."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2009,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Agreement is effective as of August 1, 2004, (the \"Effective Date\") and shall terminate on July 31, 2009, (the \"Termination Date\") unless earlier terminated or extended as provided for herein."
+    },
+    "governing_law": {
+      "value": "Missouri",
+      "quote": "This Agreement shall be deemed to have been made and executed in the State of Missouri and any dispute arising thereunder shall be resolved in accordance with the laws of the State of Missouri, without reference to its rules governing conflicts of law."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.05,
+    "input_tokens": 20957,
+    "output_tokens": 553,
+    "thinking_tokens": 0
+  }
+}

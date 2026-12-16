@@ -1,0 +1,55 @@
+{
+  "doc_id": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MAGELLAN TERMINALS HOLDINGS, L.P.",
+          "alias": "Owner"
+        },
+        {
+          "name": "OMEGA REFINING, LLC",
+          "alias": "Operator"
+        }
+      ],
+      "quote": "This OPERATIONS AND MAINTENANCE AGREEMENT dated this 3rd day of November, 2010 (the \"Effective Date\"), is made and entered into by and between MAGELLAN TERMINALS HOLDINGS, L.P. (f/k/a Marrero Terminal, LLC), a Delaware limited partnership (\"Owner\"), and OMEGA REFINING, LLC, a Delaware limited liability company (\"Omega\" or \"Operator\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2010,
+        "month": 11,
+        "day": 3
+      },
+      "quote": "This OPERATIONS AND MAINTENANCE AGREEMENT dated this 3rd day of November, 2010 (the \"Effective Date\"), is made and entered into by and between MAGELLAN TERMINALS HOLDINGS, L.P. (f/k/a Marrero Terminal, LLC), a Delaware limited partnership (\"Owner\"), and OMEGA REFINING, LLC, a Delaware limited liability company (\"Omega\" or \"Operator\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2010,
+        "month": 11,
+        "day": 3
+      },
+      "quote": "This OPERATIONS AND MAINTENANCE AGREEMENT dated this 3rd day of November, 2010 (the \"Effective Date\"), is made and entered into by and between MAGELLAN TERMINALS HOLDINGS, L.P. (f/k/a Marrero Terminal, LLC), a Delaware limited partnership (\"Owner\"), and OMEGA REFINING, LLC, a Delaware limited liability company (\"Omega\" or \"Operator\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by, construed, and enforced in accordance with the laws of the State of Delaware, without regard to choice of law principles that would require the application of the laws of any other jurisdiction."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "(e) Without cause on no less than seven (7) days prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 4.85,
+    "input_tokens": 12170,
+    "output_tokens": 604,
+    "thinking_tokens": 0
+  }
+}

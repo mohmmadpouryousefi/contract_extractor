@@ -1,0 +1,67 @@
+{
+  "doc_id": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Veoneer AB",
+          "alias": "Veoneer AB"
+        },
+        {
+          "name": "Veoneer US, Inc.",
+          "alias": "Veoneer US"
+        },
+        {
+          "name": "Nissin Kogyo Co., Ltd.",
+          "alias": "Nissin"
+        },
+        {
+          "name": "Nissin Kogyo Holdings USA, Inc.",
+          "alias": "Nissin Holding"
+        },
+        {
+          "name": "Zhongshan Nissin Industry Co., Ltd.",
+          "alias": "NBZ"
+        }
+      ],
+      "quote": "This AMENDMENT AND TERMINATION OF JOINT VENTURE AGREEMENT (this \"Amendment\") is made and entered into effective as of October 30, 2019 (the \"Effective Date\") by and among (1) Veoneer AB, a Swedish corporation (\"Veoneer AB\") and Veoneer US, Inc., a Delaware corporation (\"Veoneer US\" and together with Veoneer AB, the \"Veoneer Parties\"), and (2) Nissin Kogyo Co., Ltd., a Japanese corporation (\"Nissin\"), Nissin Kogyo Holdings USA, Inc., an Ohio corporation (\"Nissin Holding\") and Zhongshan Nissin Industry Co., Ltd., a Peoples' Republic of China company (\"NBZ\" and together with Nissin and Nissin Holding, the \"Nissin Parties\"), as an amendment to that certain Joint Venture Agreement dated March 7, 2016 by and among Autoliv ASP, Inc. (\"Autoliv ASP\"), Autoliv AB (\"Autoliv AB\") and Autoliv Holding, Inc. (\"Autoliv Holding\" and together with Autoliv ASP and Autoliv AB, the \"Autoliv Parties\") and the Nissin Parties, as amended, supplemented or otherwise modified from time to time in accordance with the terms thereof and in effect on the date hereof (the \"JV Agreement\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 30
+      },
+      "quote": "This AMENDMENT AND TERMINATION OF JOINT VENTURE AGREEMENT (this \"Amendment\") is made and entered into effective as of October 30, 2019 (the \"Effective Date\") by and among (1) Veoneer AB, a Swedish corporation (\"Veoneer AB\") and Veoneer US, Inc., a Delaware corporation (\"Veoneer US\" and together with Veoneer AB, the \"Veoneer Parties\"), and (2) Nissin Kogyo Co., Ltd., a Japanese corporation (\"Nissin\"), Nissin Kogyo Holdings USA, Inc., an Ohio corporation (\"Nissin Holding\") and Zhongshan Nissin Industry Co., Ltd., a Peoples' Republic of China company (\"NBZ\" and together with Nissin and Nissin Holding, the \"Nissin Parties\"), as an amendment to that certain Joint Venture Agreement dated March 7, 2016 by and among Autoliv ASP, Inc. (\"Autoliv ASP\"), Autoliv AB (\"Autoliv AB\") and Autoliv Holding, Inc. (\"Autoliv Holding\" and together with Autoliv ASP and Autoliv AB, the \"Autoliv Parties\") and the Nissin Parties, as amended, supplemented or otherwise modified from time to time in accordance with the terms thereof and in effect on the date hereof (the \"JV Agreement\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 30
+      },
+      "quote": "This AMENDMENT AND TERMINATION OF JOINT VENTURE AGREEMENT (this \"Amendment\") is made and entered into effective as of October 30, 2019 (the \"Effective Date\") by and among (1) Veoneer AB, a Swedish corporation (\"Veoneer AB\") and Veoneer US, Inc., a Delaware corporation (\"Veoneer US\" and together with Veoneer AB, the \"Veoneer Parties\"), and (2) Nissin Kogyo Co., Ltd., a Japanese corporation (\"Nissin\"), Nissin Kogyo Holdings USA, Inc., an Ohio corporation (\"Nissin Holding\") and Zhongshan Nissin Industry Co., Ltd., a Peoples' Republic of China company (\"NBZ\" and together with Nissin and Nissin Holding, the \"Nissin Parties\"), as an amendment to that certain Joint Venture Agreement dated March 7, 2016 by and among Autoliv ASP, Inc. (\"Autoliv ASP\"), Autoliv AB (\"Autoliv AB\") and Autoliv Holding, Inc. (\"Autoliv Holding\" and together with Autoliv ASP and Autoliv AB, the \"Autoliv Parties\") and the Nissin Parties, as amended, supplemented or otherwise modified from time to time in accordance with the terms thereof and in effect on the date hereof (the \"JV Agreement\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Japan",
+      "quote": "This Amendment shall be governed by and construed in accordance with the laws of Japan."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.12,
+    "input_tokens": 2634,
+    "output_tokens": 1235,
+    "thinking_tokens": 0
+  }
+}

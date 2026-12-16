@@ -1,0 +1,55 @@
+{
+  "doc_id": "PACIRA PHARMACEUTICALS, INC. - A&R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "PACIRA PHARMACEUTICALS, INC.",
+          "alias": "PPI"
+        },
+        {
+          "name": "EKR THERAPEUTICS, INC.",
+          "alias": "EKR"
+        }
+      ],
+      "quote": "THIS AMENDED AND RESTATED STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT (the \"Agreement\") is made on October 15, 2009 (the \"Agreement Date\") and is effective as of the Effective Date (as defined below), between: PACIRA PHARMACEUTICALS, INC. (F/K/A SKYEPHARMA, INC.) a company incorporated in the state of California whose principal place of business is 10450 Sciences Center Drive, San Diego, California 92121 USA (\"PPI\"); and EKR THERAPEUTICS, INC., a company incorporated in the state of Delaware whose principal place of business is 1545 Route 206 South, Third Floor, Bedminster, New Jersey 07921 (\"EKR\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2009,
+        "month": 10,
+        "day": 15
+      },
+      "quote": "THIS AMENDED AND RESTATED STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT (the \"Agreement\") is made on October 15, 2009 (the \"Agreement Date\") and is effective as of the Effective Date (as defined below), between: PACIRA PHARMACEUTICALS, INC."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2007,
+        "month": 8,
+        "day": 10
+      },
+      "quote": "\"Effective Date\" Means August 10, 2007;"
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement and the relationship between the Parties shall be governed by, and interpreted in accordance with New York law without regard to provisions related to conflicts of laws, and, except as provided in Section 21.2 above, the Parties agree to submit any dispute to the exclusive jurisdiction of the federal and state courts sitting in New York."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "EKR may terminate this Agreement for convenience at any time upon [**] ([**]) days prior, written notice to PPI."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.19,
+    "input_tokens": 32708,
+    "output_tokens": 622,
+    "thinking_tokens": 0
+  }
+}

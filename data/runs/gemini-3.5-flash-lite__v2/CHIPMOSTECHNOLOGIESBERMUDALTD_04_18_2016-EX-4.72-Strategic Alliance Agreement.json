@@ -1,0 +1,59 @@
+{
+  "doc_id": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "ChipMOS TECHNOLOGIES INC.",
+          "alias": "ChipMOS"
+        },
+        {
+          "name": "Tsinghua Unigroup Ltd.",
+          "alias": "Tsinghua Unigroup"
+        }
+      ],
+      "quote": "This Strategic Alliance Agreement (\"Agreement\") is executed on this 11th day of December, 2015 (\"Execution Date\") by and between ChipMOS TECHNOLOGIES INC., a company incorporated under the laws of Taiwan (\"ChipMOS\"), and Tsinghua Unigroup Ltd. (\"Tsinghua Unigroup\"), a company incorporated under the laws of the People's Republic of China (\"PRC\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 12,
+        "day": 11
+      },
+      "quote": "This Strategic Alliance Agreement (\"Agreement\") is executed on this 11th day of December, 2015 (\"Execution Date\") by and between ChipMOS TECHNOLOGIES INC., a company incorporated under the laws of Taiwan (\"ChipMOS\"), and Tsinghua Unigroup Ltd. (\"Tsinghua Unigroup\"), a company incorporated under the laws of the People's Republic of China (\"PRC\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2015,
+        "month": 12,
+        "day": 11
+      },
+      "quote": "This Strategic Alliance Agreement (\"Agreement\") is executed on this 11th day of December, 2015 (\"Execution Date\") by and between ChipMOS TECHNOLOGIES INC., a company incorporated under the laws of Taiwan (\"ChipMOS\"), and Tsinghua Unigroup Ltd. (\"Tsinghua Unigroup\"), a company incorporated under the laws of the People's Republic of China (\"PRC\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2018,
+        "month": 12,
+        "day": 11
+      },
+      "quote": "Except as otherwise provided herein, the term of this Agreement is three (3) years from the Execution Date (\"Cooperation Period\")."
+    },
+    "governing_law": {
+      "value": "Taiwan",
+      "quote": "This Agreement shall be governed by, and construed in accordance with the laws of Taiwan."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "This Agreement may be terminated as follows: (1) Tsinghua Unigroup and ChipMOS Taiwan terminate this Agreement by mutual agreement in writing; (2) In the event that Tsinghua Unigroup or ChipMOS materially breaches this Agreement and such breach is incurable, the other Party may immediately terminate this Agreement by giving written notice to the breaching Party; if such breach is curable, this Agreement will be terminated automatically after ten (10) days from the date on which the breaching Party received the written notice given by the other Party, if the breaching Party fails to cure such breach; or (3) This Agreement shall be simultaneously terminated, rescinded or become invalid upon the termination, rescission, or invalidation of the Share Subscription Agreement."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.19,
+    "input_tokens": 3298,
+    "output_tokens": 753,
+    "thinking_tokens": 0
+  }
+}

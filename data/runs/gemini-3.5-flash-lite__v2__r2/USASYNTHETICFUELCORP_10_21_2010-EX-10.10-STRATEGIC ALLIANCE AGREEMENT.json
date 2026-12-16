@@ -1,0 +1,59 @@
+{
+  "doc_id": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "OXBOW CARBON & MINERALS LLC",
+          "alias": "Oxbow"
+        },
+        {
+          "name": "GLOBAL ENERGY, INC.",
+          "alias": "Global Energy"
+        }
+      ],
+      "quote": "This STRATEGIC ALLIANCE AGREEMENT (this \"Agreement\") is made as of December 21, 2006 by and among OXBOW CARBON & MINERALS LLC, a Delaware limited liability company having a principal office address at 1601 Forum Place, Suite 1400, West Palm Beach, Florida 33401 (\"Oxbow\") and GLOBAL ENERGY, INC., an Ohio corporation having a principal office address at 312 Walnut Street, Suite 2650, Cincinnati, Ohio 45202 (\"Global Energy\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2006,
+        "month": 12,
+        "day": 21
+      },
+      "quote": "This STRATEGIC ALLIANCE AGREEMENT (this \"Agreement\") is made as of December 21, 2006 by and among OXBOW CARBON & MINERALS LLC, a Delaware limited liability company having a principal office address at 1601 Forum Place, Suite 1400, West Palm Beach, Florida 33401 (\"Oxbow\") and GLOBAL ENERGY, INC., an Ohio corporation having a principal office address at 312 Walnut Street, Suite 2650, Cincinnati, Ohio 45202 (\"Global Energy\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2006,
+        "month": 12,
+        "day": 21
+      },
+      "quote": "This STRATEGIC ALLIANCE AGREEMENT (this \"Agreement\") is made as of December 21, 2006 by and among OXBOW CARBON & MINERALS LLC, a Delaware limited liability company having a principal office address at 1601 Forum Place, Suite 1400, West Palm Beach, Florida 33401 (\"Oxbow\") and GLOBAL ENERGY, INC., an Ohio corporation having a principal office address at 312 Walnut Street, Suite 2650, Cincinnati, Ohio 45202 (\"Global Energy\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2011,
+        "month": 12,
+        "day": 21
+      },
+      "quote": "This Agreement shall be for an initial term of five (5) years, and unless earlier terminated in accordance with this Agreement, shall automatically renew for an additional term of five (5) years thereafter."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement, and the rights and obligations of the Parties hereunder, shall be subject to, and construed in accordance with, the laws of the State of New York."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.27,
+    "input_tokens": 11331,
+    "output_tokens": 743,
+    "thinking_tokens": 0
+  }
+}

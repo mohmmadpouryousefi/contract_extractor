@@ -1,0 +1,55 @@
+{
+  "doc_id": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Excite, Inc.",
+          "alias": "Excite"
+        },
+        {
+          "name": "CyberShop",
+          "alias": "Client"
+        }
+      ],
+      "quote": "This agreement (\"Agreement\") is entered into as of the 31st day of March, 1998 (\"Effective Date\"), by and between Excite, Inc., a California corporation, located at 555 Broadway, Redwood City, California 94063 (\"Excite\"), and CyberShop, a Delaware corporation, located at 130 Madison Avenue, New York, New York 10016 (\"Client\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1998,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "This agreement (\"Agreement\") is entered into as of the 31st day of March, 1998 (\"Effective Date\"), by and between Excite, Inc., a California corporation, located at 555 Broadway, Redwood City, California 94063 (\"Excite\"), and CyberShop, a Delaware corporation, located at 130 Madison Avenue, New York, New York 10016 (\"Client\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1998,
+        "month": 3,
+        "day": 31
+      },
+      "quote": "This agreement (\"Agreement\") is entered into as of the 31st day of March, 1998 (\"Effective Date\"), by and between Excite, Inc., a California corporation, located at 555 Broadway, Redwood City, California 94063 (\"Excite\"), and CyberShop, a Delaware corporation, located at 130 Madison Avenue, New York, New York 10016 (\"Client\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement will be governed by and construed in accordance with the laws of the State of New York, notwithstanding the actual state or country of residence or incorporation of Excite or Client."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.99,
+    "input_tokens": 9320,
+    "output_tokens": 587,
+    "thinking_tokens": 0
+  }
+}

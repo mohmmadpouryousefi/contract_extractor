@@ -1,0 +1,47 @@
+{
+  "doc_id": "INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "INKTOMI CORPORATION",
+          "alias": "Inktomi"
+        },
+        {
+          "name": "MICROSOFT CORPORATION",
+          "alias": "Microsoft"
+        }
+      ],
+      "quote": "This Software Hosting Agreement (the \"Agreement\") is entered into and effective as of the later of the two signature dates below (the \"Effective Date\") INKTOMI CORPORATION (\"Inktomi\"), a California corporation, 1900 South Norfolk Street, Suite 110, San Mateo, California 94403, and MICROSOFT CORPORATION (\"Microsoft\"), a Washington Corporation, One Microsoft Way, Redmond, Washington 98052-6399, with reference to the facts set forth in the Recitals below."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": "perpetual",
+      "quote": "\"Term\" means the period of time commencing on the Effective Date and continuing thereafter indefinitely until this Agreement is terminated pursuant to Section 10 below."
+    },
+    "governing_law": {
+      "value": "Washington",
+      "quote": "This Agreement shall be construed, enforced, performed and in all respects governed by and in accordance with the laws in the State of Washington."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Microsoft may terminate this Agreement at any time without cause upon [*] ([*]) days prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.68,
+    "input_tokens": 15045,
+    "output_tokens": 397,
+    "thinking_tokens": 0
+  }
+}

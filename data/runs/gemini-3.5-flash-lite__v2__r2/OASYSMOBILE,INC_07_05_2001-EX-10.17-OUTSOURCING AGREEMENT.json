@@ -1,0 +1,59 @@
+{
+  "doc_id": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "E.PIPHANY, INC.",
+          "alias": "E.piphany"
+        },
+        {
+          "name": "HIGH SPEED NET SOLUTIONS, INC.",
+          "alias": "HSNS"
+        }
+      ],
+      "quote": "This ASP and Outsourcing Agreement (\"Agreement\") is entered into as of this 31 day of July, 2000 (\"Effective Date\") by and between E.PIPHANY, INC., a Delaware corporation (\"E.piphany\"), whose principal place of business 1900 South Norfolk Street, Suite 310, San Mateo, California 94403 and HIGH SPEED NET SOLUTIONS, INC. (\"HSNS\"), whose principal place of business is 434 Fayetteville Street, St. Suite 2120, Raleigh, NC 27601."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This ASP and Outsourcing Agreement (\"Agreement\") is entered into as of this 31 day of July, 2000 (\"Effective Date\") by and between E.PIPHANY, INC., a Delaware corporation (\"E.piphany\"), whose principal place of business 1900 South Norfolk Street, Suite 310, San Mateo, California 94403 and HIGH SPEED NET SOLUTIONS, INC. (\"HSNS\"), whose principal place of business is 434 Fayetteville Street, St. Suite 2120, Raleigh, NC 27601."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2000,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This ASP and Outsourcing Agreement (\"Agreement\") is entered into as of this 31 day of July, 2000 (\"Effective Date\") by and between E.PIPHANY, INC., a Delaware corporation (\"E.piphany\"), whose principal place of business 1900 South Norfolk Street, Suite 310, San Mateo, California 94403 and HIGH SPEED NET SOLUTIONS, INC. (\"HSNS\"), whose principal place of business is 434 Fayetteville Street, St. Suite 2120, Raleigh, NC 27601."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2003,
+        "month": 7,
+        "day": 31
+      },
+      "quote": "This Agreement shall have an initial term of three (3) years."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement, and all matters arising out of or relating to this Agreement, shall be governed by the laws of the State of California."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "Upon prior written notice, either party may terminate this Agreement if the other party becomes insolvent, ceases doing business in the regular course, files a petition in bankruptcy or is subject to the filing of an involuntary petition for bankruptcy which is not rescinded within a period of sixty (60) days, or fails to cure a material breach of any term or condition of this Agreement within thirty (30) days of written notice specifying such breach."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.3,
+    "input_tokens": 13375,
+    "output_tokens": 812,
+    "thinking_tokens": 0
+  }
+}

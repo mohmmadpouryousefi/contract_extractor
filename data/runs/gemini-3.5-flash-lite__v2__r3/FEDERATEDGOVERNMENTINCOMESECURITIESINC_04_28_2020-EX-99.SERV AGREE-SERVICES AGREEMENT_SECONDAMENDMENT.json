@@ -1,0 +1,55 @@
+{
+  "doc_id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+          "alias": "Adviser"
+        },
+        {
+          "name": "FEDERATED ADVISORY SERVICES COMPANY",
+          "alias": "FASC"
+        }
+      ],
+      "quote": "This SECOND AMENDMENT TO SERVICES AGREEMENT, dated and effective as of March 1, 2016, (this \"Second Amendment\"), is made between FEDERATED INVESTMENT MANAGEMENT COMPANY, a Delaware statutory trust (the \"Adviser\"), and FEDERATED ADVISORY SERVICES COMPANY, a Delaware statutory trust (\"FASC\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2016,
+        "month": 3,
+        "day": 1
+      },
+      "quote": "This SECOND AMENDMENT TO SERVICES AGREEMENT, dated and effective as of March 1, 2016, (this \"Second Amendment\"), is made between FEDERATED INVESTMENT MANAGEMENT COMPANY, a Delaware statutory trust (the \"Adviser\"), and FEDERATED ADVISORY SERVICES COMPANY, a Delaware statutory trust (\"FASC\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2016,
+        "month": 3,
+        "day": 1
+      },
+      "quote": "This SECOND AMENDMENT TO SERVICES AGREEMENT, dated and effective as of March 1, 2016, (this \"Second Amendment\"), is made between FEDERATED INVESTMENT MANAGEMENT COMPANY, a Delaware statutory trust (the \"Adviser\"), and FEDERATED ADVISORY SERVICES COMPANY, a Delaware statutory trust (\"FASC\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Commonwealth of Pennsylvania",
+      "quote": "This Second Amendment shall be governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania."
+    },
+    "termination_for_convenience": {
+      "value": null,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.68,
+    "input_tokens": 1636,
+    "output_tokens": 508,
+    "thinking_tokens": 0
+  }
+}

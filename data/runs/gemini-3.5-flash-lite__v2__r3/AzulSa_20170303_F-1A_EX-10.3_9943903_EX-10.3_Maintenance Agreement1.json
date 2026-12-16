@@ -1,0 +1,55 @@
+{
+  "doc_id": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "AZUL LINHAS AÉREAS BRASILEIRAS S/A",
+          "alias": "AZUL"
+        },
+        {
+          "name": "AVIONS DE TRANSPORT REGIONAL, G.I.E.",
+          "alias": "ATR"
+        }
+      ],
+      "quote": "BETWEEN: AZUL LINHAS AÉREAS BRASILEIRAS S/A, a company incorporated under the laws of Brazil, the registered office of which is located at Avenida Marcos Penteado de Ulhôa Rodrigues, 939 - Edif. Castello Branco Office Park - Torre Jatobá - 9° andar - CEP 06460-040 - Alphaville Industrial - Barueri - São Paulo - Brazil, identified under Cadastro Nacional de pessoa Juridica (CNPJ) number 09.296.295/0001-60. Hereafter referred to as the \"Company\" or \"AZUL\", on the one part, AND: AVIONS DE TRANSPORT REGIONAL, G.I.E., a French groupement d'intérêt économique established under articles L.251-1 to L251-23 of the French Commercial Code, whose registered office is at 1 allée Pierre Nadot, 31712 Blagnac, France identified under Corporate and Trade Register of Toulouse number 323 932 236, Hereafter referred to as the \"Repairer\"or \"ATR\", on the other part."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 3,
+        "day": 9
+      },
+      "quote": "THIS GLOBAL MAINTENANCE AGREEMENT (HEREINAFTER REFERRED TO AS THE \"AGREEMENT\" OR \"GMMA\") IS MADE ON March 9th 2015:"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2015,
+        "month": 3,
+        "day": 9
+      },
+      "quote": "The Agreement enters into force on the Signing Date; it will have a duration of [*****] as from the Start Date (the \"Initial Term\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "Pursuant to and in accordance with Section 5-1401 of the New York General Obligations Law, the Parties hereto agree that this Agreement in all respects, and any claim or cause of action based upon or arising out of this Agreement, or any dealing between the Parties relating to the subject matter of this Agreement or the transactions contemplated hereby or the Company/Repairer relationship being established, shall be governed by, and construed in accordance with, the laws of the State of New York, U.S.A. as applied to contracts to be performed wholly within the State of New York (Exclusive of Section 7-101 of the New York General Obligations Law which is inapplicable to this Agreement)."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Notwithstanding this Clause 16 (\"Termination\"), upon receipt of such Notice of termination and without prejudice to any rights it may have at Law, the Repairer shall invoice to the Company an early termination fee equivalent to [*****], which shall be paid within [*****] as from the issuance date of the said invoice and/or set off against any outstanding or due payment to the Company, at the Repairer's discretion."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.01,
+    "input_tokens": 58689,
+    "output_tokens": 840,
+    "thinking_tokens": 0
+  }
+}

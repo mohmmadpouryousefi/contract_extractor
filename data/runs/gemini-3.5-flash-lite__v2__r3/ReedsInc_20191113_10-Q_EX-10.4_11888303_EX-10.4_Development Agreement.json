@@ -1,0 +1,55 @@
+{
+  "doc_id": "ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Reed's, Inc.",
+          "alias": "Reed's"
+        },
+        {
+          "name": "B C Marketing Concepts Inc.",
+          "alias": "Company"
+        }
+      ],
+      "quote": "This Recipe Development Agreement (this \"Agreement\") is made between Reed's, Inc., a Delaware corporation (\"Reed's\") and B C Marketing Concepts Inc., dba Full Sail Brewing Company, an Oregon corporation (\"Company\"), effective as of October 11, 2019 (the \"Effective Date\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 11
+      },
+      "quote": "This Recipe Development Agreement (this \"Agreement\") is made between Reed's, Inc., a Delaware corporation (\"Reed's\") and B C Marketing Concepts Inc., dba Full Sail Brewing Company, an Oregon corporation (\"Company\"), effective as of October 11, 2019 (the \"Effective Date\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 11
+      },
+      "quote": "This Recipe Development Agreement (this \"Agreement\") is made between Reed's, Inc., a Delaware corporation (\"Reed's\") and B C Marketing Concepts Inc., dba Full Sail Brewing Company, an Oregon corporation (\"Company\"), effective as of October 11, 2019 (the \"Effective Date\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "State of New York",
+      "quote": "This Agreement shall be governed by, and any dispute arising hereunder shall be determined in accordance with, the laws of State of New York (without giving effect to conflict of laws principles) including all matters of construction, validity and performance."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.73,
+    "input_tokens": 6330,
+    "output_tokens": 519,
+    "thinking_tokens": 0
+  }
+}

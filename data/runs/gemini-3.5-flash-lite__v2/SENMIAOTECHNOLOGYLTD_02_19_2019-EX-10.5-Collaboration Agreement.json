@@ -1,0 +1,51 @@
+{
+  "doc_id": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Didi Chuxing Technology Co., Ltd.",
+          "alias": "Party A"
+        },
+        {
+          "name": "Hunan Ruixi Financial Leasing Co., Ltd",
+          "alias": "Party B"
+        }
+      ],
+      "quote": "Party A: Didi Chuxing Technology Co., Ltd. Legal Representative: Ting Chen Party B: Hunan Ruixi Financial Leasing Co., Ltd Legal Representative: Xianglong Li Party A and Party B shall be individually referred to as a \"Party\" and collectively as the \"Parties\"."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2019,
+        "month": 12,
+        "day": 17
+      },
+      "quote": "Unless this Agreement is early terminated in accordance with this Agreement or other agreements signed by the Parties hereof, the term of the validity of this Agreement shall be one year from the effective date."
+    },
+    "governing_law": {
+      "value": "China",
+      "quote": "The execution, validation, interpretation, performance, modification and termination of this Agreement and the settlement of disputes under this Agreement shall be governed by the Laws of China."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "In the event of any changes in industry policies, industry restrictions, business strategy adjustments and/or business adjustments, the Parties shall notify the other Party At least 30 days in advance to terminate this Agreement."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.01,
+    "input_tokens": 16307,
+    "output_tokens": 414,
+    "thinking_tokens": 0
+  }
+}

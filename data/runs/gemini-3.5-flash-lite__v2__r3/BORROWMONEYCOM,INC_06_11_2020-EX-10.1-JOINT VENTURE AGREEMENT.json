@@ -1,0 +1,59 @@
+{
+  "doc_id": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "BorrowMoney.com, inc",
+          "alias": null
+        },
+        {
+          "name": "JVLS, LLC dba Vaccines 2Go",
+          "alias": null
+        }
+      ],
+      "quote": "BETWEEN: BorrowMoney.com, inc of 512 Bayshore DR, suite 201 Fort Lauderdale FL 33304, and JVLS, LLC dba Vaccines 2Go of 4060 Johns Creek Parkway Suite H Suwanee, GA 30024 (individually the \"Member\" and collectively the \"Members\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 20
+      },
+      "quote": "IN WITNESS WHEREOF the Members have duly affixed their signatures under hand and seal on this 20th day of March 2020."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 1
+      },
+      "quote": "4. The duration of this Venture (the \"Term\") will begin on March 1, 2020 and continue in full force and effect until February 28, 2025 or as otherwise provided in this Agreement."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2025,
+        "month": 2,
+        "day": 28
+      },
+      "quote": "4. The duration of this Venture (the \"Term\") will begin on March 1, 2020 and continue in full force and effect until February 28, 2025 or as otherwise provided in this Agreement."
+    },
+    "governing_law": {
+      "value": "Florida",
+      "quote": "1. By this Agreement the Members enter into a joint venture (the \"Venture\") in accordance with the laws of the State of Florida."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.68,
+    "input_tokens": 4959,
+    "output_tokens": 534,
+    "thinking_tokens": 0
+  }
+}

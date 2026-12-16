@@ -15,7 +15,7 @@ from contract_extractor.evaluate import evaluate_run, load_gold, summarize
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--run", required=True, help="folder name inside data/runs/")
-    parser.add_argument("--split", default="dev", choices=["dev", "test"])
+    parser.add_argument("--split", default="dev", choices=["dev", "test", "unused"])
     args = parser.parse_args()
 
     run_dir = Path("data/runs") / args.run

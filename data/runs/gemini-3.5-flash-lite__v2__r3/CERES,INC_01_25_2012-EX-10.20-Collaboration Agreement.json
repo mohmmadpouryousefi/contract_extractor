@@ -1,0 +1,59 @@
+{
+  "doc_id": "CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "INSTITUTE OF GRASSLAND AND ENVIRONMENTAL RESEARCH",
+          "alias": "IGER"
+        },
+        {
+          "name": "CERES, INC.",
+          "alias": "CERES"
+        }
+      ],
+      "quote": "THIS AGREEMENT is made this 1st day of April, 2007 (\"Effective Date\"), by and between INSTITUTE OF GRASSLAND AND ENVIRONMENTAL RESEARCH (\"IGER\"), a company limited by guarantee, registered in England No. 473456 and a registered Charity No. 272150, having an office at Plas Gogerddan, Aberystwyth, Ceredigion, SY23 3EB, United Kingdom and CERES, INC. (\"CERES\"), a Delaware corporation, having an office at 1535 Rancho Conejo Blvd., Thousand Oaks, California 91320, United States of America."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2007,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "THIS AGREEMENT is made this 1st day of April, 2007 (\"Effective Date\"), by and between INSTITUTE OF GRASSLAND AND ENVIRONMENTAL RESEARCH (\"IGER\"), a company limited by guarantee, registered in England No. 473456 and a registered Charity No. 272150, having an office at Plas Gogerddan, Aberystwyth, Ceredigion, SY23 3EB, United Kingdom and CERES, INC. (\"CERES\"), a Delaware corporation, having an office at 1535 Rancho Conejo Blvd., Thousand Oaks, California 91320, United States of America."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2007,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "THIS AGREEMENT is made this 1st day of April, 2007 (\"Effective Date\"), by and between INSTITUTE OF GRASSLAND AND ENVIRONMENTAL RESEARCH (\"IGER\"), a company limited by guarantee, registered in England No. 473456 and a registered Charity No. 272150, having an office at Plas Gogerddan, Aberystwyth, Ceredigion, SY23 3EB, United Kingdom and CERES, INC. (\"CERES\"), a Delaware corporation, having an office at 1535 Rancho Conejo Blvd., Thousand Oaks, California 91320, United States of America."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2022,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "The term of this Agreement shall be fifteen (15) years from the Effective Date, unless sooner terminated in accordance with the following provisions of this Article:"
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement shall be governed by, and construed and interpreted in accordance with, the laws of the State of New York, United States of America, without regard to the principles of conflicts of law thereof."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "(iii) with one (1) years' written notice to IGER, if CERES has a documented compelling business reason to cease the collaboration, (for example, without limitation, lack of sufficient processing capacity for COLLABORATION CROPS within the expected timeframe in the United States; COLLABORATION CROPS are non-competitive with other biomass sources);"
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 6.18,
+    "input_tokens": 81874,
+    "output_tokens": 864,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Integrity Short Term Government Fund",
+          "alias": "Fund"
+        },
+        {
+          "name": "Integrity Funds Distributor, LLC",
+          "alias": "Integrity"
+        }
+      ],
+      "quote": "This is to confirm that, in consideration of the agreements hereinafter contained, the undersigned, the Integrity Short Term Government Fund, (\"the Fund\"), an open-end, diversified, management investment company organized as a series of The Integrity Funds, a Delaware statutory trust, has agreed that Integrity Funds Distributor, LLC, (\"Integrity\"), shall be, for the period of this distribution agreement (the \"Agreement\"), the principal underwriter of shares issued by the Fund, including such classes of shares as may now or hereafter be authorized (the \"Shares\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 18
+      },
+      "quote": "DISTRIBUTION AND SERVICES AGREEMENT January 18, 2020"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2020,
+        "month": 1,
+        "day": 18
+      },
+      "quote": "In Witness Whereof, the parties hereto have caused this Agreement to be executed as of the date first set forth herein."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2022,
+        "month": 1,
+        "day": 18
+      },
+      "quote": "This Agreement shall continue until January 18, 2022, and thereafter shall continue automatically for successive annual periods ending on January 18th of each year, provided such continuance is specifically approved at least annually by (a) the Fund's Board of Trustees and (b) a vote of a majority (as defined in the 1940 Act) of the Fund's Trustees who are not interested persons (as defined in the 1940 Act) of the Fund and who have no direct or indirect financial interest in the operation of the Plan, in this Agreement, or any agreement related to the Plan (the \"Qualified Trustees\"), by vote cast in person at a meeting called for the purpose of voting on such approval."
+    },
+    "governing_law": {
+      "value": "Kansas",
+      "quote": "This Agreement shall be construed in accordance with the laws of the State of Kansas."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "This Agreement is terminable with respect to the Fund, without penalty, (a) on 60 days' written notice, by vote of a majority of the Qualified Trustees or by vote of a majority (as defined in the 1940 Act) of the outstanding voting securities of the Fund or (b) on 90 days' written notice by Integrity."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.04,
+    "input_tokens": 5374,
+    "output_tokens": 696,
+    "thinking_tokens": 0
+  }
+}

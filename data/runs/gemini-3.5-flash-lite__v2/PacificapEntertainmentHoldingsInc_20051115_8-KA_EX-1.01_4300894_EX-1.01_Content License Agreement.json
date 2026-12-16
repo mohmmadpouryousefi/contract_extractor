@@ -1,0 +1,51 @@
+{
+  "doc_id": "PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "THE HENRY FILM AND ENTERTAINMENT CORPORATION",
+          "alias": null
+        },
+        {
+          "name": "PACIFICAP ENTERTAINMENT",
+          "alias": null
+        }
+      ],
+      "quote": "This Content License Agreement is between THE HENRY FILM AND ENTERTAINMENT CORPORATION, located at 2809 Unicornio, Carlsbad, CA, 92009 and PACIFICAP ENTERTAINMENT' located at 12868 Via Latina, Del Mar, CA 92014"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 11,
+        "day": 3
+      },
+      "quote": "THIS CONTENT LICENSE AGREEMENT (the \"Agreement\".) is made as of this 3rd day of November, 2005 In consideration of the mutual, promises contained herein, the parties agree as follows:"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "ALL DISPUTES ARISING OUT OF THIS AGREEMENT SHALL BE SETTLED VIA BINDING ARBITRATION ACCORDING TO THE RULES AND REGULATIONS SET FORTH BY THE AMERICAN ARBITRATION ASSOCIATION IN SAN DIEGO COUNTY , THE STATE OF CALIFORNIA."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.57,
+    "input_tokens": 4390,
+    "output_tokens": 394,
+    "thinking_tokens": 0
+  }
+}

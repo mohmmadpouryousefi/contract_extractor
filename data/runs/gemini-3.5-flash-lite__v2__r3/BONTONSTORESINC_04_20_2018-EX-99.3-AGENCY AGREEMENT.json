@@ -1,0 +1,67 @@
+{
+  "doc_id": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "The Bon-Ton Stores, Inc.",
+          "alias": "Merchant"
+        },
+        {
+          "name": "GA Retail, Inc.",
+          "alias": "GA"
+        },
+        {
+          "name": "Tiger Capital Group, LLC",
+          "alias": "Tiger"
+        },
+        {
+          "name": "Wilmington Savings Fund Society, FSB",
+          "alias": "Notes Trustee"
+        }
+      ],
+      "quote": "AGENCY AGREEMENT This Agency Agreement (\"Agreement\") is made as of April 18, 2018, by and between The Bon-Ton Stores, Inc. and its associated chapter 11 debtors in possession (collectively, \"Merchant\"),1 on the one hand, and (a) a contractual joint venture comprised of GA Retail, Inc. (\"GA\") and Tiger Capital Group, LLC (\"Tiger\" and collectively with GA, the \"Agent\") and (b) Wilmington Savings Fund Society, FSB, as the indenture agent and collateral trustee for the 8.00% second-lien senior secured notes due 2021 (the \"Second-Lien Notes\") issued by BTDS, on the other hand (in such capacities, the \"Notes Trustee\" and collectively with Agent, \"Purchaser\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 4,
+        "day": 18
+      },
+      "quote": "This Agency Agreement (\"Agreement\") is made as of April 18, 2018, by and between The Bon-Ton Stores, Inc. and its associated chapter 11 debtors in possession (collectively, \"Merchant\"),1 on the one hand, and (a) a contractual joint venture comprised of GA Retail, Inc. (\"GA\") and Tiger Capital Group, LLC (\"Tiger\" and collectively with GA, the \"Agent\") and (b) Wilmington Savings Fund Society, FSB, as the indenture agent and collateral trustee for the 8.00% second-lien senior secured notes due 2021 (the \"Second-Lien Notes\") issued by BTDS, on the other hand (in such capacities, the \"Notes Trustee\" and collectively with Agent, \"Purchaser\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2018,
+        "month": 4,
+        "day": 18
+      },
+      "quote": "This Agency Agreement (\"Agreement\") is made as of April 18, 2018, by and between The Bon-Ton Stores, Inc. and its associated chapter 11 debtors in possession (collectively, \"Merchant\"),1 on the one hand, and (a) a contractual joint venture comprised of GA Retail, Inc. (\"GA\") and Tiger Capital Group, LLC (\"Tiger\" and collectively with GA, the \"Agent\") and (b) Wilmington Savings Fund Society, FSB, as the indenture agent and collateral trustee for the 8.00% second-lien senior secured notes due 2021 (the \"Second-Lien Notes\") issued by BTDS, on the other hand (in such capacities, the \"Notes Trustee\" and collectively with Agent, \"Purchaser\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2018,
+        "month": 8,
+        "day": 31
+      },
+      "quote": "Subject to satisfaction of the conditions precedent set forth in Section 10 hereof, the GOB Sale shall commence at each Store on a date determined by Agent in its sole discretion after the occurrence of the Closing (the \"Sale Commencement Date\") and shall end at each Store no later than August 31, 2018 (the \"Sale Termination Date\", and the period from the Sale Commencement Date to the Sale Termination Date as to each Store being the \"Sale Term\"), provided that the Sale Commencement Date shall occur no later than April 19, 2018."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware without reference to any conflict of laws provisions thereof, except where governed by the Bankruptcy Code."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Agent may, in its discretion, earlier terminate the GOB Sale on a Store-by- Store basis upon not less than seven (7) days' prior written notice (a \"Vacate Notice\") to Merchant (the \"Vacate Date\"), provided, that it being understood that Agent's obligations to pay all Expenses, including Occupancy Expenses, for each Store subject to a Vacate Notice shall continue until the applicable Vacate Date, provided, however, that, with respect to Occupancy Expenses, Agent's obligations to pay all Occupancy Expenses for each Store shall continue until the last day of the calendar month in which the Vacate Date occurs for such Store."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 3.17,
+    "input_tokens": 50083,
+    "output_tokens": 1152,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "VAPOTHERM, INC.",
+          "alias": "Vapotherm"
+        },
+        {
+          "name": "MEDICA S.p.A.",
+          "alias": "Medica"
+        }
+      ],
+      "quote": "This Manufacturing and Supply Agreement (this \"Agreement\") is dated January 1st, 2013, between VAPOTHERM, INC., a Maryland corporation (\"Vapotherm\") and MEDICA S.p.A., an Italian company (\"Medica\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2013,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "This Manufacturing and Supply Agreement (this \"Agreement\") is dated January 1st, 2013, between VAPOTHERM, INC., a Maryland corporation (\"Vapotherm\") and MEDICA S.p.A., an Italian company (\"Medica\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2013,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "This Manufacturing and Supply Agreement (this \"Agreement\") is dated January 1st, 2013, between VAPOTHERM, INC., a Maryland corporation (\"Vapotherm\") and MEDICA S.p.A., an Italian company (\"Medica\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2016,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "The term of this Agreement is three years from and including the date of this Agreement (the \"Initial Term\"), with automatic renewal for additional successive one-year terms (each a \"Renewal Term\" and together wit the Initial Term, the \"Term\") unless no later than [* * *] days prior to the end of the Initial Term, or any Renewal Term either party notifies the other that it wishes to terminate this Agreement effective the end of the Initial Term or that Renewal Term, as applicable."
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement is governed by the laws of the State of New York without giving effect to principles of conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.18,
+    "input_tokens": 16779,
+    "output_tokens": 589,
+    "thinking_tokens": 0
+  }
+}

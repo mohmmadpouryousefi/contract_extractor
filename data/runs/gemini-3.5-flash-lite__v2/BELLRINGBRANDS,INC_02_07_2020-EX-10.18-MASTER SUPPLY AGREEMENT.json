@@ -1,0 +1,59 @@
+{
+  "doc_id": "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Premier Nutrition Company, LLC",
+          "alias": "Buyer"
+        },
+        {
+          "name": "Fonterra (USA) Inc.",
+          "alias": "Supplier"
+        }
+      ],
+      "quote": "THIS MASTER SUPPLY AGREEMENT (\"Agreement\") is made as of 31 October 2019 (\"Effective Date\") by and between Premier Nutrition Company, LLC, a Delaware limited liability company with its headquarters located at 1222 67th Street, Suite 210, Emeryville, CA 94608 (\"Buyer\" or \"PNC\"), and Fonterra (USA) Inc., a California corporation with its principal place of business located at 8700 W. Bryn Mawr Avenue, Suite 500N, Chicago, IL 60631 (\"Supplier\" or \"Fonterra\") (each a \"Party\", collectively \"Parties\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 31
+      },
+      "quote": "THIS MASTER SUPPLY AGREEMENT (\"Agreement\") is made as of 31 October 2019 (\"Effective Date\") by and between Premier Nutrition Company, LLC, a Delaware limited liability company with its headquarters located at 1222 67th Street, Suite 210, Emeryville, CA 94608 (\"Buyer\" or \"PNC\"), and Fonterra (USA) Inc., a California corporation with its principal place of business located at 8700 W. Bryn Mawr Avenue, Suite 500N, Chicago, IL 60631 (\"Supplier\" or \"Fonterra\") (each a \"Party\", collectively \"Parties\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 10,
+        "day": 31
+      },
+      "quote": "THIS MASTER SUPPLY AGREEMENT (\"Agreement\") is made as of 31 October 2019 (\"Effective Date\") by and between Premier Nutrition Company, LLC, a Delaware limited liability company with its headquarters located at 1222 67th Street, Suite 210, Emeryville, CA 94608 (\"Buyer\" or \"PNC\"), and Fonterra (USA) Inc., a California corporation with its principal place of business located at 8700 W. Bryn Mawr Avenue, Suite 500N, Chicago, IL 60631 (\"Supplier\" or \"Fonterra\") (each a \"Party\", collectively \"Parties\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2024,
+        "month": 10,
+        "day": 31
+      },
+      "quote": "This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years, and will automatically renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 months prior to the expiration of the then-current term, unless terminated as permitted under this Agreement."
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "This Agreement will be governed by the laws of the State of Delaware without regard to its conflicts of law principles."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": "This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years, and will automatically renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 months prior to the expiration of the then-current term, unless terminated as permitted under this Agreement."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.72,
+    "input_tokens": 8000,
+    "output_tokens": 908,
+    "thinking_tokens": 0
+  }
+}

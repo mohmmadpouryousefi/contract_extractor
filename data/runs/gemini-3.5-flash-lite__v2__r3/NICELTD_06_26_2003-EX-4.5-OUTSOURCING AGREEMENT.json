@@ -1,0 +1,59 @@
+{
+  "doc_id": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Nice Systems Ltd.",
+          "alias": "NICE"
+        },
+        {
+          "name": "Flextronics Israel Ltd.",
+          "alias": "CONTRACTOR"
+        }
+      ],
+      "quote": "This Manufacturing Outsourcing Agreement (The \"AGREEMENT\") is entered into on January 21st, 2002, by and between Nice Systems Ltd., an Israeli registered corporation no. 52-0036872 having its place of business at 8 Hapnina Street, P.O.B 690, Ra'anana 43107, Israel, (\"NICE\") and Flextronics Israel Ltd., an Israeli registered corporation no. 51-2933045, having its place of business at 1 Hatasiya Str., Ramat Gabriel Industrial Zone, Migdal Haemek 23108, P.O.Box 867, Israel (the \"CONTRACTOR\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2002,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "This Manufacturing Outsourcing Agreement (The \"AGREEMENT\") is entered into on January 21st, 2002, by and between Nice Systems Ltd., an Israeli registered corporation no. 52-0036872 having its place of business at 8 Hapnina Street, P.O.B 690, Ra'anana 43107, Israel, (\"NICE\") and Flextronics Israel Ltd., an Israeli registered corporation no. 51-2933045, having its place of business at 1 Hatasiya Str., Ramat Gabriel Industrial Zone, Migdal Haemek 23108, P.O.Box 867, Israel (the \"CONTRACTOR\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2002,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "(xxix) \"EFFECTIVE DATE\" - January 21st, 2002"
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2005,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "The initial term of this Agreement shall commence on the Effective Date and extend for three (3) years thereafter (\"INITIAL TERM\"), with an automatic renewal for an indefinite period of time (\"EXTENDED TERM\"), unless terminated by the parties according to Sections 16.2. or 16.3. herein."
+    },
+    "governing_law": {
+      "value": "Israel",
+      "quote": "This Agreement shall be governed by and construed in accordance with the laws of the state of Israel, without giving effect to choice of law rules."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "Notwithstanding the aforesaid in Section 16.1. and any possible implication to the contrary herein or as a result of the course of conduct of the parties, NICE shall be entitled, at its sole discretion, to terminate this Agreement, in whole or in part, at any time during the Initial Term or the Extended Term, with or without cause, upon a prior written notice of termination to Contractor of not less than forty-five (45) Days."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.56,
+    "input_tokens": 26840,
+    "output_tokens": 828,
+    "thinking_tokens": 0
+  }
+}

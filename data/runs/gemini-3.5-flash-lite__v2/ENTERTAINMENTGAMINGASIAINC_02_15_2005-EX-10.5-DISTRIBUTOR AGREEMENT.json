@@ -1,0 +1,59 @@
+{
+  "doc_id": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "VendingData Corporation",
+          "alias": "Vendor"
+        },
+        {
+          "name": "Technical Casino Supplies Ltd",
+          "alias": "Distributor"
+        }
+      ],
+      "quote": "This Agreement is entered into as of January 21, 2005 (the \"Effective Date\") by and among VendingData Corporation, a Nevada corporation (\"Vendor\"), and Technical Casino Supplies Ltd, an English company (\"Distributor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2005,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "This Agreement is entered into as of January 21, 2005 (the \"Effective Date\") by and among VendingData Corporation, a Nevada corporation (\"Vendor\"), and Technical Casino Supplies Ltd, an English company (\"Distributor\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2005,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "This Agreement is entered into as of January 21, 2005 (the \"Effective Date\") by and among VendingData Corporation, a Nevada corporation (\"Vendor\"), and Technical Casino Supplies Ltd, an English company (\"Distributor\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2010,
+        "month": 1,
+        "day": 21
+      },
+      "quote": "As provided for in this Section 1, the term of this Agreement shall be for a period of five (5) years, beginning on the Effective Date (the \"Initial Term\"); provided, however, the Initial Term shall be subject to automatic successive renewal terms of three (3) years each (the \"Renewal Terms\" and together with the Initial Term, the \"Term\")."
+    },
+    "governing_law": {
+      "value": "Ontario, Canada",
+      "quote": "This Agreement shall be governed by, construed in accordance with the laws of Ontario, Canada."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.85,
+    "input_tokens": 9556,
+    "output_tokens": 548,
+    "thinking_tokens": 0
+  }
+}

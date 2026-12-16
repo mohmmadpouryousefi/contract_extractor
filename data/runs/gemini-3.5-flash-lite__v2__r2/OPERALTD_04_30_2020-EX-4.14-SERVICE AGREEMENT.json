@@ -1,0 +1,59 @@
+{
+  "doc_id": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "PC Financial Services Private Limited",
+          "alias": "PC Financial"
+        },
+        {
+          "name": "Mobimagic Co., Ltd.",
+          "alias": "Mobimagic"
+        }
+      ],
+      "quote": "This Service Agreement (\"Agreement\") is entered into on April. 1st 2019 (\"Effective Date\") by and between: PC Financial Services Private Limited, a India company with an address at Building RZ-2, Pole No.-3, G/F Kapashera, Near HDFC Bank, New Delhi (\"PC Financial\"), a registered Non-banking Financial Company (NBFC) in India; and Mobimagic Co., Ltd., a company Incorporated under the laws of the People 's Republic of China with its principal place of business at Room 1110-046, A District, No. 1 Building, No.18 East Road, Zhongguancun, Haidlan District, Beijing City (\"Mobimagic\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "This Service Agreement (\"Agreement\") is entered into on April. 1st 2019 (\"Effective Date\") by and between: PC Financial Services Private Limited, a India company with an address at Building RZ-2, Pole No.-3, G/F Kapashera, Near HDFC Bank, New Delhi (\"PC Financial\"), a registered Non-banking Financial Company (NBFC) in India; and Mobimagic Co., Ltd., a company Incorporated under the laws of the People 's Republic of China with its principal place of business at Room 1110-046, A District, No. 1 Building, No.18 East Road, Zhongguancun, Haidlan District, Beijing City (\"Mobimagic\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 4,
+        "day": 1
+      },
+      "quote": "This Service Agreement (\"Agreement\") is entered into on April. 1st 2019 (\"Effective Date\") by and between: PC Financial Services Private Limited, a India company with an address at Building RZ-2, Pole No.-3, G/F Kapashera, Near HDFC Bank, New Delhi (\"PC Financial\"), a registered Non-banking Financial Company (NBFC) in India; and Mobimagic Co., Ltd., a company Incorporated under the laws of the People 's Republic of China with its principal place of business at Room 1110-046, A District, No. 1 Building, No.18 East Road, Zhongguancun, Haidlan District, Beijing City (\"Mobimagic\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2020,
+        "month": 3,
+        "day": 30
+      },
+      "quote": "\"Service Period\" means April. 1st 2019 through to March 30, 2020."
+    },
+    "governing_law": {
+      "value": "India",
+      "quote": "This Agreement (and any question about its subsistence, effect or termination) is to be interpreted in accordance with the laws of India, save for that body of law which governs the conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.23,
+    "input_tokens": 4873,
+    "output_tokens": 840,
+    "thinking_tokens": 0
+  }
+}

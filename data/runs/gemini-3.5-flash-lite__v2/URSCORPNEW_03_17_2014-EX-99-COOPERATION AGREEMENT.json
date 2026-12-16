@@ -1,0 +1,51 @@
+{
+  "doc_id": "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "JANA Partners LLC",
+          "alias": "JANA"
+        },
+        {
+          "name": "URS Corporation",
+          "alias": "the Company"
+        }
+      ],
+      "quote": "This Agreement dated March 13, 2014 is by and between JANA Partners LLC (\"JANA\") and URS Corporation (the \"Company\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2014,
+        "month": 3,
+        "day": 13
+      },
+      "quote": "This Agreement dated March 13, 2014 is by and between JANA Partners LLC (\"JANA\") and URS Corporation (the \"Company\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Delaware",
+      "quote": "THIS AGREEMENT SHALL BE GOVERNED IN ALL RESPECTS, INCLUDING VALIDITY, INTERPRETATION AND EFFECT, BY THE LAWS OF THE STATE OF DELAWARE WITHOUT GIVING EFFECT TO THE CHOICE OF LAW PRINCIPLES OF SUCH STATE."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.55,
+    "input_tokens": 8708,
+    "output_tokens": 354,
+    "thinking_tokens": 0
+  }
+}

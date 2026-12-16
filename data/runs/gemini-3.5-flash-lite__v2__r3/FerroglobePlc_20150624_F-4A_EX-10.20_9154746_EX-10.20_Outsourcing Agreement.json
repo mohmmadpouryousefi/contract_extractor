@@ -1,0 +1,51 @@
+{
+  "doc_id": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "SILICON SMELTERS << Pty >> Ltd",
+          "alias": "the Customer"
+        },
+        {
+          "name": "ESPACIO INFORMATION TECHNOLOGY, SA.",
+          "alias": "EIT"
+        }
+      ],
+      "quote": "SILICON SMELTERS << Pty >> Ltd, registration nr 1998/019036/07, VAT n° 4310178506, Registered office at Beyersnek Road, PO Box 657 Polokwane - South Africa, represented by Benoit Emile Norbert Ollivier, Managing Director, acting pursuant to the powers granted to him by the Board on the 22nd of May, 2008 (hereinafter referred to as \"the Customer\"), AND ESPACIO INFORMATION TECHNOLOGY, SA., a public limited company with place of business in P° de la Castellana, N° 259, 28046, Madrid, SPAIN, and represented by Mr. Carlos Lafitte as Chief Executive, in virtue of his powers, currently in force, conferred to him the 23rd of January of 1996 (Protocol No. 134), before Mr. Jose Maria Lucena Conde, Notary Public in Madrid, (hereinafter referred to as \"EIT\")."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": {
+        "year": 2009,
+        "month": 1,
+        "day": 1
+      },
+      "quote": "This Outsourcing Agreement (hereinafter \"Agreement\") is effective as from the 1st day of January, 2009, by and between:"
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Spain",
+      "quote": "This Agreement shall be governed by, and construed in accordance with the laws of Spain."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The Agreement rests, for all that, cancellable at any time by any of the parties before the expiry date of the Agreement or any of its renewals, upon three months prior written notice."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.87,
+    "input_tokens": 7935,
+    "output_tokens": 554,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "doc_id": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "EuroTel Bratislava a.s.",
+          "alias": null
+        },
+        {
+          "name": "Sicap Ltd",
+          "alias": null
+        }
+      ],
+      "quote": "Bratislava a.s., Stefanikova 17, PO Box 54, 838 01 Bratislava 38, Slovakia and Sicap Ltd, Bernstrasse 34, 3072 Ostermundigen, Switzerland."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2000,
+        "month": 10,
+        "day": 10
+      },
+      "quote": "dated 10 October 2000"
+    },
+    "effective_date": {
+      "value": {
+        "year": 2000,
+        "month": 10,
+        "day": 6
+      },
+      "quote": "It shall be effective on 06 October 2000 and shall have a duration of two years."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2002,
+        "month": 10,
+        "day": 6
+      },
+      "quote": "It shall be effective on 06 October 2000 and shall have a duration of two years."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.43,
+    "input_tokens": 6533,
+    "output_tokens": 398,
+    "thinking_tokens": 0
+  }
+}

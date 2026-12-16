@@ -1,0 +1,55 @@
+{
+  "doc_id": "RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "San Diego Ballpark Funding LLC",
+          "alias": "SDBF"
+        },
+        {
+          "name": "Rubio's Fresh Mexican Grill",
+          "alias": "Sponsor"
+        }
+      ],
+      "quote": "San Diego Ballpark Funding LLC (\"SDBF\") shall provide Sponsor with the following benefits, subject to the terms of the General Provisions attached hereto (the \"General Provisions\"): \nSignage benefits \noOne Terrace Level fascia sign."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2008,
+        "month": 3,
+        "day": 21
+      },
+      "quote": "Date:  3/21/08"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2008,
+        "month": 10,
+        "day": 31
+      },
+      "quote": "The term (the \"Term\") shall commence on November 1, 2007 and end on October 31, 2008 (unless terminated earlier in accordance with the General Provisions)."
+    },
+    "governing_law": {
+      "value": "California",
+      "quote": "This Agreement shall be interpreted and enforced according to the laws of the State of California without regard to principles of conflict of laws."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.55,
+    "input_tokens": 8065,
+    "output_tokens": 397,
+    "thinking_tokens": 0
+  }
+}

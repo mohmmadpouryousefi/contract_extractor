@@ -1,0 +1,59 @@
+{
+  "doc_id": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "MediaCo Holding Inc.",
+          "alias": "Licensee"
+        },
+        {
+          "name": "WBLS-WLIB LLC",
+          "alias": "Programmer"
+        }
+      ],
+      "quote": "THIS LOCAL PROGRAMMING AND MARKETING AGREEMENT (this \"Agreement\") is made as of November 25, 2019 by and between MediaCo Holding Inc., an Indiana corporation (the \"Licensee\"), and WBLS-WLIB LLC, an Indiana limited liability company (\"Programmer\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2019,
+        "month": 11,
+        "day": 25
+      },
+      "quote": "THIS LOCAL PROGRAMMING AND MARKETING AGREEMENT (this \"Agreement\") is made as of November 25, 2019 by and between MediaCo Holding Inc., an Indiana corporation (the \"Licensee\"), and WBLS-WLIB LLC, an Indiana limited liability company (\"Programmer\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 2019,
+        "month": 11,
+        "day": 25
+      },
+      "quote": "THIS LOCAL PROGRAMMING AND MARKETING AGREEMENT (this \"Agreement\") is made as of November 25, 2019 by and between MediaCo Holding Inc., an Indiana corporation (the \"Licensee\"), and WBLS-WLIB LLC, an Indiana limited liability company (\"Programmer\")."
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2022,
+        "month": 12,
+        "day": 31
+      },
+      "quote": "The term of this Agreement (the \"Term\") will begin on the date hereof (the \"Commencement Date\"), and will continue until the earlier of (i) December 31, 2022, (ii) the termination or expiration of the Studio Lease (defined below), (iii) election to terminate and notice thereof given by Programmer to Licensee, and (iv) mutual written consent of Licensee and Programmer (the \"Term\"), unless extended or earlier terminated pursuant to Section 11 hereof."
+    },
+    "governing_law": {
+      "value": "Indiana",
+      "quote": "This Agreement will be construed in accordance with the laws of the State of Indiana without regard to principles of conflicts of laws."
+    },
+    "termination_for_convenience": {
+      "value": true,
+      "quote": "The term of this Agreement (the \"Term\") will begin on the date hereof (the \"Commencement Date\"), and will continue until the earlier of (i) December 31, 2022, (ii) the termination or expiration of the Studio Lease (defined below), (iii) election to terminate and notice thereof given by Programmer to Licensee, and (iv) mutual written consent of Licensee and Programmer (the \"Term\"), unless extended or earlier terminated pursuant to Section 11 hereof."
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.35,
+    "input_tokens": 4369,
+    "output_tokens": 730,
+    "thinking_tokens": 0
+  }
+}

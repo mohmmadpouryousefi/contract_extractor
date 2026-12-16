@@ -1,0 +1,51 @@
+{
+  "doc_id": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "The HUANG JIA Country CLUB and Recreation Inc.",
+          "alias": "Party A"
+        },
+        {
+          "name": "Chang Chen- Bin Architects Office",
+          "alias": "Party B"
+        }
+      ],
+      "quote": "The Covenanter: The HUANG JIA Country CLUB and Recreation Inc. (hereinafter referred to as Party A) and the Covenanter: Chang Chen- Bin Architects Office (hereinafter referred to as Party B) hereby agree to establish the following terms and conditions with regard to the development of Miaoli Royal Resort Hotel:"
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2015,
+        "month": 10,
+        "day": 29
+      },
+      "quote": "Exhibit 10.13   Outsourcing Contract on Development of Miaoli Royal Resort Hotel   Planning Unit: Chang Chen-Bin Architects Office October 29, 2015"
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Taiwan",
+      "quote": "Should either Party herein initiate a legal proceeding for revoking any arbitration result regarding the Contract, both Parties herein agree to take the Miaoli District Court of Taiwan as the competent court of first instance pursuant to the laws of the R.O.C.."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.47,
+    "input_tokens": 3183,
+    "output_tokens": 398,
+    "thinking_tokens": 0
+  }
+}

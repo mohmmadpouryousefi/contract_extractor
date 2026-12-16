@@ -1,0 +1,55 @@
+{
+  "doc_id": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Aizu Fujitsu Semiconductor Limited",
+          "alias": "AFSL"
+        },
+        {
+          "name": "Fujitsu Semiconductor Limited",
+          "alias": "FSL"
+        },
+        {
+          "name": "Transphorm, Inc.",
+          "alias": "TPH"
+        }
+      ],
+      "quote": "THIS JOINT VENTURE AGREEMENT (\"Agreement\") is made as of this 23rd day of May, 2017 by and among Aizu Fujitsu Semiconductor Limited (\"AFSL\"), a kabushiki kaisha incorporated in Japan, with an address at No.4 Kogyo Danchi, Monden-Machi, Aizu Wakamatsu, Fukushima, Japan, Fujitsu Semiconductor Limited (\"FSL\"), a kabushiki kaisha incorporated in Japan, with an address at Shin-Yokohama Chuo Building, 2-100-45, Shin-Yokohama, Kohoku-Ku, Yokohama, Kanagawa, Japan, as a one hundred percent (100%) shareholder of AFSL, and Transphorm, Inc. (\"TPH\"), a corporation incorporated in Delaware, with an address at 75 Castilian Drive, Goleta, California 93117, U.S.A. (collectively referred to as the \"Parties\" and individually, a \"Party\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2017,
+        "month": 5,
+        "day": 23
+      },
+      "quote": "THIS JOINT VENTURE AGREEMENT (\"Agreement\") is made as of this 23rd day of May, 2017 by and among Aizu Fujitsu Semiconductor Limited (\"AFSL\"), a kabushiki kaisha incorporated in Japan, with an address at No.4 Kogyo Danchi, Monden-Machi, Aizu Wakamatsu, Fukushima, Japan, Fujitsu Semiconductor Limited (\"FSL\"), a kabushiki kaisha incorporated in Japan, with an address at Shin-Yokohama Chuo Building, 2-100-45, Shin-Yokohama, Kohoku-Ku, Yokohama, Kanagawa, Japan, as a one hundred percent (100%) shareholder of AFSL, and Transphorm, Inc. (\"TPH\"), a corporation incorporated in Delaware, with an address at 75 Castilian Drive, Goleta, California 93117, U.S.A. (collectively referred to as the \"Parties\" and individually, a \"Party\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "Japan",
+      "quote": "The English text of this Agreement shall control any interpretation of its provisions, and this Agreement and the legal relations among the Parties and the Company shall in all respects be interpreted, construed and governed by and in accordance with the laws of Japan."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 2.31,
+    "input_tokens": 23592,
+    "output_tokens": 749,
+    "thinking_tokens": 0
+  }
+}

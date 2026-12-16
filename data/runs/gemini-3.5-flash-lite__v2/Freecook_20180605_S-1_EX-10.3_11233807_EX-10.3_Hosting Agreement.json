@@ -1,0 +1,55 @@
+{
+  "doc_id": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Natalija Tunevic",
+          "alias": "Client"
+        },
+        {
+          "name": "Mitchell Vitalis",
+          "alias": "Company"
+        }
+      ],
+      "quote": "This Website Design, Development and Hosting Agreement the (\"Agreement\") is entered into on January 11, 2018 by and between Natalija Tunevic, director of FreeCook (hereinafter referred to as \"Client\") and Mitchell Vitalis, director of Mitchell's Web Advance, PLC (hereinafter referred to as \"Company\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 2018,
+        "month": 1,
+        "day": 11
+      },
+      "quote": "This Website Design, Development and Hosting Agreement the (\"Agreement\") is entered into on January 11, 2018 by and between Natalija Tunevic, director of FreeCook (hereinafter referred to as \"Client\") and Mitchell Vitalis, director of Mitchell's Web Advance, PLC (hereinafter referred to as \"Company\")."
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": {
+        "year": 2018,
+        "month": 5,
+        "day": 3
+      },
+      "quote": "Terms of the project: 12 weeks from February 8, 2018 to May 3, 2018."
+    },
+    "governing_law": {
+      "value": null,
+      "quote": null
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.78,
+    "input_tokens": 1964,
+    "output_tokens": 427,
+    "thinking_tokens": 0
+  }
+}

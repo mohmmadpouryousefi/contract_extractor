@@ -1,0 +1,55 @@
+{
+  "doc_id": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Excite, Inc.",
+          "alias": "Excite"
+        },
+        {
+          "name": "N2K Inc.",
+          "alias": "Sponsor"
+        }
+      ],
+      "quote": "This agreement (\"Agreement\") is entered into as of the 23rd day of September, 1997 (\"Effective Date\"), by and between Excite, Inc., a California corporation, located at 555 Broadway, Redwood City, California 94063 (\"Excite\"), and N2K Inc., a Pennsylvania corporation, located at 55 Broad Street, 26th Floor, New York, New York, 10004 (\"Sponsor\")."
+    },
+    "agreement_date": {
+      "value": {
+        "year": 1997,
+        "month": 9,
+        "day": 23
+      },
+      "quote": "This agreement (\"Agreement\") is entered into as of the 23rd day of September, 1997 (\"Effective Date\"), by and between Excite, Inc., a California corporation, located at 555 Broadway, Redwood City, California 94063 (\"Excite\"), and N2K Inc., a Pennsylvania corporation, located at 55 Broad Street, 26th Floor, New York, New York, 10004 (\"Sponsor\")."
+    },
+    "effective_date": {
+      "value": {
+        "year": 1997,
+        "month": 9,
+        "day": 23
+      },
+      "quote": "This agreement (\"Agreement\") is entered into as of the 23rd day of September, 1997 (\"Effective Date\"), by and between Excite, Inc., a California corporation, located at 555 Broadway, Redwood City, California 94063 (\"Excite\"), and N2K Inc., a Pennsylvania corporation, located at 55 Broad Street, 26th Floor, New York, New York, 10004 (\"Sponsor\")."
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "New York",
+      "quote": "This Agreement will be governed by and construed in accordance with the laws of the State of New York"
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.69,
+    "input_tokens": 9018,
+    "output_tokens": 601,
+    "thinking_tokens": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "doc_id": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+  "status": "ok",
+  "extraction": {
+    "parties": {
+      "value": [
+        {
+          "name": "Shenzhen LOHAS Supply Chain Management Co., Ltd.",
+          "alias": null
+        }
+      ],
+      "quote": "The buyer/End-User: Shenzhen LOHAS Supply Chain Management Co., Ltd."
+    },
+    "agreement_date": {
+      "value": null,
+      "quote": null
+    },
+    "effective_date": {
+      "value": null,
+      "quote": null
+    },
+    "expiration_date": {
+      "value": null,
+      "quote": null
+    },
+    "governing_law": {
+      "value": "the People's Republic of China",
+      "quote": "It will be governed by the law of the People's Republic of China ,otherwise it is governed by United Nations Convention on Contract for the International Sale of Goods."
+    },
+    "termination_for_convenience": {
+      "value": false,
+      "quote": null
+    }
+  },
+  "meta": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "v2",
+    "latency_s": 1.26,
+    "input_tokens": 3109,
+    "output_tokens": 239,
+    "thinking_tokens": 0
+  }
+}
