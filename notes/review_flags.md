@@ -81,3 +81,38 @@ Random flags at a 9% rate would catch about 9% of errors, so the flags are about
 - **`law_conflict` produced 4 false alarms and no catches.** These are parser gaps, not conflicts: "People's Republic of China" is cut to "people s republic", "laws of this Agreement" is read as a place, and "laws of Canada" next to "Province of Ontario" is counted as a separate place. Known detector bugs, left unfixed so the fresh set measures the committed rules.
 - **`quote`:** 8 flags, 2 errors. Most flags are "near" quotes on correct answers (abridged or slightly reformatted text).
 - **Unflagged errors are mostly consistent misreadings:** missed "perpetual" (8), termination for convenience (6: five predicted true where CUAD says no, one missed), short names or extra and missing parties, plus the known label issues (two-digit years, parsing artifacts).
+
+## Result on the fresh set (primary: 130 contracts never used for tuning or read for errors)
+
+v2, 3 runs on the 130 unused contracts, 772 contract-fields, 127 errors in run 1. Flag rules and scorer as committed in 6063834, unchanged. All 390 requests ended `ok` (41 needed a re-run after `429` quota and `503` errors). Cost about $0.71 per run. Extraction on this set: micro F1 **0.889 [95% CI 0.867 – 0.909]** (3 runs pooled; each run 0.89).
+
+| Signal (alone)                 | Flagged | Errors caught | Precision | Test precision |
+| ------------------------------ | ------- | ------------- | --------- | -------------- |
+| disagreement (runs 1–3)        | 26      | 10            | 0.38      | 0.71           |
+| disagreement (runs 1–2 only)   | 18      | 7             | 0.39      | 0.83           |
+| quote                          | 15      | 5             | 0.33      | 0.25           |
+| date_order                     | 0       | 0             | –         | –              |
+| metadata_quote                 | 0       | 0             | –         | –              |
+| law_conflict                   | 6       | 2             | 0.33      | 0.00           |
+| null_term                      | 6       | 3             | 0.50      | 1.00           |
+| **all signals**                | **52 (7% of fields)** | **19 of 127 (15%)** | **0.37** | **0.50** |
+
+Random flags at a 7% rate would catch about 7% of errors, so the flags are about 2× better than random (test: 3×). 85% of errors pass unflagged.
+
+- **Test overstated the flags.** Recall halves (30% → 15%) and precision drops (0.50 → 0.37). This is the number to quote; the test number was secondary from the start.
+- **Disagreement is weaker as a flag on the shipped answer.** The runs disagree on 26 cells (3%, test 6%). 23 of the 26 have an error in at least one run (88%, test 100%), but run 1 is the wrong one in only 10: often a single other run strays while run 1 is right. Measured the README way (any run wrong), instability covers 23 of 140 error cells (16%, test 33%); wrong-run rate 16% for stable cells, 46% for unstable ones. Two runs flag 18 cells at the same precision as three.
+- **The other signals add about as much as disagreement:** 9 more catches (quote 5, null_term 3, law_conflict 1 beyond the cells already flagged). One `law_conflict` catch is a gold typo (NUVEEN, gold "Massachussets"), so it found a label error, not a model error. The other 4 `law_conflict` flags are on correct answers.
+- **`date_order` and `metadata_quote` never fired** on test or the fresh set (180 contracts). They cost nothing but have shown no value outside the dev cases that motivated them.
+- **`null_term` still misses most "perpetual":** 13 missed "perpetual" in run 1, 2 flagged. Its other 4 flags: 3 correct nulls and 1 missed 2021 end date.
+
+**The 108 unflagged errors are consistent misreadings that no signal sees:**
+
+- **effective_date, 21 extra.** In 20 of them the model copies the agreement date into effective_date where CUAD leaves effective_date empty. Only 1 of the 20 quotes mentions "effective" (RitterPharmaceuticals, "Effective Date shall mean May 1, 2016", which looks like a CUAD gap); the rest are "made and entered into" or "dated as of" openings. This is the largest single class and was not visible on dev or test. The answer is the same in all runs, so nothing fires.
+- **expiration_date:** 11 missed "perpetual", as on test.
+- **termination_for_convenience, 13:** 9 predicted true where CUAD says no, 4 missed. Same pattern as test.
+- **parties, 24, about 10 of them label artifacts visible in the gold:** a typo (KIROMIC: gold "Kriomic", contract "Kiromic"); combined or duplicated entries (Conformis "Stryker and Conformis", Transphorm "… Parties", Electrameccanica, BorrowMoney); template placeholders that `skip_fields` doesn't catch (PfHospitality "[]", Lucid "[*]"); and three contracts with no gold parties although the contract names them (Elandia, Hubei Minkang, Dragon Systems; checked in the text). One more is a format difference the frozen scorer doesn't normalize ("&" vs. "and", Babcock & Wilcox).
+- **governing_law, 7:** "England" vs. "English law" / "England and Wales" (counted wrong by design), 3 places given where CUAD has no label, 1 missed, 1 partial ("Delaware" for "Delaware, Illinois").
+
+*Sensitivity only, not the result:* without those 11 label and scorer artifacts, recall is 19 of 116 (16%). The conclusion doesn't change. The label issues are logged here and **not fixed**.
+
+**Conclusion.** Label-free flags beat random but catch a small minority of errors. Most errors are systematic misreadings (effective = agreement date, missed "perpetual", termination for convenience read too broadly) that are stable across runs and backed by real quotes, so disagreement and quote checks can't see them. Running twice and checking quotes is the cheap part worth keeping. Catching the rest would need field-specific checks, designed on dev and measured on new data. All 200 contracts with text have now been read for errors, so no clean data is left in this corpus for another measurement.

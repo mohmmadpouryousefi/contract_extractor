@@ -6,11 +6,13 @@ Extracts structured fields from commercial contracts with an LLM, validates the 
 
 - **Held-out test: micro F1 0.83 (95% CI 0.73 – 0.92)** on 50 contracts, 3 runs, with `gemini-3.5-flash-lite` and the final prompt (v2). The evaluation was frozen and committed before the run. Cost is about $0.23 per 50 contracts, at 1.9 s per contract (median).
 - **Dev → test drop (0.93 → 0.83) has two specific causes.** In one 45-party contract the model gave short names instead of legal names (parties 0.98 → 0.76), and contracts with no end date were returned as null instead of "perpetual" (expiration 0.81 → 0.64). The other four fields stayed within a few points or improved.
-- **Disagreement between runs is a precise but partial review flag.** On test, all 17 answers that changed between runs were wrong at least once, but they cover only 17 of the 51 errors. The other errors are wrong the same way every time.
+- **Second held-out check: micro F1 0.89 (95% CI 0.87 – 0.91)** on the 130 contracts left over after the dev/test split, 3 runs, same prompt and frozen scorer. Consistent with test (the CIs overlap).
+- **Disagreement between runs is a precise but partial review flag.** On test, all 17 answers that changed between runs were wrong at least once, but they cover only 17 of the 51 errors. On the fresh set it is weaker: 23 of 26 changed answers were wrong at least once, covering 23 of 140 errors. The other errors are wrong the same way every time.
+- **Label-free review flags beat random but miss most errors.** Six signals (run disagreement, quote checks, cross-field and text checks), frozen before scoring: on the 130 fresh contracts they send 7% of fields to review and catch 15% of errors (precision 0.37), about 2× random. Test had suggested 30%. Most errors are consistent misreadings with real quotes, such as copying the agreement date into effective_date. Details in [`notes/review_flags.md`](notes/review_flags.md).
 - **No invented evidence.** 627 of 653 supporting quotes appear verbatim in the contract, and the 4 not found are abridged real clauses. The errors are misreadings of the right text, so quote checks alone can't catch them.
 - **Prompt changes were judged by 3 runs and criteria set in advance.** v2 beat v1.1 (paired difference +0.041, 95% CI +0.018 – +0.067). **v3 was rejected** by its pre-set criterion: it fixed 1 of its 3 target errors and broke 2 answers v2 always got right.
 
-> **Status:** work in progress. Next: flags for human review (see [Roadmap](#roadmap)). The full dev-set history (prompt versions, stability, error analysis, the v3 experiment) is in [`notes/dev_iterations.md`](notes/dev_iterations.md).
+> **Status:** core work done; one optional item left (see [Roadmap](#roadmap)). The full dev-set history (prompt versions, stability, error analysis, the v3 experiment) is in [`notes/dev_iterations.md`](notes/dev_iterations.md).
 
 ## Why this project
 
@@ -21,7 +23,7 @@ Most company data sits in unstructured documents such as contracts, invoices and
 [CUAD v1](https://www.atticusprojectai.org/cuad) (Contract Understanding Atticus Dataset): 510 commercial contracts labeled by legal experts across 41 clause categories, CC BY 4.0.
 
 - The Hugging Face copy contains plain text for 200 of the 510 contracts; this project uses those 200.
-- Split with a fixed seed: **dev = 20** contracts (used to iterate on prompts), **test = 50** (held out for the final score), 130 unused.
+- Split with a fixed seed: **dev = 20** contracts (used to iterate on prompts), **test = 50** (held out for the final score), 130 fresh (used once, at the end, to measure the review flags).
 - Contract length: median ≈ 8.7k tokens, max ≈ 84k tokens.
 
 ## Extracted fields
