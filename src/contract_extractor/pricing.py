@@ -10,9 +10,10 @@ PRICES = {
 
 
 def cost_usd(meta: dict) -> float | None:
-    """Cost of one request from its saved metadata; None if the model has no price entry."""
+    """Cost of one request from its saved metadata; None if the model has no price entry or a token count is
+    missing (the API can return None for the output count)."""
     price = PRICES.get(meta["model"])
-    if price is None:
+    if price is None or meta.get("input_tokens") is None or meta.get("output_tokens") is None:
         return None
-    output = meta["output_tokens"] + meta.get("thinking_tokens", 0)
+    output = meta["output_tokens"] + (meta.get("thinking_tokens") or 0)
     return (meta["input_tokens"] * price["input"] + output * price["output"]) / 1_000_000
