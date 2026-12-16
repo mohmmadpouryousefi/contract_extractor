@@ -100,7 +100,7 @@ v2, 3 runs on the 130 unused contracts, 772 contract-fields, 127 errors in run 1
 Random flags at a 7% rate would catch about 7% of errors, so the flags are about 2× better than random (test: 3×). 85% of errors pass unflagged.
 
 - **Test overstated the flags.** Recall halves (30% → 15%) and precision drops (0.50 → 0.37). This is the number to quote; the test number was secondary from the start.
-- **Disagreement is weaker as a flag on the shipped answer.** The runs disagree on 26 cells (3%, test 6%). 23 of the 26 have an error in at least one run (88%, test 100%), but run 1 is the wrong one in only 10: often a single other run strays while run 1 is right. Measured the README way (any run wrong), instability covers 23 of 140 error cells (16%, test 33%); wrong-run rate 16% for stable cells, 46% for unstable ones. Two runs flag 18 cells at the same precision as three.
+- **Disagreement is weaker as a flag on the shipped answer.** The runs disagree on 26 cells (3%, test 6%). 23 of the 26 have an error in at least one run (88%, test 100%), but run 1 is the wrong one in only 10: often a single other run strays while run 1 is right. Measured the README way (any run wrong), instability covers 23 of 140 error cells (16%, test 33%); wrong-run rate 16% for stable cells, 46% for unstable ones. Two runs flag 18 cells at the same precision as three. (The 88% vs. 100% contrast is mostly a counting artifact; see the sensitivity check below.)
 - **The other signals add about as much as disagreement:** 9 more catches (quote 5, null_term 3, law_conflict 1 beyond the cells already flagged). One `law_conflict` catch is a gold typo (NUVEEN, gold "Massachussets"), so it found a label error, not a model error. The other 4 `law_conflict` flags are on correct answers.
 - **`date_order` and `metadata_quote` never fired** on test or the fresh set (180 contracts). They cost nothing but have shown no value outside the dev cases that motivated them.
 - **`null_term` still misses most "perpetual":** 13 missed "perpetual" in run 1, 2 flagged. Its other 4 flags: 3 correct nulls and 1 missed 2021 end date.
@@ -116,3 +116,23 @@ Random flags at a 7% rate would catch about 7% of errors, so the flags are about
 *Sensitivity only, not the result:* without those 11 label and scorer artifacts, recall is 19 of 116 (16%). The conclusion doesn't change. The label issues are logged here and **not fixed**.
 
 **Conclusion.** Label-free flags beat random but catch a small minority of errors. Most errors are systematic misreadings (effective = agreement date, missed "perpetual", termination for convenience read too broadly) that are stable across runs and backed by real quotes, so disagreement and quote checks can't see them. Running twice and checking quotes is the cheap part worth keeping. Catching the rest would need field-specific checks, designed on dev and measured on new data. All 200 contracts with text have now been read for errors, so no clean data is left in this corpus for another measurement.
+
+## Sensitivity check: canonical() vs. the matching rules (found after the fresh-set result)
+
+**The bug.** `score_field` maps `termination_for_convenience` False and None to the same answer ("not present"), but `canonical()` kept them apart. So runs answering `[false, null, false]` score identically yet counted as a disagreement. This breaks the rule that `canonical()` agrees with the matching rules. It affects stability and the `disagreement` flag only, never F1. Fixed in 9c74dcb, with tests. The primary results above come from the frozen code (6063834) and stay as reported. The committed `stability_unused.csv` and `review_flags_unused.csv` are that record; re-running with current code reproduces the numbers below.
+
+**How often:** once. Re-running evaluate, compare_runs and flag_review on every split changes exactly one cell: Cardlytics Maintenance Agreement2 on the fresh set (`[null, false, false]`, correct in all 3 runs). Dev and test outputs are unchanged, and so is every `errors_*.csv`.
+
+| Fresh set                              | Frozen code | With fix |
+| -------------------------------------- | ----------- | -------- |
+| disagreement (runs 1–3)                | 26 / 10 / 0.38 | 25 / 10 / 0.40 |
+| disagreement (runs 1–2 only)           | 18 / 7 / 0.39  | 17 / 7 / 0.41  |
+| all signals                            | 52 / 19 / 0.37 | 51 / 19 / 0.37 |
+| unstable cells wrong in ≥ 1 run        | 23 of 26       | 23 of 25       |
+| wrong-run rate, stable / unstable      | 16% / 46%      | 16% / 48%      |
+
+(flagged / errors caught / precision). Recall (15% for all signals, 23 of 140 error cells for instability) doesn't change.
+
+**A second, different mismatch, not fixed:** in parties, `canonical()` compares exact normalized names, while scoring accepts a match at similarity ≥ 0.9 to the gold name. Runs that spell a party slightly differently therefore count as disagreeing even when every run scores the same. This happens in 3 cells, all correct in every run: IntlFastFood on dev ("sp zo o" vs. "sp zo 0", also in v1.1 and v3) and XLI ("RMF Empire" vs. "RMF Empire dba West Coast Customs") and Ritter ("Qualigen" vs. "Qualigen and its Affiliates") on the fresh set. Unlike the false/null case, these are genuinely different strings that the matcher only equates by comparing each to gold, so `canonical()` can't reproduce it without gold. Without these two fresh-set cells as well, instability would be 23 of 23 wrong in ≥ 1 run, the same 100% as test.
+
+**What changes in the reading:** the claim that disagreement is "less precise on the fresh set" in the sense of *any run wrong* was an artifact; changed answers are still almost always wrong somewhere. What holds is lower precision on the *shipped* answer (0.38–0.40 vs. 0.71 on test, because a single other run often strays while run 1 is right) and lower recall (16% vs. 33%).
