@@ -257,6 +257,8 @@ uv run python scripts/compare_runs.py --runs gemini-3.5-flash-lite__v1.1 gemini-
 - [ ] (Optional) PDF path on the 20 dev contracts: text vs. sending the PDF to a multimodal model
 - [x] Cleanup: remove `repeat-runs-update/` and the model-comparison leftovers, fix ruff warnings
 
+Next: a contract Q&A agent built on this extractor (separate repo, link when public).
+
 ## License and attribution
 
 The code is MIT-licensed ([LICENSE](LICENSE)). The data is not covered by it: CUAD is © The Atticus Project, licensed under CC BY 4.0. Hendrycks et al., _CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review_, NeurIPS 2021.

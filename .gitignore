@@ -14,3 +14,6 @@ data/raw/
 
 # Claude Code project notes (local only)
 CLAUDE.md
+
+# Private plan for the next project (moves to its own repo)
+notes/next_project.md
